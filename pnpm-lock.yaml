@@ -21,8 +21,8 @@ importers:
   apps/demo-next:
     dependencies:
       '@site-map/react':
-        specifier: workspace:*
-        version: link:../../packages/react
+        specifier: ^0.2.0
+        version: 0.2.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       next:
         specifier: ^14.2.0
         version: 14.2.35(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -763,6 +763,15 @@ packages:
 
   '@rushstack/ts-command-line@5.3.10':
     resolution: {integrity: sha512-fwI076HYknC0IrMXdY6UmjDv+PH7NHhNJX3/pY2UblSE5XrXgndXZPiOe/6ZtuFpn6DvVDVNhtkIzQ+Qu/MhVQ==}
+
+  '@site-map/core@0.2.0':
+    resolution: {integrity: sha512-zXWXi4DPVvuvzpo2f6/4g6O407HfBzvOgYRiF3fmZ4JZEg4vwSO+aLuOzQRzpuKqPLllw5gf0YQwQdBAmDvqtA==}
+
+  '@site-map/react@0.2.0':
+    resolution: {integrity: sha512-YUSTwGUF9aSoC1EwHh6Xyp0sB9BnRBDqeBx0DBUvN2JIOxiFY+roy++eFEIvFvvwaXeqs2Edlkjk95tD4jsVFw==}
+    peerDependencies:
+      react: '>=18.0.0'
+      react-dom: '>=18.0.0'
 
   '@swc/counter@0.1.3':
     resolution: {integrity: sha512-e2BR4lsJkkRlKZ/qCHPw9ZaSxc0MVUd7gtbtaB7aMvHeJVYe8sOB8DBZkP2DtISHGSku9sCK6T6cnY0CtXrOCQ==}
@@ -2374,6 +2383,18 @@ snapshots:
       string-argv: 0.3.2
     transitivePeerDependencies:
       - '@types/node'
+
+  '@site-map/core@0.2.0':
+    dependencies:
+      comlink: 4.4.2
+      fast-xml-parser: 4.5.6
+      idb: 8.0.3
+
+  '@site-map/react@0.2.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+    dependencies:
+      '@site-map/core': 0.2.0
+      react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
 
   '@swc/counter@0.1.3': {}
 
