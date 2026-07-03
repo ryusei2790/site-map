@@ -9,6 +9,9 @@
 
 ## タスク
 
+- [x] frural.jp へ導入 + v0.3.1 / v0.4.0 リリース（2026-07-03）
+- [ ] vue アダプタに defaultExpanded / showScrollProgress / hideOnMobile を移植
+
 - [x] アダプティブテーマ（ホスト CSS 自動継承）+ モダン UI 刷新（2026-07-03）
 - [x] コミット・PR #5・v0.3.0 リリース（2026-07-03 完了）
 - [ ] README 英語版の検討

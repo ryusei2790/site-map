@@ -21,3 +21,10 @@
   - CI が以前から壊れていた問題を2件修正: ① a15b6fb の依存変更に pnpm-lock.yaml が未同期（frozen-lockfile エラー） ② demo-next の `next lint` が ESLint 未設定で対話プロンプト待ちになり失敗 → `tsc --noEmit` に変更
   - npm 公開: @site-map/core / react / vue すべて 0.3.0
   - demo-next の依存も ^0.3.0 に自動更新（changesets）
+
+- **frural.jp への導入 + v0.3.1 / v0.4.0 リリース**
+  - frural（Next.js 16 / React 19）に導入: `app/sitemap.ts`（SEO 兼用）+ `components/SiteMapWidget.tsx` + layout 組み込み。ページ一覧は Server Component で site-data から生成し staticUrls で渡す（日本語タイトル表示・記事追加に自動追従・本文はクライアントに送らない）
+  - v0.3.1（PR #6）: 正規ドメインで書かれた sitemap.xml が localhost/プレビューでオリジン不一致になり空ツリーになるバグを修正（SitemapAdapter がオリジンを baseUrl に付け替え）。StaticAdapter の相対パス対応も追加
+  - v0.4.0（PR #7）: UI オプション追加 — defaultExpanded（全階層展開）/ showScrollProgress（アイコンリング + ヘッダー % バッジ、rAF スロットリング）/ hideOnMobile（768px 以下非表示、数値指定可）
+  - **注意**: 空ツリーは LocalStorage に TTL 30分でキャッシュされる。検証時は `site-map:` キーの削除が必要
+  - vue アダプタは新 UI オプション未対応（今後の課題）
