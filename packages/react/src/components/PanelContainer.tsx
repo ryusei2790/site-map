@@ -9,15 +9,28 @@ interface Props {
   baseUrl: string;
   /** データ取得状態（loading 中はスケルトン、error 時はメッセージを表示） */
   status: 'idle' | 'loading' | 'success' | 'error';
+  /** 初期表示で全階層を展開するか */
+  defaultExpanded: boolean;
+  /** ページのスクロール進捗（0〜1）。null ならヘッダーに表示しない */
+  scrollProgress: number | null;
   onClose: () => void;
 }
 
 /**
  * ツリーを表示するフローティングパネル。
  * isOpen が false のときは DOM に存在しない（アニメーションは CSS @keyframes で処理）。
- * ヘッダーにはページ数バッジとクローズボタンを表示する。
+ * ヘッダーにはスクロール位置・ページ数バッジとクローズボタンを表示する。
  */
-export function PanelContainer({ isOpen, tree, currentPath, baseUrl, status, onClose }: Props) {
+export function PanelContainer({
+  isOpen,
+  tree,
+  currentPath,
+  baseUrl,
+  status,
+  defaultExpanded,
+  scrollProgress,
+  onClose,
+}: Props) {
   useEscapeClose(isOpen, onClose);
 
   if (!isOpen) return null;
@@ -34,6 +47,11 @@ export function PanelContainer({ isOpen, tree, currentPath, baseUrl, status, onC
     >
       <div className="panel-header">
         <span className="panel-title">サイトマップ</span>
+        {scrollProgress !== null && (
+          <span className="panel-scroll" title="ページのスクロール位置">
+            {Math.round(scrollProgress * 100)}%
+          </span>
+        )}
         {tree && pageCount > 0 && (
           <span className="panel-count">{pageCount} pages</span>
         )}
@@ -52,7 +70,9 @@ export function PanelContainer({ isOpen, tree, currentPath, baseUrl, status, onC
           </svg>
         </button>
       </div>
-      <div className="panel-body">{renderBody(tree, currentPath, baseUrl, status)}</div>
+      <div className="panel-body">
+        {renderBody(tree, currentPath, baseUrl, status, defaultExpanded)}
+      </div>
     </div>
   );
 }
@@ -63,9 +83,17 @@ function renderBody(
   currentPath: string,
   baseUrl: string,
   status: Props['status'],
+  defaultExpanded: boolean,
 ) {
   if (tree && tree.children.length > 0) {
-    return <TreeView tree={tree} currentPath={currentPath} baseUrl={baseUrl} />;
+    return (
+      <TreeView
+        tree={tree}
+        currentPath={currentPath}
+        baseUrl={baseUrl}
+        defaultExpanded={defaultExpanded}
+      />
+    );
   }
   if (status === 'loading' || status === 'idle') {
     return (

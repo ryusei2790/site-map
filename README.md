@@ -107,6 +107,9 @@ console.log(tree); // TreeNode（階層ツリー）
 | `maxNodes` | `number` | `500` | クロール上限ノード数 |
 | `theme` | `ThemeOptions` | — | カラー・フォント・角丸のカスタマイズ。`inherit: false` でホストデザインの自動継承を無効化 |
 | `fetchFn` | `typeof fetch` | `globalThis.fetch` | カスタム fetch（CORS 回避・テスト用） |
+| `defaultExpanded` | `boolean` | `false` | 初期表示でツリーの全階層を展開 |
+| `showScrollProgress` | `boolean` | `true` | スクロール進捗をアイコンのリングとヘッダーの % バッジに表示 |
+| `hideOnMobile` | `boolean \| number` | `false` | モバイル幅で非表示（`true` = 768px 以下、数値でブレークポイント指定） |
 
 ### テーマ：ホストサイトのデザインを自動継承
 

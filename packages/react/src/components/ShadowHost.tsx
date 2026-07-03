@@ -5,6 +5,8 @@ import { generateStyles } from '../styles/panel.css.js';
 
 interface Props {
   theme?: ThemeOptions;
+  /** モバイル幅で非表示にする（true = 768px、数値 = 任意のブレークポイント） */
+  hideOnMobile?: boolean | number;
   children: ReactNode;
 }
 
@@ -19,7 +21,7 @@ interface Props {
  * デザイントークンとして Shadow DOM 内のスタイルに反映する。
  * ホストのスタイルシート読み込み完了後に検出するため、mount 後の effect で実行する。
  */
-export function ShadowHost({ theme, children }: Props) {
+export function ShadowHost({ theme, hideOnMobile = false, children }: Props) {
   const hostRef = useRef<HTMLDivElement>(null);
   const [shadowRoot, setShadowRoot] = useState<ShadowRoot | null>(null);
   const [detected, setDetected] = useState<DetectedTheme>({});
@@ -51,12 +53,12 @@ export function ShadowHost({ theme, children }: Props) {
     setDetected(detectHostTheme());
   }, [theme?.inherit]);
 
-  // theme / 検出結果の変更時のみスタイルを差し替える
+  // theme / 検出結果 / 表示オプションの変更時のみスタイルを差し替える
   useEffect(() => {
     if (!shadowRoot) return;
     const style = shadowRoot.querySelector('style');
-    if (style) style.textContent = generateStyles(theme, detected);
-  }, [theme, detected, shadowRoot]);
+    if (style) style.textContent = generateStyles(theme, detected, { hideOnMobile });
+  }, [theme, detected, shadowRoot, hideOnMobile]);
 
   return (
     <div ref={hostRef} data-site-map-host="">
