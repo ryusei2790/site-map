@@ -1,6 +1,6 @@
 import { useRef, useState, useEffect, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
-import type { ThemeOptions } from '@site-map/core';
+import { detectHostTheme, type ThemeOptions, type DetectedTheme } from '@site-map/core';
 import { generateStyles } from '../styles/panel.css.js';
 
 interface Props {
@@ -13,11 +13,16 @@ interface Props {
  *
  * React の createPortal を使って Shadow Root 内に仮想 DOM を投影する。
  * attachShadow は一度だけ実行し、以降は同じ Shadow Root を再利用する。
- * theme が変わったときのみ <style> タグの内容を更新する。
+ *
+ * theme.inherit（デフォルト true）が有効な場合はマウント時に
+ * detectHostTheme() でホストサイトのフォント・配色を検出し、
+ * デザイントークンとして Shadow DOM 内のスタイルに反映する。
+ * ホストのスタイルシート読み込み完了後に検出するため、mount 後の effect で実行する。
  */
 export function ShadowHost({ theme, children }: Props) {
   const hostRef = useRef<HTMLDivElement>(null);
   const [shadowRoot, setShadowRoot] = useState<ShadowRoot | null>(null);
+  const [detected, setDetected] = useState<DetectedTheme>({});
 
   // Shadow Root の生成は一度だけ（strict mode の二重 effect でも attachShadow は冪等）
   useEffect(() => {
@@ -37,12 +42,21 @@ export function ShadowHost({ theme, children }: Props) {
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // theme 変更時のみスタイルを差し替える
+  // ホストサイトのデザイン検出（inherit: false なら不要）
+  useEffect(() => {
+    if (theme?.inherit === false) {
+      setDetected({});
+      return;
+    }
+    setDetected(detectHostTheme());
+  }, [theme?.inherit]);
+
+  // theme / 検出結果の変更時のみスタイルを差し替える
   useEffect(() => {
     if (!shadowRoot) return;
     const style = shadowRoot.querySelector('style');
-    if (style) style.textContent = generateStyles(theme);
-  }, [theme, shadowRoot]);
+    if (style) style.textContent = generateStyles(theme, detected);
+  }, [theme, detected, shadowRoot]);
 
   return (
     <div ref={hostRef} data-site-map-host="">

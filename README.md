@@ -105,21 +105,51 @@ console.log(tree); // TreeNode（階層ツリー）
 | `staticUrls` | `UrlEntry[]` | — | `strategy: 'static'` 時に使う URL 一覧 |
 | `maxDepth` | `number` | `10` | ツリーの最大深度 |
 | `maxNodes` | `number` | `500` | クロール上限ノード数 |
-| `theme` | `ThemeOptions` | — | カラー・フォントのカスタマイズ |
+| `theme` | `ThemeOptions` | — | カラー・フォント・角丸のカスタマイズ。`inherit: false` でホストデザインの自動継承を無効化 |
 | `fetchFn` | `typeof fetch` | `globalThis.fetch` | カスタム fetch（CORS 回避・テスト用） |
 
-### テーマカスタマイズ
+### テーマ：ホストサイトのデザインを自動継承
+
+**デフォルトで、設置先サイトのデザインに自動で馴染みます。** マウント時にホストページの computed style から以下を検出してデザイントークンに取り込みます：
+
+- フォントファミリ（`body` の font-family）
+- テキスト色・背景色（`body` / `html`。ダークサイトなら自動でダーク表示に）
+- アクセント色（`:root` の `--primary` / `--accent` / `--brand-color` 等の一般的な CSS 変数 → `<meta name="theme-color">` → リンク色、の順で推定）
+
+hover 色・ボーダー色などの派生色は `color-mix()` で基本色から導出するため、どんな配色でも破綻しません。
+
+トークンの優先順位（高い順）：
+
+1. `theme` prop での明示指定
+2. ホストサイトが `:root` に定義した `--site-map-*` CSS 変数
+3. 自動検出値（`inherit: false` で無効化可能）
+4. 内蔵デフォルト（`prefers-color-scheme` に応じたライト / ダーク）
 
 ```tsx
+// ① prop で明示指定（最優先）
 <SiteMap
   baseUrl="https://your-site.com"
   theme={{
+    inherit: false,             // 自動継承を無効化（デフォルト true）
     primaryColor: '#8b5cf6',    // ハイライト色
     backgroundColor: '#1e1e2e', // パネル背景
     textColor: '#cdd6f4',       // テキスト色
     fontFamily: 'JetBrains Mono, monospace',
+    borderRadius: '8px',        // 角丸
   }}
 />
+```
+
+```css
+/* ② ホストサイトの CSS からトークンを渡すこともできる
+     （カスタムプロパティは Shadow DOM を貫通する） */
+:root {
+  --site-map-primary: #10b981;
+  --site-map-bg: #0f172a;
+  --site-map-text: #e2e8f0;
+  --site-map-font: 'Noto Sans JP', sans-serif;
+  --site-map-radius: 10px;
+}
 ```
 
 ---

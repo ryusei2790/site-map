@@ -66,7 +66,19 @@ export function TreeNodeItem({ node, currentPath, baseUrl, depth = 0 }: Props) {
             className={`expand-btn${isExpanded ? ' expanded' : ''}`}
             aria-hidden="true"
           >
-            ▶
+            {/* テキスト文字（▶）はフォント依存でズレるため SVG シェブロンを使う */}
+            <svg
+              width="10"
+              height="10"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path d="M9 6l6 6-6 6" />
+            </svg>
           </span>
         )}
         <span className="node-title">

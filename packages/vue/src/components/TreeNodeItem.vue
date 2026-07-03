@@ -70,12 +70,17 @@ function hasDescendantMatchingPath(node: TreeNode, currentPath: string): boolean
       @click="toggle"
       @keydown="onKeyDown"
     >
+      <!-- テキスト文字（▶）はフォント依存でズレるため SVG シェブロンを使う -->
       <span
         v-if="hasChildren"
         class="sm-expand-btn"
         :class="{ expanded: isExpanded }"
         aria-hidden="true"
-      >▶</span>
+      >
+        <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 6l6 6-6 6" />
+        </svg>
+      </span>
       <span class="sm-node-title">{{ node.title ?? node.pathSegment }}</span>
     </a>
 
