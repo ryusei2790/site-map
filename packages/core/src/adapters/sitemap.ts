@@ -1,6 +1,7 @@
 import { XMLParser } from 'fast-xml-parser';
 import type { DataSourceAdapter } from './index.js';
 import type { UrlEntry, SiteMapConfig } from '../types.js';
+import { rebaseToBaseOrigin } from '../builders/pathUtils.js';
 
 /** sitemap_index の再帰を防ぐための最大深度 */
 const MAX_SITEMAP_DEPTH = 3;
@@ -17,7 +18,14 @@ export class SitemapAdapter implements DataSourceAdapter {
     const sitemapUrl = `${config.baseUrl.replace(/\/$/, '')}/sitemap.xml`;
 
     try {
-      return await this.fetchSitemap(sitemapUrl, fetchFn, 0);
+      const entries = await this.fetchSitemap(sitemapUrl, fetchFn, 0);
+      // sitemap には本番の正規ドメインが書かれていることが多い。
+      // localhost / プレビュー環境でもツリーを構築できるよう、
+      // エントリのオリジンを閲覧中の baseUrl に揃える
+      return entries.map(entry => ({
+        ...entry,
+        url: rebaseToBaseOrigin(entry.url, config.baseUrl),
+      }));
     } catch {
       return [];
     }
