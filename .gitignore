@@ -7,3 +7,4 @@ coverage/
 *.log
 .next/
 next-env.d.ts
+.vercel

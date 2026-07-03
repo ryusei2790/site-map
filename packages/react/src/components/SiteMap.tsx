@@ -20,7 +20,7 @@ export type SiteMapProps = SiteMapConfig;
  */
 export function SiteMap(props: SiteMapProps) {
   const [isOpen, setIsOpen] = useState(false);
-  const { tree } = useSiteTree(props);
+  const { tree, status } = useSiteTree(props);
   const currentPath = useCurrentPath();
 
   const handleToggle = useCallback(() => setIsOpen(prev => !prev), []);
@@ -37,6 +37,7 @@ export function SiteMap(props: SiteMapProps) {
         tree={tree}
         currentPath={currentPath}
         baseUrl={props.baseUrl}
+        status={status}
         onClose={handleClose}
       />
     </ShadowHost>

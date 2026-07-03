@@ -24,9 +24,24 @@ export interface UrlEntry {
 /** データソース選択戦略 */
 export type AdapterStrategy = 'auto' | 'sitemap' | 'crawl' | 'static' | 'api';
 
-/** フローティング UI のテーマオプション */
+/**
+ * フローティング UI のテーマオプション。
+ *
+ * トークンの優先順位（高い順）：
+ * 1. ここで明示指定した値
+ * 2. ホストサイトが定義した CSS 変数（--site-map-primary / --site-map-bg /
+ *    --site-map-text / --site-map-font / --site-map-radius）
+ * 3. `inherit`（デフォルト有効）によるホストサイトからの自動検出
+ * 4. 内蔵デフォルト（prefers-color-scheme に応じたライト / ダーク）
+ */
 export interface ThemeOptions {
-  /** ハイライト色（現在ページノード） */
+  /**
+   * ホストサイトのデザイン（フォント・文字色・背景色・アクセント色）を
+   * computed style から自動検出して継承するか
+   * @default true
+   */
+  inherit?: boolean;
+  /** ハイライト色（現在ページノード・アイコン背景） */
   primaryColor?: string;
   /** パネル背景色 */
   backgroundColor?: string;
@@ -34,6 +49,8 @@ export interface ThemeOptions {
   textColor?: string;
   /** フォントファミリ */
   fontFamily?: string;
+  /** パネル・ボタンの角丸（CSS 値。例: "8px"） */
+  borderRadius?: string;
 }
 
 /** createSiteMap() に渡す設定オブジェクト */

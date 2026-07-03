@@ -22,6 +22,18 @@ export type { CacheLayer } from './cache/index.js';
 export { LocalStorageCache } from './cache/localStorage.js';
 export { IndexedDBCache } from './cache/indexedDB.js';
 
+// --- テーマ検出（UI アダプタがホストサイトのデザインを継承するために使用） ---
+export {
+  detectHostTheme,
+  parseCssColor,
+  relativeLuminance,
+  isDarkColor,
+  isTransparent,
+  pickColorFromVars,
+  PRIMARY_VAR_CANDIDATES,
+} from './theme/index.js';
+export type { DetectedTheme, RGBA } from './theme/index.js';
+
 // --- Builder（SSG 連携等の上級用途向けに公開） ---
 export { buildTree } from './builders/treeBuilder.js';
 export { normalizePath, getPathSegments } from './builders/pathUtils.js';
