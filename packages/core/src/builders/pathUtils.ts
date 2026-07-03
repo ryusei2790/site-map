@@ -34,3 +34,23 @@ export function getPathSegments(path: string): string[] {
 export function normalizeBaseUrl(baseUrl: string): string {
   return baseUrl.replace(/\/$/, '');
 }
+
+/**
+ * URL のオリジンを baseUrl のオリジンに付け替える（パス・クエリは維持）。
+ *
+ * sitemap.xml は本番の正規ドメイン（例: https://example.com/...）で書かれることが多く、
+ * localhost やプレビュー環境（*.vercel.app 等）から閲覧すると
+ * オリジン不一致で全 URL が除外されてしまう。
+ * sitemap 仕様上エントリは同一ホスト由来なので、取得元 baseUrl のオリジンに
+ * 揃えることでどの閲覧環境でもツリーを構築できるようにする。
+ */
+export function rebaseToBaseOrigin(url: string, baseUrl: string): string {
+  try {
+    const urlObj = new URL(url);
+    const baseObj = new URL(baseUrl);
+    if (urlObj.origin === baseObj.origin) return url;
+    return baseObj.origin + urlObj.pathname + urlObj.search;
+  } catch {
+    return url;
+  }
+}
