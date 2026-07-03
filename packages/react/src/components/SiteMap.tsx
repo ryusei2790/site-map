@@ -5,9 +5,30 @@ import { FloatingIcon } from './FloatingIcon.js';
 import { PanelContainer } from './PanelContainer.js';
 import { useSiteTree } from '../hooks/useSiteTree.js';
 import { useCurrentPath } from '../hooks/useCurrentPath.js';
+import { useScrollProgress } from '../hooks/useScrollProgress.js';
 
-/** <SiteMap /> コンポーネントが受け取る props（SiteMapConfig と同じ） */
-export type SiteMapProps = SiteMapConfig;
+/** UI の振る舞いに関するオプション（core の SiteMapConfig とは独立） */
+export interface SiteMapUiOptions {
+  /**
+   * 初期表示でツリーの全階層を展開する
+   * @default false（現在ページの祖先のみ自動展開）
+   */
+  defaultExpanded?: boolean;
+  /**
+   * ページのスクロール進捗をアイコンのリングとパネルヘッダーに表示する
+   * @default true
+   */
+  showScrollProgress?: boolean;
+  /**
+   * モバイル幅では表示しない。true で 768px 以下を非表示、
+   * 数値を渡すとそのピクセル幅がブレークポイントになる
+   * @default false
+   */
+  hideOnMobile?: boolean | number;
+}
+
+/** <SiteMap /> コンポーネントが受け取る props（SiteMapConfig + UI オプション） */
+export type SiteMapProps = SiteMapConfig & SiteMapUiOptions;
 
 /**
  * @site-map/react の公開コンポーネント。
@@ -19,9 +40,17 @@ export type SiteMapProps = SiteMapConfig;
  * <SiteMap baseUrl="https://example.com" />
  */
 export function SiteMap(props: SiteMapProps) {
+  const {
+    defaultExpanded = false,
+    showScrollProgress = true,
+    hideOnMobile = false,
+    ...config
+  } = props;
+
   const [isOpen, setIsOpen] = useState(false);
-  const { tree, status } = useSiteTree(props);
+  const { tree, status } = useSiteTree(config);
   const currentPath = useCurrentPath();
+  const scrollProgress = useScrollProgress(showScrollProgress);
 
   const handleToggle = useCallback(() => setIsOpen(prev => !prev), []);
   const handleClose  = useCallback(() => setIsOpen(false), []);
@@ -30,14 +59,20 @@ export function SiteMap(props: SiteMapProps) {
   if (typeof window === 'undefined') return null;
 
   return (
-    <ShadowHost theme={props.theme}>
-      <FloatingIcon isOpen={isOpen} onClick={handleToggle} />
+    <ShadowHost theme={config.theme} hideOnMobile={hideOnMobile}>
+      <FloatingIcon
+        isOpen={isOpen}
+        onClick={handleToggle}
+        scrollProgress={showScrollProgress ? scrollProgress : null}
+      />
       <PanelContainer
         isOpen={isOpen}
         tree={tree}
         currentPath={currentPath}
-        baseUrl={props.baseUrl}
+        baseUrl={config.baseUrl}
         status={status}
+        defaultExpanded={defaultExpanded}
+        scrollProgress={showScrollProgress ? scrollProgress : null}
         onClose={handleClose}
       />
     </ShadowHost>

@@ -16,12 +16,24 @@ import type { ThemeOptions, DetectedTheme } from '@site-map/core';
  * どんな配色を継承してもライト / ダークを問わず破綻しない。
  * （color-mix 非対応の古いブラウザ向けに、直前の行で静的なフォールバック値を宣言している）
  */
+/** 表示の出し分けに関するオプション */
+export interface StyleOptions {
+  /** モバイル幅で非表示にする（true = 768px、数値 = 任意のブレークポイント px） */
+  hideOnMobile?: boolean | number;
+}
+
 export function generateStyles(
   theme: ThemeOptions = {},
   detected: DetectedTheme = {},
+  options: StyleOptions = {},
 ): string {
   // inherit: false のときは検出値を使わない（明示 props とホスト変数・デフォルトのみ）
   const inherited = theme.inherit === false ? {} : detected;
+
+  // hideOnMobile: true は 768px、数値ならその幅以下で非表示
+  const mobileBreakpoint =
+    options.hideOnMobile === true ? 768 :
+    typeof options.hideOnMobile === 'number' ? options.hideOnMobile : null;
 
   /** 明示 props > ホスト --site-map-* 変数 > 検出値 > 内蔵デフォルト、の var() チェーンを組み立てる */
   const token = (
@@ -95,11 +107,20 @@ export function generateStyles(
 
     * { box-sizing: border-box; }
 
+    ${mobileBreakpoint !== null ? `
+    /* PC 表示のみ：モバイル幅ではウィジェット全体を非表示にする */
+    @media (max-width: ${mobileBreakpoint}px) {
+      .floating-icon, .panel { display: none !important; }
+    }
+    ` : ''}
+
     /* ---- フローティングアイコン ---- */
     .floating-icon {
       position: fixed;
       bottom: 22px;
       left: 22px;
+      /* .scroll-ring を button 基準で絶対配置するため */
+      overflow: visible;
       width: 48px;
       height: 48px;
       border-radius: calc(var(--sm-radius) + 6px);
@@ -122,6 +143,26 @@ export function generateStyles(
     .floating-icon:focus-visible {
       outline: 3px solid var(--sm-primary-glow);
       outline-offset: 3px;
+    }
+
+    /* ---- スクロール進捗リング（ボタンの縁に沿った円） ---- */
+    .scroll-ring {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      transform: rotate(-90deg); /* 12時の位置から時計回りに進む */
+      pointer-events: none;
+    }
+    .scroll-ring circle {
+      fill: none;
+      stroke-width: 2.5;
+      stroke-linecap: round;
+    }
+    .scroll-ring-track { stroke: rgba(255, 255, 255, 0.25); }
+    .scroll-ring-bar {
+      stroke: rgba(255, 255, 255, 0.95);
+      transition: stroke-dashoffset 0.1s linear;
     }
 
     /* 開閉に応じてアイコンをクロスフェード + 回転で切り替える */
@@ -185,6 +226,15 @@ export function generateStyles(
       flex-shrink: 0;
     }
     .panel-title { flex: 1; }
+    .panel-scroll {
+      font-size: 11px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--sm-primary);
+      background: var(--sm-current-bg);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
     .panel-count {
       font-size: 11px;
       font-weight: 500;

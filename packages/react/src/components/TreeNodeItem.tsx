@@ -6,20 +6,29 @@ interface Props {
   currentPath: string;
   baseUrl: string;
   depth?: number;
+  /** 初期表示で全階層を展開するか */
+  defaultExpanded?: boolean;
 }
 
 /**
  * ツリーの1ノード。子があれば折り畳み可能。
  * 現在ページは背景ハイライト + 左ボーダーで強調する。
- * 現在ページの祖先ノードは初期状態で自動展開する。
+ * defaultExpanded が有効なら全ノードを、
+ * そうでなければ現在ページの祖先ノードのみ初期状態で展開する。
  */
-export function TreeNodeItem({ node, currentPath, baseUrl, depth = 0 }: Props) {
+export function TreeNodeItem({
+  node,
+  currentPath,
+  baseUrl,
+  depth = 0,
+  defaultExpanded = false,
+}: Props) {
   const isCurrent = matchesPath(node.url, currentPath);
   const hasChildren = node.children.length > 0;
 
-  // 現在ページまたは現在ページの祖先なら展開済みにする
+  // 全展開設定・現在ページ・現在ページの祖先のいずれかなら展開済みにする
   const [isExpanded, setIsExpanded] = useState(() =>
-    isCurrent || hasDescendantMatchingPath(node, currentPath)
+    defaultExpanded || isCurrent || hasDescendantMatchingPath(node, currentPath)
   );
 
   const handleToggle = useCallback((e: React.MouseEvent) => {
@@ -95,6 +104,7 @@ export function TreeNodeItem({ node, currentPath, baseUrl, depth = 0 }: Props) {
               currentPath={currentPath}
               baseUrl={baseUrl}
               depth={depth + 1}
+              defaultExpanded={defaultExpanded}
             />
           ))}
         </ul>

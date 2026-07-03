@@ -1,14 +1,21 @@
 interface Props {
   isOpen: boolean;
   onClick: () => void;
+  /** ページのスクロール進捗（0〜1）。null なら進捗リングを表示しない */
+  scrollProgress: number | null;
 }
+
+/** 進捗リングの半径（48px ボタンの内側に収まるサイズ） */
+const RING_RADIUS = 21;
+const RING_CIRCUMFERENCE = 2 * Math.PI * RING_RADIUS;
 
 /**
  * 画面左下に固定表示されるフローティングアイコンボタン。
- * 開閉状態に応じてマップアイコンと ✕ アイコンをクロスフェードで切り替える
- * （切り替えは CSS の [aria-expanded] 属性セレクタで行い、JS の状態は持たない）。
+ * - 開閉状態に応じてマップアイコンと ✕ アイコンをクロスフェードで切り替える
+ *   （切り替えは CSS の [aria-expanded] 属性セレクタで行い、JS の状態は持たない）
+ * - scrollProgress が渡されている場合、ボタンの縁にページのスクロール進捗リングを描く
  */
-export function FloatingIcon({ isOpen, onClick }: Props) {
+export function FloatingIcon({ isOpen, onClick, scrollProgress }: Props) {
   return (
     <button
       className="floating-icon"
@@ -17,6 +24,21 @@ export function FloatingIcon({ isOpen, onClick }: Props) {
       aria-expanded={isOpen}
       aria-controls="site-map-panel"
     >
+      {scrollProgress !== null && (
+        <svg className="scroll-ring" viewBox="0 0 48 48" aria-hidden="true">
+          {/* トラック（薄い円） */}
+          <circle className="scroll-ring-track" cx="24" cy="24" r={RING_RADIUS} />
+          {/* 進捗（stroke-dashoffset で 0〜100% を表現） */}
+          <circle
+            className="scroll-ring-bar"
+            cx="24"
+            cy="24"
+            r={RING_RADIUS}
+            strokeDasharray={RING_CIRCUMFERENCE}
+            strokeDashoffset={RING_CIRCUMFERENCE * (1 - scrollProgress)}
+          />
+        </svg>
+      )}
       <span className="icon-stack" aria-hidden="true">
         {/* サイトマップを表す格子状アイコン */}
         <svg
