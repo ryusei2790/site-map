@@ -1,0 +1,541 @@
+- generic [active] [ref=f16e1]:
+  - generic [ref=f16e2]:
+    - generic [ref=f16e3]:
+      - banner [ref=f16e4]:
+        - generic [ref=f16e5]:
+          - link "Home page" [ref=f16e6] [cursor=pointer]:
+            - /url: https://claude.com
+            - img [ref=f16e8]
+          - navigation [ref=f16e11]:
+            - generic [ref=f16e12]:
+              - list [ref=f16e13]:
+                - listitem [ref=f16e14]:
+                  - button "Meet Claude" [ref=f16e16] [cursor=pointer]:
+                    - generic [ref=f16e17]: Meet Claude
+                    - img [ref=f16e20]
+                - listitem [ref=f16e22]:
+                  - button "Platform" [ref=f16e24] [cursor=pointer]:
+                    - generic [ref=f16e25]: Platform
+                    - img [ref=f16e28]
+                - listitem [ref=f16e30]:
+                  - button "Solutions" [ref=f16e32] [cursor=pointer]:
+                    - generic [ref=f16e33]: Solutions
+                    - img [ref=f16e36]
+                - listitem [ref=f16e38]:
+                  - button "Pricing" [ref=f16e40] [cursor=pointer]:
+                    - generic [ref=f16e41]: Pricing
+                    - img [ref=f16e44]
+                - listitem [ref=f16e46]:
+                  - button "Resources" [ref=f16e48] [cursor=pointer]:
+                    - generic [ref=f16e49]: Resources
+                    - img [ref=f16e52]
+                - listitem [ref=f16e54]:
+                  - link "Login" [ref=f16e55] [cursor=pointer]:
+                    - /url: https://claude.ai/login
+                    - generic [ref=f16e56]: Login
+              - list [ref=f16e57]:
+                - listitem [ref=f16e58]:
+                  - generic [ref=f16e59]:
+                    - generic [ref=f16e60]: Contact sales
+                    - link "Contact sales" [ref=f16e62] [cursor=pointer]:
+                      - /url: /contact-sales
+                      - generic [ref=f16e63]: Contact sales
+                - listitem [ref=f16e64]:
+                  - generic [ref=f16e65]:
+                    - generic [ref=f16e66]: Try Claude
+                    - link "Try Claude" [ref=f16e68] [cursor=pointer]:
+                      - /url: https://claude.ai/
+                      - generic [ref=f16e69]: Try Claude
+      - generic [ref=f16e71]:
+        - navigation [ref=f16e72]:
+          - list [ref=f16e73]:
+            - listitem [ref=f16e74]:
+              - generic [ref=f16e76]: Connectors
+        - button "Explore here" [ref=f16e78] [cursor=pointer]:
+          - generic [ref=f16e79]: Explore here
+          - img [ref=f16e82]
+    - generic [ref=f16e88]:
+      - generic [ref=f16e89]:
+        - generic [ref=f16e90]:
+          - generic [ref=f16e91]:
+            - generic [ref=f16e92]:
+              - img [ref=f16e94]
+              - link "Homepage" [ref=f16e98] [cursor=pointer]:
+                - /url: https://claude.com
+                - generic [ref=f16e99]: Homepage
+            - generic [ref=f16e101]:
+              - form "Footer Prompt" [ref=f16e104]:
+                - generic [ref=f16e105]:
+                  - textbox "How can I help you today?" [ref=f16e106]
+                  - generic [ref=f16e107]:
+                    - img [ref=f16e110]
+                    - button "Next" [ref=f16e113] [cursor=pointer]:
+                      - generic [ref=f16e114]: Next
+              - generic [ref=f16e115]:
+                - generic [ref=f16e116]:
+                  - img [ref=f16e119]
+                  - generic [ref=f16e121]: Write
+                  - button "Button Text" [ref=f16e123] [cursor=pointer]:
+                    - generic [ref=f16e124]: Button Text
+                - generic [ref=f16e125]:
+                  - img [ref=f16e128]
+                  - generic [ref=f16e130]: Learn
+                  - button "Button Text" [ref=f16e132] [cursor=pointer]:
+                    - generic [ref=f16e133]: Button Text
+                - generic [ref=f16e134]:
+                  - img [ref=f16e137]
+                  - generic [ref=f16e139]: Code
+                  - button "Button Text" [ref=f16e141] [cursor=pointer]:
+                    - generic [ref=f16e142]: Button Text
+          - generic [ref=f16e143]:
+            - generic [ref=f16e144]:
+              - img [ref=f16e145]
+              - link "Anthropic" [ref=f16e158] [cursor=pointer]:
+                - /url: https://www.anthropic.com/
+                - generic [ref=f16e159]: Anthropic
+            - generic [ref=f16e160]: © 2026 Anthropic PBC
+        - generic [ref=f16e162]:
+          - generic [ref=f16e163]:
+            - generic [ref=f16e164]:
+              - generic [ref=f16e165]: Products
+              - list [ref=f16e166]:
+                - listitem [ref=f16e167]:
+                  - generic [ref=f16e168]: Claude
+                  - link "Claude" [ref=f16e170] [cursor=pointer]:
+                    - /url: /product/overview
+                    - generic [ref=f16e171]: Claude
+                - listitem [ref=f16e172]:
+                  - generic [ref=f16e173]: Claude Code
+                  - link "Claude Code" [ref=f16e175] [cursor=pointer]:
+                    - /url: /product/claude-code
+                    - generic [ref=f16e176]: Claude Code
+                - listitem [ref=f16e177]:
+                  - generic [ref=f16e178]: Claude Code for Enterprise
+                  - link "Claude Code for Enterprise" [ref=f16e180] [cursor=pointer]:
+                    - /url: /product/claude-code/enterprise
+                    - generic [ref=f16e181]: Claude Code for Enterprise
+                - listitem [ref=f16e182]:
+                  - generic [ref=f16e183]: Claude Cowork
+                  - link "Claude Cowork" [ref=f16e185] [cursor=pointer]:
+                    - /url: /product/cowork
+                    - generic [ref=f16e186]: Claude Cowork
+                - listitem [ref=f16e187]:
+                  - generic [ref=f16e188]: "@Claude"
+                  - link "@Claude" [ref=f16e190] [cursor=pointer]:
+                    - /url: /product/tag
+                    - generic [ref=f16e191]: "@Claude"
+                - listitem [ref=f16e192]:
+                  - generic [ref=f16e193]: Claude Design
+                  - link "Claude Design" [ref=f16e195] [cursor=pointer]:
+                    - /url: /product/design
+                    - generic [ref=f16e196]: Claude Design
+                - listitem [ref=f16e197]:
+                  - generic [ref=f16e198]: Claude Science
+                  - link "Claude Science" [ref=f16e200] [cursor=pointer]:
+                    - /url: /product/claude-science
+                    - generic [ref=f16e201]: Claude Science
+                - listitem [ref=f16e202]:
+                  - generic [ref=f16e203]: Claude Security
+                  - link "Claude Security" [ref=f16e205] [cursor=pointer]:
+                    - /url: /product/claude-security
+                    - generic [ref=f16e206]: Claude Security
+                - listitem [ref=f16e207]:
+                  - generic [ref=f16e208]: Download app
+                  - link "Download app" [ref=f16e210] [cursor=pointer]:
+                    - /url: /download
+                    - generic [ref=f16e211]: Download app
+                - listitem [ref=f16e212]:
+                  - generic [ref=f16e213]: Pricing
+                  - link "Pricing" [ref=f16e215] [cursor=pointer]:
+                    - /url: /pricing
+                    - generic [ref=f16e216]: Pricing
+                - listitem [ref=f16e217]:
+                  - generic [ref=f16e218]: Log in
+                  - link "Log in" [ref=f16e220] [cursor=pointer]:
+                    - /url: https://claude.ai/login
+                    - generic [ref=f16e221]: Log in
+            - generic [ref=f16e222]:
+              - generic [ref=f16e223]: Features
+              - list [ref=f16e224]:
+                - listitem [ref=f16e225]:
+                  - generic [ref=f16e226]: Claude for Chrome
+                  - link "Claude for Chrome" [ref=f16e228] [cursor=pointer]:
+                    - /url: /claude-for-chrome
+                    - generic [ref=f16e229]: Claude for Chrome
+                - listitem [ref=f16e230]:
+                  - generic [ref=f16e231]: Claude for Microsoft 365
+                  - link "Claude for Microsoft 365" [ref=f16e233] [cursor=pointer]:
+                    - /url: /claude-for-microsoft-365
+                    - generic [ref=f16e234]: Claude for Microsoft 365
+                - listitem [ref=f16e235]:
+                  - generic [ref=f16e236]: Skills
+                  - link "Skills" [ref=f16e238] [cursor=pointer]:
+                    - /url: /skills
+                    - generic [ref=f16e239]: Skills
+            - generic [ref=f16e240]:
+              - generic [ref=f16e241]: Models
+              - list [ref=f16e242]:
+                - listitem [ref=f16e243]:
+                  - generic [ref=f16e244]: Mythos
+                  - link "Mythos" [ref=f16e246] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/claude/mythos
+                    - generic [ref=f16e247]: Mythos
+                - listitem [ref=f16e248]:
+                  - generic [ref=f16e249]: Fable
+                  - link "Fable" [ref=f16e251] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/claude/fable
+                    - generic [ref=f16e252]: Fable
+                - listitem [ref=f16e253]:
+                  - generic [ref=f16e254]: Opus
+                  - link "Opus" [ref=f16e256] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/claude/opus
+                    - generic [ref=f16e257]: Opus
+                - listitem [ref=f16e258]:
+                  - generic [ref=f16e259]: Sonnet
+                  - link "Sonnet" [ref=f16e261] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/claude/sonnet
+                    - generic [ref=f16e262]: Sonnet
+                - listitem [ref=f16e263]:
+                  - generic [ref=f16e264]: Haiku
+                  - link "Haiku" [ref=f16e266] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/claude/haiku
+                    - generic [ref=f16e267]: Haiku
+          - generic [ref=f16e268]:
+            - generic [ref=f16e269]:
+              - generic [ref=f16e270]: Solutions
+              - list [ref=f16e271]:
+                - listitem [ref=f16e272]:
+                  - generic [ref=f16e273]: AI agents
+                  - link "AI agents" [ref=f16e275] [cursor=pointer]:
+                    - /url: /solutions/agents
+                    - generic [ref=f16e276]: AI agents
+                - listitem [ref=f16e277]:
+                  - generic [ref=f16e278]: Code modernization
+                  - link "Code modernization" [ref=f16e280] [cursor=pointer]:
+                    - /url: /solutions/code-modernization
+                    - generic [ref=f16e281]: Code modernization
+                - listitem [ref=f16e282]:
+                  - generic [ref=f16e283]: Coding
+                  - link "Coding" [ref=f16e285] [cursor=pointer]:
+                    - /url: /solutions/coding
+                    - generic [ref=f16e286]: Coding
+                - listitem [ref=f16e287]:
+                  - generic [ref=f16e288]: Customer support
+                  - link "Customer support" [ref=f16e290] [cursor=pointer]:
+                    - /url: /solutions/customer-support
+                    - generic [ref=f16e291]: Customer support
+                - listitem [ref=f16e292]:
+                  - generic [ref=f16e293]: Education
+                  - link "Education" [ref=f16e295] [cursor=pointer]:
+                    - /url: /solutions/education
+                    - generic [ref=f16e296]: Education
+                - listitem [ref=f16e297]:
+                  - generic [ref=f16e298]: Enterprise
+                  - link "Enterprise" [ref=f16e300] [cursor=pointer]:
+                    - /url: /solutions/enterprise
+                    - generic [ref=f16e301]: Enterprise
+                - listitem [ref=f16e302]:
+                  - generic [ref=f16e303]: Financial services
+                  - link "Financial services" [ref=f16e305] [cursor=pointer]:
+                    - /url: /solutions/financial-services
+                    - generic [ref=f16e306]: Financial services
+                - listitem [ref=f16e307]:
+                  - generic [ref=f16e308]: Government
+                  - link "Government" [ref=f16e310] [cursor=pointer]:
+                    - /url: /solutions/government
+                    - generic [ref=f16e311]: Government
+                - listitem [ref=f16e312]:
+                  - generic [ref=f16e313]: Healthcare
+                  - link "Healthcare" [ref=f16e315] [cursor=pointer]:
+                    - /url: /solutions/healthcare
+                    - generic [ref=f16e316]: Healthcare
+                - listitem [ref=f16e317]:
+                  - generic [ref=f16e318]: Legal
+                  - link "Legal" [ref=f16e320] [cursor=pointer]:
+                    - /url: /solutions/legal
+                    - generic [ref=f16e321]: Legal
+                - listitem [ref=f16e322]:
+                  - generic [ref=f16e323]: Life sciences
+                  - link "Life sciences" [ref=f16e325] [cursor=pointer]:
+                    - /url: /solutions/life-sciences
+                    - generic [ref=f16e326]: Life sciences
+                - listitem [ref=f16e327]:
+                  - generic [ref=f16e328]: Nonprofits
+                  - link "Nonprofits" [ref=f16e330] [cursor=pointer]:
+                    - /url: /solutions/nonprofits
+                    - generic [ref=f16e331]: Nonprofits
+                - listitem [ref=f16e332]:
+                  - generic [ref=f16e333]: Security
+                  - link "Security" [ref=f16e335] [cursor=pointer]:
+                    - /url: /solutions/security
+                    - generic [ref=f16e336]: Security
+                - listitem [ref=f16e337]:
+                  - generic [ref=f16e338]: Small business
+                  - link "Small business" [ref=f16e340] [cursor=pointer]:
+                    - /url: /solutions/small-business
+                    - generic [ref=f16e341]: Small business
+            - generic [ref=f16e342]:
+              - generic [ref=f16e343]: Claude Platform
+              - list [ref=f16e344]:
+                - listitem [ref=f16e345]:
+                  - generic [ref=f16e346]: Overview
+                  - link "Overview" [ref=f16e348] [cursor=pointer]:
+                    - /url: /platform/api
+                    - generic [ref=f16e349]: Overview
+                - listitem [ref=f16e350]:
+                  - generic [ref=f16e351]: Developer docs
+                  - link "Developer docs" [ref=f16e353] [cursor=pointer]:
+                    - /url: https://platform.claude.com/docs
+                    - generic [ref=f16e354]: Developer docs
+                - listitem [ref=f16e355]:
+                  - generic [ref=f16e356]: Pricing
+                  - link "Pricing" [ref=f16e358] [cursor=pointer]:
+                    - /url: https://claude.com/pricing#api
+                    - generic [ref=f16e359]: Pricing
+                - listitem [ref=f16e360]:
+                  - generic [ref=f16e361]: Ecosystem
+                  - link "Ecosystem" [ref=f16e363] [cursor=pointer]:
+                    - /url: /ecosystem
+                    - generic [ref=f16e364]: Ecosystem
+                - listitem [ref=f16e365]:
+                  - generic [ref=f16e366]: Marketplace
+                  - link "Marketplace" [ref=f16e368] [cursor=pointer]:
+                    - /url: /platform/marketplace
+                    - generic [ref=f16e369]: Marketplace
+                - listitem [ref=f16e370]:
+                  - generic [ref=f16e371]: Claude on AWS
+                  - link "Claude on AWS" [ref=f16e373] [cursor=pointer]:
+                    - /url: /partners/claude-on-aws
+                    - generic [ref=f16e374]: Claude on AWS
+                - listitem [ref=f16e375]:
+                  - generic [ref=f16e376]: Google Cloud
+                  - link "Google Cloud" [ref=f16e378] [cursor=pointer]:
+                    - /url: /partners/google-cloud
+                    - generic [ref=f16e379]: Google Cloud
+                - listitem [ref=f16e380]:
+                  - generic [ref=f16e381]: Microsoft Foundry
+                  - link "Microsoft Foundry" [ref=f16e383] [cursor=pointer]:
+                    - /url: /partners/microsoft-foundry
+                    - generic [ref=f16e384]: Microsoft Foundry
+                - listitem [ref=f16e385]:
+                  - generic [ref=f16e386]: Regional compliance
+                  - link "Regional compliance" [ref=f16e388] [cursor=pointer]:
+                    - /url: /regional-compliance
+                    - generic [ref=f16e389]: Regional compliance
+                - listitem [ref=f16e390]:
+                  - generic [ref=f16e391]: Console login
+                  - link "Console login" [ref=f16e393] [cursor=pointer]:
+                    - /url: https://platform.claude.com/
+                    - generic [ref=f16e394]: Console login
+          - generic [ref=f16e395]:
+            - generic [ref=f16e396]:
+              - generic [ref=f16e397]: Resources
+              - list [ref=f16e398]:
+                - listitem [ref=f16e399]:
+                  - generic [ref=f16e400]: Blog
+                  - link "Blog" [ref=f16e402] [cursor=pointer]:
+                    - /url: /blog
+                    - generic [ref=f16e403]: Blog
+                - listitem [ref=f16e404]:
+                  - generic [ref=f16e405]: Claude partner network
+                  - link "Claude partner network" [ref=f16e407] [cursor=pointer]:
+                    - /url: /partners
+                    - generic [ref=f16e408]: Claude partner network
+                - listitem [ref=f16e409]:
+                  - generic [ref=f16e410]: Community
+                  - link "Community" [ref=f16e412] [cursor=pointer]:
+                    - /url: /community
+                    - generic [ref=f16e413]: Community
+                - listitem [ref=f16e414]:
+                  - generic [ref=f16e415]: Connectors
+                  - link "Connectors" [ref=f16e417] [cursor=pointer]:
+                    - /url: /connectors
+                    - generic [ref=f16e418]: Connectors
+                - listitem [ref=f16e419]:
+                  - generic [ref=f16e420]: Courses
+                  - link "Courses" [ref=f16e422] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/learn
+                    - generic [ref=f16e423]: Courses
+                - listitem [ref=f16e424]:
+                  - generic [ref=f16e425]: Customer stories
+                  - link "Customer stories" [ref=f16e427] [cursor=pointer]:
+                    - /url: /customers
+                    - generic [ref=f16e428]: Customer stories
+                - listitem [ref=f16e429]:
+                  - generic [ref=f16e430]: Engineering at Anthropic
+                  - link "Engineering at Anthropic" [ref=f16e432] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/engineering
+                    - generic [ref=f16e433]: Engineering at Anthropic
+                - listitem [ref=f16e434]:
+                  - generic [ref=f16e435]: Events
+                  - link "Events" [ref=f16e437] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/events
+                    - generic [ref=f16e438]: Events
+                - listitem [ref=f16e439]:
+                  - generic [ref=f16e440]: Plugins
+                  - link "Plugins" [ref=f16e442] [cursor=pointer]:
+                    - /url: /plugins
+                    - generic [ref=f16e443]: Plugins
+                - listitem [ref=f16e444]:
+                  - generic [ref=f16e445]: Powered by Claude
+                  - link "Powered by Claude" [ref=f16e447] [cursor=pointer]:
+                    - /url: /partners/powered-by-claude
+                    - generic [ref=f16e448]: Powered by Claude
+                - listitem [ref=f16e449]:
+                  - generic [ref=f16e450]: Service partners
+                  - link "Service partners" [ref=f16e452] [cursor=pointer]:
+                    - /url: /partners/services
+                    - generic [ref=f16e453]: Service partners
+                - listitem [ref=f16e454]:
+                  - generic [ref=f16e455]: Tutorials
+                  - link "Tutorials" [ref=f16e457] [cursor=pointer]:
+                    - /url: /resources/tutorials
+                    - generic [ref=f16e458]: Tutorials
+                - listitem [ref=f16e459]:
+                  - generic [ref=f16e460]: Use cases
+                  - link "Use cases" [ref=f16e462] [cursor=pointer]:
+                    - /url: /resources/use-cases
+                    - generic [ref=f16e463]: Use cases
+            - generic [ref=f16e464]:
+              - generic [ref=f16e465]: Company
+              - list [ref=f16e466]:
+                - listitem [ref=f16e467]:
+                  - generic [ref=f16e468]: Anthropic
+                  - link "Anthropic" [ref=f16e470] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/
+                    - generic [ref=f16e471]: Anthropic
+                - listitem [ref=f16e472]:
+                  - generic [ref=f16e473]: Careers
+                  - link "Careers" [ref=f16e475] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/careers
+                    - generic [ref=f16e476]: Careers
+                - listitem [ref=f16e477]:
+                  - generic [ref=f16e478]: Policy
+                  - link "Policy" [ref=f16e480] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/policy
+                    - generic [ref=f16e481]: Policy
+                - listitem [ref=f16e482]:
+                  - generic [ref=f16e483]: Economic Futures
+                  - link "Economic Futures" [ref=f16e485] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/economic-futures
+                    - generic [ref=f16e486]: Economic Futures
+                - listitem [ref=f16e487]:
+                  - generic [ref=f16e488]: Research
+                  - link "Research" [ref=f16e490] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/research
+                    - generic [ref=f16e491]: Research
+                - listitem [ref=f16e492]:
+                  - generic [ref=f16e493]: News
+                  - link "News" [ref=f16e495] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/news
+                    - generic [ref=f16e496]: News
+                - listitem [ref=f16e497]:
+                  - generic [ref=f16e498]: Policy on the AI Exponential
+                  - link "Policy on the AI Exponential" [ref=f16e500] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/policy-on-the-ai-exponential
+                    - generic [ref=f16e501]: Policy on the AI Exponential
+                - listitem [ref=f16e502]:
+                  - generic [ref=f16e503]: Responsible Scaling Policy
+                  - link "Responsible Scaling Policy" [ref=f16e505] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy
+                    - generic [ref=f16e506]: Responsible Scaling Policy
+                - listitem [ref=f16e507]:
+                  - generic [ref=f16e508]: Security and compliance
+                  - link "Security and compliance" [ref=f16e510] [cursor=pointer]:
+                    - /url: https://trust.anthropic.com/
+                    - generic [ref=f16e511]: Security and compliance
+                - listitem [ref=f16e512]:
+                  - generic [ref=f16e513]: Transparency
+                  - link "Transparency" [ref=f16e515] [cursor=pointer]:
+                    - /url: https://anthropic.com/transparency
+                    - generic [ref=f16e516]: Transparency
+          - generic [ref=f16e517]:
+            - generic [ref=f16e518]:
+              - generic [ref=f16e519]: Programs
+              - list [ref=f16e520]:
+                - listitem [ref=f16e521]:
+                  - generic [ref=f16e522]: Startups
+                  - link "Startups" [ref=f16e524] [cursor=pointer]:
+                    - /url: https://claude.com/programs/startups
+                    - generic [ref=f16e525]: Startups
+                - listitem [ref=f16e526]:
+                  - generic [ref=f16e527]: Research Labs
+                  - link "Research Labs" [ref=f16e529] [cursor=pointer]:
+                    - /url: https://claude.com/programs/claude-team-plan-for-research-labs
+                    - generic [ref=f16e530]: Research Labs
+            - generic [ref=f16e531]:
+              - generic [ref=f16e532]: Help and security
+              - list [ref=f16e533]:
+                - listitem [ref=f16e534]:
+                  - generic [ref=f16e535]: Availability
+                  - link "Availability" [ref=f16e537] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/supported-countries
+                    - generic [ref=f16e538]: Availability
+                - listitem [ref=f16e539]:
+                  - generic [ref=f16e540]: Status
+                  - link "Status" [ref=f16e542] [cursor=pointer]:
+                    - /url: https://status.anthropic.com/
+                    - generic [ref=f16e543]: Status
+                - listitem [ref=f16e544]:
+                  - generic [ref=f16e545]: Support center
+                  - link "Support center" [ref=f16e547] [cursor=pointer]:
+                    - /url: https://support.claude.com/en/
+                    - generic [ref=f16e548]: Support center
+            - generic [ref=f16e549]:
+              - generic [ref=f16e550]: Terms and policies
+              - list [ref=f16e551]:
+                - listitem [ref=f16e552]:
+                  - button [ref=f16e553] [cursor=pointer]:
+                    - generic [ref=f16e554]: Privacy choices
+                - listitem [ref=f16e555]:
+                  - generic [ref=f16e556]: Privacy policy
+                  - link "Privacy policy" [ref=f16e558] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/legal/privacy
+                    - generic [ref=f16e559]: Privacy policy
+                - listitem [ref=f16e560]:
+                  - generic [ref=f16e561]: Responsible disclosure policy
+                  - link "Responsible disclosure policy" [ref=f16e563] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/responsible-disclosure-policy
+                    - generic [ref=f16e564]: Responsible disclosure policy
+                - listitem [ref=f16e565]:
+                  - generic [ref=f16e566]: "Terms of service: Commercial"
+                  - 'link "Terms of service: Commercial" [ref=f16e568] [cursor=pointer]':
+                    - /url: https://www.anthropic.com/legal/commercial-terms
+                    - generic [ref=f16e569]: "Terms of service: Commercial"
+                - listitem [ref=f16e570]:
+                  - generic [ref=f16e571]: "Terms of service: Consumer"
+                  - 'link "Terms of service: Consumer" [ref=f16e573] [cursor=pointer]':
+                    - /url: https://www.anthropic.com/legal/consumer-terms
+                    - generic [ref=f16e574]: "Terms of service: Consumer"
+                - listitem [ref=f16e575]:
+                  - generic [ref=f16e576]: Usage policy
+                  - link "Usage policy" [ref=f16e578] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/legal/aup
+                    - generic [ref=f16e579]: Usage policy
+      - generic [ref=f16e580]:
+        - generic [ref=f16e581]:
+          - generic [ref=f16e582]:
+            - link "x.com" [ref=f16e584] [cursor=pointer]:
+              - /url: https://x.com/claudeai
+              - generic [ref=f16e585]: x.com
+            - img [ref=f16e586]
+          - generic [ref=f16e589]:
+            - link "LinkedIn" [ref=f16e591] [cursor=pointer]:
+              - /url: https://www.linkedin.com/showcase/claude/
+              - generic [ref=f16e592]: LinkedIn
+            - img [ref=f16e593]
+          - generic [ref=f16e595]:
+            - link "YouTube" [ref=f16e597] [cursor=pointer]:
+              - /url: https://www.youtube.com/@anthropic-ai
+              - generic [ref=f16e598]: YouTube
+            - img [ref=f16e599]
+          - generic [ref=f16e602]:
+            - link "Instagram" [ref=f16e604] [cursor=pointer]:
+              - /url: https://www.instagram.com/claudeai
+              - generic [ref=f16e605]: Instagram
+            - img [ref=f16e606]
+        - button "English (US)" [ref=f16e612] [cursor=pointer]:
+          - img [ref=f16e615]
+          - generic [ref=f16e617]: English (US)
+          - img [ref=f16e618]
+  - tooltip

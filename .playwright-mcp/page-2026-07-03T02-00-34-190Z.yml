@@ -1,0 +1,5 @@
+- generic [ref=f1e3]:
+  - generic [ref=f1e5]:
+    - status
+  - region "Notifications (F8)":
+    - list

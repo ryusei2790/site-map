@@ -1,0 +1,137 @@
+- generic [active] [ref=f14e1]:
+  - banner [ref=f14e2]:
+    - generic [ref=f14e3]:
+      - link "frural トップページへ" [ref=f14e5] [cursor=pointer]:
+        - /url: /
+        - text: frural
+      - navigation "メインナビゲーション" [ref=f14e6]:
+        - list [ref=f14e7]:
+          - listitem [ref=f14e8]:
+            - link "Home" [ref=f14e9] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f14e10]:
+            - link "Services" [ref=f14e11] [cursor=pointer]:
+              - /url: /services
+          - listitem [ref=f14e12]:
+            - link "Blog" [ref=f14e13] [cursor=pointer]:
+              - /url: /blog
+          - listitem [ref=f14e14]:
+            - link "About" [ref=f14e15] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=f14e16]:
+            - link "Contact" [ref=f14e17] [cursor=pointer]:
+              - /url: /contact
+  - main [ref=f14e18]:
+    - generic [ref=f14e20]:
+      - generic [ref=f14e22]:
+        - generic [ref=f14e23]: BLOG
+        - heading "すべての記事" [level=1] [ref=f14e24]
+      - generic [ref=f14e25]:
+        - article [ref=f14e26]:
+          - link "AI・テクノロジー ClaudeのスマホアプリとPC版を連携する方法｜iPhone・Androidでも会話を引き継ごう Claude Desktop（PC）とスマートフォンアプリ（iOS/Android）を同じアカウントで連携する方法を解説。外出先でもPCで始めた会話を引き継げるので、AIアシスタントをより便利に活用できます。 2026.07.06 4 min read" [ref=f14e27] [cursor=pointer]:
+            - /url: /blog/claude-mobile-connection-guide
+            - generic [ref=f14e29]: AI・テクノロジー
+            - generic [ref=f14e30]:
+              - heading "ClaudeのスマホアプリとPC版を連携する方法｜iPhone・Androidでも会話を引き継ごう" [level=3] [ref=f14e31]
+              - paragraph [ref=f14e32]: Claude Desktop（PC）とスマートフォンアプリ（iOS/Android）を同じアカウントで連携する方法を解説。外出先でもPCで始めた会話を引き継げるので、AIアシスタントをより便利に活用できます。
+              - generic [ref=f14e33]:
+                - time [ref=f14e34]: 2026.07.06
+                - generic [ref=f14e35]: 4 min read
+        - article [ref=f14e36]:
+          - link "AI・テクノロジー Claude Code 実践的な使い方ガイド｜開発効率を上げる便利なコマンドと活用テクニック インストール済みの方向けに、Claude Codeを日常開発で活用するための実践テクニックを解説。バグ修正・コードレビュー・テスト作成・ドキュメント生成など、すぐに使えるコマンドと活用例を紹介します。 2026.07.06 5 min read" [ref=f14e37] [cursor=pointer]:
+            - /url: /blog/claude-code-usage-guide
+            - generic [ref=f14e39]: AI・テクノロジー
+            - generic [ref=f14e40]:
+              - heading "Claude Code 実践的な使い方ガイド｜開発効率を上げる便利なコマンドと活用テクニック" [level=3] [ref=f14e41]
+              - paragraph [ref=f14e42]: インストール済みの方向けに、Claude Codeを日常開発で活用するための実践テクニックを解説。バグ修正・コードレビュー・テスト作成・ドキュメント生成など、すぐに使えるコマンドと活用例を紹介します。
+              - generic [ref=f14e43]:
+                - time [ref=f14e44]: 2026.07.06
+                - generic [ref=f14e45]: 5 min read
+        - article [ref=f14e46]:
+          - link "AI・テクノロジー Claude Codeのスキル（/skill）とは？カスタムコマンドを作って作業を自動化する方法 Claude Codeのスキル機能を使えば、よく使う作業フローをコマンド一発で呼び出せます。スキルの仕組み・作り方・実際の使い方を初心者にもわかりやすく解説します。 2026.07.06 6 min read" [ref=f14e47] [cursor=pointer]:
+            - /url: /blog/claude-code-skills-guide
+            - generic [ref=f14e49]: AI・テクノロジー
+            - generic [ref=f14e50]:
+              - heading "Claude Codeのスキル（/skill）とは？カスタムコマンドを作って作業を自動化する方法" [level=3] [ref=f14e51]
+              - paragraph [ref=f14e52]: Claude Codeのスキル機能を使えば、よく使う作業フローをコマンド一発で呼び出せます。スキルの仕組み・作り方・実際の使い方を初心者にもわかりやすく解説します。
+              - generic [ref=f14e53]:
+                - time [ref=f14e54]: 2026.07.06
+                - generic [ref=f14e55]: 6 min read
+        - article [ref=f14e56]:
+          - link "AI・テクノロジー Claude Codeのインストールと使い方入門｜ターミナルで動くAIコーディングアシスタント Anthropicが開発したターミナル用AIエージェント「Claude Code」のインストール方法から基本的な使い方まで初心者向けに解説。コードの生成・編集・デバッグをAIと一緒に進める新しい開発スタイルを体験しよう。 2026.07.06 8 min read" [ref=f14e57] [cursor=pointer]:
+            - /url: /blog/claude-code-install-guide
+            - generic [ref=f14e59]: AI・テクノロジー
+            - generic [ref=f14e60]:
+              - heading "Claude Codeのインストールと使い方入門｜ターミナルで動くAIコーディングアシスタント" [level=3] [ref=f14e61]
+              - paragraph [ref=f14e62]: Anthropicが開発したターミナル用AIエージェント「Claude Code」のインストール方法から基本的な使い方まで初心者向けに解説。コードの生成・編集・デバッグをAIと一緒に進める新しい開発スタイルを体験しよう。
+              - generic [ref=f14e63]:
+                - time [ref=f14e64]: 2026.07.06
+                - generic [ref=f14e65]: 8 min read
+        - article [ref=f14e66]:
+          - link "AI・テクノロジー Claude Desktopのインストールと設定ガイド｜MCPで外部ツールとつなげる方法も解説 AIアシスタント「Claude」をPCにインストールして使う方法を、初心者向けにわかりやすく解説。さらにMCP（Model Context Protocol）を使って外部ツールやファイルと連携させる設定方法も画像付きで紹介します。 2026.07.03 11 min read" [ref=f14e67] [cursor=pointer]:
+            - /url: /blog/claude-desktop-install-mcp-guide
+            - generic [ref=f14e69]: AI・テクノロジー
+            - generic [ref=f14e70]:
+              - heading "Claude Desktopのインストールと設定ガイド｜MCPで外部ツールとつなげる方法も解説" [level=3] [ref=f14e71]
+              - paragraph [ref=f14e72]: AIアシスタント「Claude」をPCにインストールして使う方法を、初心者向けにわかりやすく解説。さらにMCP（Model Context Protocol）を使って外部ツールやファイルと連携させる設定方法も画像付きで紹介します。
+              - generic [ref=f14e73]:
+                - time [ref=f14e74]: 2026.07.03
+                - generic [ref=f14e75]: 11 min read
+        - article [ref=f14e76]:
+          - link "AI・テクノロジー Mac初心者向け Homebrewのインストールと基本コマンド ターミナルを開いたことがない初心者でも、30分でHomebrewが使える状態になるよう、開き方から基本コマンドまで丁寧に整理します。 2026.03.09 6 min read" [ref=f14e77] [cursor=pointer]:
+            - /url: /blog/homebrew-for-mac-beginners
+            - generic [ref=f14e79]: AI・テクノロジー
+            - generic [ref=f14e80]:
+              - heading "Mac初心者向け Homebrewのインストールと基本コマンド" [level=3] [ref=f14e81]
+              - paragraph [ref=f14e82]: ターミナルを開いたことがない初心者でも、30分でHomebrewが使える状態になるよう、開き方から基本コマンドまで丁寧に整理します。
+              - generic [ref=f14e83]:
+                - time [ref=f14e84]: 2026.03.09
+                - generic [ref=f14e85]: 6 min read
+  - contentinfo [ref=f14e86]:
+    - generic [ref=f14e87]:
+      - generic [ref=f14e88]:
+        - generic [ref=f14e89]:
+          - generic [ref=f14e90]: frural
+          - paragraph [ref=f14e91]: AIを、“導入して終わり”にしない。
+          - generic "SNSリンク" [ref=f14e92]:
+            - link "X" [ref=f14e93] [cursor=pointer]:
+              - /url: https://x.com/zzkptrjmj36b7ic?s=21&t=NlgDGJBOKuLvThKdTaLynw
+            - link "Instagram" [ref=f14e94] [cursor=pointer]:
+              - /url: https://www.instagram.com/frural.jp/
+              - text: IG
+            - link "Facebook" [ref=f14e95] [cursor=pointer]:
+              - /url: https://www.facebook.com/share/1C6DKy65FH/?mibextid=wwXIfr
+              - text: FB
+            - link "YouTube" [ref=f14e96] [cursor=pointer]:
+              - /url: https://www.youtube.com/@ryuseiUeda-0106
+              - text: YT
+            - link "Zenn" [ref=f14e97] [cursor=pointer]:
+              - /url: https://zenn.dev/ryuseiueda
+          - generic [ref=f14e98]:
+            - generic [ref=f14e99]:
+              - link "Instagram QRコード" [ref=f14e100] [cursor=pointer]:
+                - /url: https://www.instagram.com/frural.jp/
+                - img "Instagram QRコード" [ref=f14e101]
+              - generic [ref=f14e102]: Instagram
+            - generic [ref=f14e103]:
+              - img "note QRコード" [ref=f14e104]
+              - generic [ref=f14e105]: note
+        - navigation "フッターナビゲーション" [ref=f14e106]:
+          - list [ref=f14e107]:
+            - listitem [ref=f14e108]:
+              - link "Home" [ref=f14e109] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f14e110]:
+              - link "Services" [ref=f14e111] [cursor=pointer]:
+                - /url: /services
+            - listitem [ref=f14e112]:
+              - link "Blog" [ref=f14e113] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=f14e114]:
+              - link "About" [ref=f14e115] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f14e116]:
+              - link "Contact" [ref=f14e117] [cursor=pointer]:
+                - /url: /contact
+      - generic [ref=f14e119]: © 2026 frural. All rights reserved.
+  - alert [ref=f14e120]

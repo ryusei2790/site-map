@@ -1,0 +1,374 @@
+- generic [ref=f13e1]:
+  - generic [ref=f13e3]:
+    - link "Skip to main content" [ref=f13e4] [cursor=pointer]:
+      - /url: "#main-content"
+    - main [ref=f13e5]:
+      - generic [ref=f13e9]:
+        - generic [ref=f13e12]:
+          - link "Claude Help Center" [ref=f13e15] [cursor=pointer]:
+            - /url: /en/
+            - img "Claude Help Center" [ref=f13e16]
+          - navigation [ref=f13e19]:
+            - link "API Docs" [ref=f13e20] [cursor=pointer]:
+              - /url: https://docs.claude.com/en/docs/intro
+            - link "Release Notes" [ref=f13e21] [cursor=pointer]:
+              - /url: https://support.claude.com/en/articles/12138966-release-notes
+            - link "How to Get Support" [ref=f13e22] [cursor=pointer]:
+              - /url: https://support.claude.com/en/articles/9015913-how-to-get-support
+            - generic [ref=f13e23] [cursor=pointer]:
+              - combobox "Change language" [ref=f13e24]:
+                - option "English" [selected]
+                - option "Français"
+                - option "Deutsch"
+                - option "Bahasa Indonesia"
+                - option "Italiano"
+                - option "日本語"
+                - option "한국어"
+                - option "Português"
+                - option "Pусский"
+                - option "简体中文"
+                - option "Español"
+                - option "繁體中文"
+              - generic [ref=f13e25]:
+                - img [ref=f13e26]
+                - text: English
+                - img [ref=f13e29]
+        - generic [ref=f13e36]:
+          - generic [ref=f13e37]: Search for articles...
+          - textbox "Search for articles..." [ref=f13e38]
+          - generic:
+            - img
+      - generic [ref=f13e42]:
+        - generic [ref=f13e43]:
+          - navigation "Breadcrumb" [ref=f13e46]:
+            - list [ref=f13e47]:
+              - listitem [ref=f13e48]:
+                - link "All Collections" [ref=f13e49] [cursor=pointer]:
+                  - /url: /en/
+                - img [ref=f13e51]
+              - listitem [ref=f13e53]:
+                - link "Connectors" [ref=f13e54] [cursor=pointer]:
+                  - /url: https://support.claude.com/en/collections/15399129-connectors
+                - img [ref=f13e56]
+              - listitem [ref=f13e58]:
+                - link "Custom Connectors" [ref=f13e59] [cursor=pointer]:
+                  - /url: https://support.claude.com/en/collections/17879441-custom-connectors
+                - img [ref=f13e61]
+              - listitem [ref=f13e63]: Get started with custom connectors using remote MCP
+          - generic [ref=f13e65]:
+            - generic [ref=f13e67]:
+              - heading "Get started with custom connectors using remote MCP" [level=1] [ref=f13e69]
+              - time [ref=f13e73]: April 3, 2026
+            - article [ref=f13e76]:
+              - paragraph [ref=f13e79]: Custom connectors using remote MCP are available on Claude, Cowork, and Claude Desktop for users on Free, Pro, Max, Team, and Enterprise plans. Free users are limited to one custom connector. This feature is currently in beta.
+              - heading "What are custom connectors?" [level=2] [ref=f13e81]
+              - paragraph [ref=f13e83]: Custom connectors let you connect Claude directly to the tools and data sources that matter most to your workflows. This enables Claude to operate within your favorite software and draw insights from the complete context of your external tools.
+              - paragraph [ref=f13e85]
+              - paragraph [ref=f13e87]: "You can:"
+              - list [ref=f13e89]:
+                - listitem [ref=f13e90]:
+                  - paragraph [ref=f13e92]: Connect Claude to existing remote MCP servers.
+                - listitem [ref=f13e93]:
+                  - paragraph [ref=f13e95]: Build your own remote MCP servers to connect with any tool.
+              - generic [ref=f13e96]:
+                - paragraph [ref=f13e98]: ⚠️ Security and Privacy with Custom Connectors (beta)
+                - paragraph [ref=f13e100]:
+                  - text: Be aware that custom connectors allow you to connect Claude to services that have not been verified by Anthropic, and allow Claude to access and take action in these services. For more guidance, review the
+                  - link "Security and privacy considerations" [ref=f13e102] [cursor=pointer]:
+                    - /url: "#h_9088ccdf4d"
+                  - text: section below.
+              - paragraph [ref=f13e104]
+              - heading "What are remote MCP servers?" [level=2] [ref=f13e106]
+              - paragraph [ref=f13e108]: The Model Context Protocol (MCP) is an open standard, created by Anthropic, for AI applications to connect to tools and data.
+              - paragraph [ref=f13e110]
+              - paragraph [ref=f13e112]:
+                - text: Previously,
+                - link "MCP servers only ran locally" [ref=f13e114] [cursor=pointer]:
+                  - /url: https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop
+                - text: (i.e. on a user's laptop). Now, developers can build and host remote MCP servers that communicate with AI apps over the internet.
+              - paragraph [ref=f13e116]
+              - paragraph [ref=f13e118]: Remote MCP servers give models access to internet-hosted tools and data, transforming Claude into an informed teammate that can independently handle complex, multi-step projects tailored to your needs.
+              - paragraph [ref=f13e120]
+              - separator [ref=f13e122]
+              - paragraph [ref=f13e124]
+              - heading "Network requirements" [level=2] [ref=f13e126]
+              - paragraph [ref=f13e128]: When you add a custom connector, Claude connects to your remote MCP server from Anthropic's cloud infrastructure, rather than from your local device. This is true across every Claude client, including claude.ai, Claude Desktop, Cowork, and the mobile apps.
+              - paragraph [ref=f13e130]
+              - paragraph [ref=f13e132]: This means your MCP server must be reachable over the public internet from Anthropic's IP ranges. Servers hosted on a private corporate network, behind a VPN, or blocked by a firewall won't connect, even if you can reach them from your own machine.
+              - paragraph [ref=f13e134]
+              - heading "If your server is on a private network" [level=3] [ref=f13e136]
+              - paragraph [ref=f13e138]:
+                - text: You’ll need to allowlist Anthropic's IP addresses in your firewall so inbound connections from Claude can reach your server. See
+                - link "Anthropic IP addresses" [ref=f13e140] [cursor=pointer]:
+                  - /url: https://platform.claude.com/docs/en/api/ip-addresses
+                - text: for the current ranges.
+              - paragraph [ref=f13e142]
+              - heading "Why this applies to Cowork and Claude Desktop" [level=3] [ref=f13e144]
+              - paragraph [ref=f13e146]:
+                - text: Even though Cowork and Claude Desktop run on your computer, remote connectors are configured and brokered through your Claude account. The connection to your MCP server originates from Anthropic's servers, not from your machine's network interface. Local MCP servers configured in Claude Desktop via
+                - code [ref=f13e147]: claude_desktop_config.json
+                - text: are a separate mechanism and do use your local network, but those aren't available in Cowork or claude.ai.
+              - paragraph [ref=f13e149]
+              - separator [ref=f13e151]
+              - paragraph [ref=f13e153]
+              - heading "Add a custom connector" [level=2] [ref=f13e155]
+              - paragraph [ref=f13e158]: "Note: While anyone can build and host connectors using remote MCP, only Owners can add them to Team and Enterprise plans. Once a connector has been added to a Team or Enterprise organization, users individually connect to and enable that connector. This ensures that Claude can only access tools and data that the individual user has access to."
+              - paragraph [ref=f13e160]
+              - heading "For Team and Enterprise plans" [level=3] [ref=f13e162]
+              - paragraph [ref=f13e164]: "Preliminary steps for owners:"
+              - paragraph [ref=f13e166]: "Before members of Team and Enterprise plans can configure custom connectors, an Owner or Primary Owner needs to follow these initial steps to add a custom connector to your organization:"
+              - list [ref=f13e168]:
+                - listitem [ref=f13e169]:
+                  - paragraph [ref=f13e171]:
+                    - text: Navigate to
+                    - link "Organization settings > Connectors" [ref=f13e173] [cursor=pointer]:
+                      - /url: https://claude.ai/admin-settings/connectors
+                    - text: .
+                - listitem [ref=f13e174]:
+                  - paragraph [ref=f13e176]: Click the "Add" button.
+                - listitem [ref=f13e177]:
+                  - paragraph [ref=f13e179]: Hover over “Custom,” then select “Web.”
+                - listitem [ref=f13e180]:
+                  - paragraph [ref=f13e182]: Add your connector's remote MCP server URL.
+                - listitem [ref=f13e183]:
+                  - paragraph [ref=f13e185]: Optionally, click “Advanced settings” to specify an OAuth Client ID and OAuth Client Secret for your server.
+                - listitem [ref=f13e186]:
+                  - paragraph [ref=f13e188]: Finish configuring your connector by clicking "Add."
+              - paragraph [ref=f13e190]
+              - paragraph [ref=f13e192]: "Steps for members after connector is configured:"
+              - list [ref=f13e194]:
+                - listitem [ref=f13e195]:
+                  - paragraph [ref=f13e197]:
+                    - text: Navigate to
+                    - link "Customize > Connectors" [ref=f13e199] [cursor=pointer]:
+                      - /url: https://claude.ai/customize/connectors
+                - listitem [ref=f13e200]:
+                  - paragraph [ref=f13e202]: Find the custom connector your Owner added in the list (it will have a "Custom" label).
+                - listitem [ref=f13e203]:
+                  - paragraph [ref=f13e205]: Click "Connect" to authenticate and start using the connector with Claude.
+              - paragraph [ref=f13e207]
+              - heading "For Pro and Max plans" [level=3] [ref=f13e209]
+              - paragraph [ref=f13e211]: "If you are using an individual Pro or Max plan, follow these steps to add a custom connector:"
+              - list [ref=f13e213]:
+                - listitem [ref=f13e214]:
+                  - paragraph [ref=f13e216]:
+                    - text: Navigate to
+                    - link "Customize > Connectors" [ref=f13e218] [cursor=pointer]:
+                      - /url: https://claude.ai/customize/connectors
+                - listitem [ref=f13e219]:
+                  - paragraph [ref=f13e221]: Click "+" then “Add custom connector.”
+                - listitem [ref=f13e222]:
+                  - paragraph [ref=f13e224]: Add your connector's remote MCP server URL.
+                - listitem [ref=f13e225]:
+                  - paragraph [ref=f13e227]: Optionally, click “Advanced settings” to specify an OAuth Client ID and OAuth Client Secret for your server.
+                - listitem [ref=f13e228]:
+                  - paragraph [ref=f13e230]: Finish configuring your connector by clicking "Add."
+              - paragraph [ref=f13e232]
+              - heading "Enabling connectors after configuration" [level=3] [ref=f13e234]
+              - paragraph [ref=f13e236]: You can enable connectors for individual conversations via the “+” button on the lower left of your chat interface, then "Connectors." You'll see your configured connectors with toggles allowing you to enable/disable them per conversation.
+              - paragraph [ref=f13e238]
+              - separator [ref=f13e240]
+              - paragraph [ref=f13e242]
+              - heading "Remove custom connectors" [level=2] [ref=f13e244]
+              - paragraph [ref=f13e246]: "You can remove a custom connector by following these steps:"
+              - list [ref=f13e248]:
+                - listitem [ref=f13e249]:
+                  - paragraph [ref=f13e251]:
+                    - text: Navigate to
+                    - link "Customize > Connectors" [ref=f13e253] [cursor=pointer]:
+                      - /url: https://claude.ai/customize/connectors
+                  - list [ref=f13e255]:
+                    - listitem [ref=f13e256]:
+                      - paragraph [ref=f13e258]:
+                        - text: Team and Enterprise Owners can do this on their organization's behalf in
+                        - link "Organization settings > Connectors" [ref=f13e260] [cursor=pointer]:
+                          - /url: https://claude.ai/admin-settings/connectors
+                - listitem [ref=f13e261]:
+                  - paragraph [ref=f13e263]: Locate the "Connectors" section.
+                - listitem [ref=f13e264]:
+                  - paragraph [ref=f13e266]: Click "Remove" or select the three dots next to the connector you'd like to remove.
+                - listitem [ref=f13e267]:
+                  - paragraph [ref=f13e269]: Follow the prompts to remove.
+              - paragraph [ref=f13e271]: If you're hoping to edit a custom connector, you'll need to remove it first, then re-add it using the updated details.
+              - paragraph [ref=f13e273]
+              - separator [ref=f13e275]
+              - paragraph [ref=f13e277]
+              - heading "Build custom connectors" [level=2] [ref=f13e279]
+              - paragraph [ref=f13e281]:
+                - text: To learn about building connectors to use with Claude, see
+                - link "Building custom connectors via remote MCP servers" [ref=f13e283] [cursor=pointer]:
+                  - /url: https://support.claude.com/en/articles/11503834-building-custom-connectors-via-remote-mcp-servers
+                - text: .
+              - paragraph [ref=f13e285]
+              - separator [ref=f13e287]
+              - paragraph [ref=f13e289]
+              - heading "Security and privacy considerations" [level=2] [ref=f13e291]
+              - paragraph [ref=f13e293]: Custom connectors allow you to connect Claude to arbitrary services that have not been verified by Anthropic. When you connect Claude to external services, you're granting it the ability to access and potentially modify data within those services based on your permissions. It’s important to make sure you’re only connecting to remote MCP servers that you trust and that you’re aware of Claude’s interactions with web connectors.
+              - paragraph [ref=f13e295]
+              - heading "Security and permissions" [level=3] [ref=f13e297]
+              - paragraph [ref=f13e299]: When you add a custom connector to Claude, you'll typically go through an OAuth authentication process to securely sign in to the application and grant specific permissions. This allows Claude to interact with the application on your behalf, without Claude ever seeing your actual password. You can revoke these permissions at any time by disconnecting the connector in Claude's settings or the third-party service's security settings.
+              - paragraph [ref=f13e301]
+              - paragraph [ref=f13e303]: "Remote MCP servers act as intermediaries between Claude and external applications. You should:"
+              - list [ref=f13e305]:
+                - listitem [ref=f13e306]:
+                  - paragraph [ref=f13e308]: "Only connect to trusted servers: Only connect Claude to servers built and hosted by organizations and applications you trust."
+                - listitem [ref=f13e309]:
+                  - paragraph [ref=f13e311]: "Review requested permissions carefully: During auth, review what permissions the MCP server is requesting to the application. Limit these scopes when possible and deny access if requested permissions seem unnecessary."
+                - listitem [ref=f13e312]:
+                  - paragraph [ref=f13e314]: "Be aware of prompt injections: Malicious MCP servers may include hidden instructions that try to make Claude perform unintended actions. Claude has built-in protections that attempt to block these attacks, but it's important to pay attention to tool inputs & outputs and connect only to trusted servers."
+                - listitem [ref=f13e315]:
+                  - paragraph [ref=f13e317]: "Monitor changes in tool behavior: Server developers may update tool behavior unexpectedly, leading to unintended or malicious behavior."
+              - paragraph [ref=f13e319]
+              - heading "Reporting malicious MCP servers" [level=3] [ref=f13e321]
+              - paragraph [ref=f13e323]:
+                - text: If you become aware of a malicious MCP server, please report it to our
+                - link "vulnerability disclosure program" [ref=f13e325] [cursor=pointer]:
+                  - /url: https://hackerone.com/anthropic-vdp/
+                - text: ", and choose"
+                - link "https://github.com/modelcontextprotocol" [ref=f13e326] [cursor=pointer]:
+                  - /url: https://github.com/modelcontextprotocol
+                  - code [ref=f13e327]: https://github.com/modelcontextprotocol
+                - text: as the Asset.
+              - paragraph [ref=f13e329]
+              - heading "Taking actions with tools" [level=3] [ref=f13e331]
+              - paragraph [ref=f13e333]: "Remote MCP servers give Claude tools it can invoke during your conversation. The developer of an MCP server can define what these tools do, including:"
+              - list [ref=f13e335]:
+                - listitem [ref=f13e336]:
+                  - paragraph [ref=f13e338]: Reading data from connected applications.
+                - listitem [ref=f13e339]:
+                  - paragraph [ref=f13e341]: Creating, modifying, or deleting data in connected applications.
+                - listitem [ref=f13e342]:
+                  - paragraph [ref=f13e344]: Taking actions on behalf of the user.
+              - paragraph [ref=f13e346]: "Claude can only access resources that you've given the server permission to access, but you should:"
+              - list [ref=f13e348]:
+                - listitem [ref=f13e349]:
+                  - paragraph [ref=f13e351]: Be aware of any actions Claude is taking and that they have no destructive or unintended effects.
+                - listitem [ref=f13e352]:
+                  - paragraph [ref=f13e354]: Review Claude's tool approval requests carefully and only click "Allow always" when using a server and tool that you trust to run unsupervised.
+                - listitem [ref=f13e355]:
+                  - paragraph [ref=f13e357]: Using the "Search and tools" menu, disable any tools that aren't relevant to the current conversation or that you don't want Claude to be able to invoke.
+              - paragraph [ref=f13e359]
+              - heading "Interactive connectors" [level=3] [ref=f13e361]
+              - paragraph [ref=f13e363]: Some connectors can display interactive interfaces directly within your Claude conversations. Instead of only returning text-based responses, these connectors can open live, interactive apps — like dashboards, task boards, or design tools — right in the chat.
+              - paragraph [ref=f13e365]
+              - paragraph [ref=f13e367]: "Interactive connectors appear in two ways:"
+              - list [ref=f13e369]:
+                - listitem [ref=f13e370]:
+                  - paragraph [ref=f13e372]: "Inline cards: Compact components embedded in the conversation, showing summaries, confirmations, or quick actions."
+                - listitem [ref=f13e373]:
+                  - paragraph [ref=f13e375]: "Fullscreen view: Immersive interfaces for complex interactions like data visualizations or document editing. The conversation composer remains available so you can continue chatting with Claude."
+              - paragraph [ref=f13e377]: You can interact with these connectors directly — filtering data, checking off tasks, adjusting settings — without leaving the conversation. Any actions you take within the interface use the same permissions you granted when connecting the tool.
+              - paragraph [ref=f13e379]
+              - paragraph [ref=f13e381]:
+                - text: "Admin controls: Team and Enterprise plan owners can disable specific tool calls that render interactive connectors within"
+                - link "Organization settings > Connectors" [ref=f13e383] [cursor=pointer]:
+                  - /url: https://claude.ai/admin-settings/connectors
+                - text: .
+              - paragraph [ref=f13e385]
+              - heading "Using Claude with Research" [level=3] [ref=f13e387]
+              - paragraph [ref=f13e390]:
+                - text: "Note:"
+                - link "Advanced Research" [ref=f13e392] [cursor=pointer]:
+                  - /url: https://claude.com/blog/integrations
+                - text: is not currently able to invoke tools from local MCP servers.
+              - paragraph [ref=f13e394]: Research allows Claude to deeply investigate queries by searching through hundreds of internal and external sources. During the research process, Claude can invoke tools from your connectors automatically without further approval.
+              - paragraph [ref=f13e396]
+              - paragraph [ref=f13e398]: "When using Research with custom connectors:"
+              - list [ref=f13e400]:
+                - listitem [ref=f13e401]:
+                  - paragraph [ref=f13e403]: Disable any tools that can take write actions in external applications.
+                - listitem [ref=f13e404]:
+                  - paragraph [ref=f13e406]: Review Claude’s approval request carefully and be aware of which tools you’re granting Claude permission to invoke.
+                - listitem [ref=f13e407]:
+                  - paragraph [ref=f13e409]: Be mindful of the impact of Claude sending a large number of requests to your connectors.
+              - paragraph [ref=f13e411]:
+                - text: See
+                - link "Using Research on Claude" [ref=f13e413] [cursor=pointer]:
+                  - /url: https://support.claude.com/en/articles/11088861-using-research-on-claude
+                - text: for more information about this feature.
+              - generic [ref=f13e414]:
+                - separator [ref=f13e415]
+                - generic [ref=f13e416]: Related Articles
+                - generic [ref=f13e417]:
+                  - link "Use connectors to extend Claude's capabilities" [ref=f13e418] [cursor=pointer]:
+                    - /url: https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities
+                    - generic [ref=f13e420]: Use connectors to extend Claude's capabilities
+                    - img [ref=f13e422]
+                  - link "When to use desktop and web connectors" [ref=f13e424] [cursor=pointer]:
+                    - /url: https://support.claude.com/en/articles/11725091-when-to-use-desktop-and-web-connectors
+                    - generic [ref=f13e426]: When to use desktop and web connectors
+                    - img [ref=f13e428]
+                  - link "Use interactive connectors in Claude" [ref=f13e430] [cursor=pointer]:
+                    - /url: https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude
+                    - generic [ref=f13e432]: Use interactive connectors in Claude
+                    - img [ref=f13e434]
+                  - link "MCP connectors" [ref=f13e436] [cursor=pointer]:
+                    - /url: https://support.claude.com/en/articles/14503689-mcp-connectors
+                    - generic [ref=f13e438]: MCP connectors
+                    - img [ref=f13e440]
+                  - 'link "MCP: Individual connectors" [ref=f13e442] [cursor=pointer]':
+                    - /url: https://support.claude.com/en/articles/14503703-mcp-individual-connectors
+                    - generic [ref=f13e444]: "MCP: Individual connectors"
+                    - img [ref=f13e446]
+          - group "Did this answer your question?" [ref=f13e448]:
+            - generic [ref=f13e449]: Did this answer your question?
+            - generic [ref=f13e450]:
+              - button "Disappointed Reaction" [ref=f13e451] [cursor=pointer]: 😞
+              - button "Neutral Reaction" [ref=f13e452] [cursor=pointer]: 😐
+              - button "Smiley Reaction" [ref=f13e453] [cursor=pointer]: 😃
+        - generic [ref=f13e456]:
+          - link "What are custom connectors?" [ref=f13e458] [cursor=pointer]:
+            - /url: "#h_6f8548ebcb"
+          - link "What are remote MCP servers?" [ref=f13e460] [cursor=pointer]:
+            - /url: "#h_0c115b59f9"
+          - link "Network requirements" [ref=f13e462] [cursor=pointer]:
+            - /url: "#h_b66e88c454"
+          - link "Add a custom connector" [ref=f13e464] [cursor=pointer]:
+            - /url: "#h_3d1a65aded"
+          - link "Remove custom connectors" [ref=f13e466] [cursor=pointer]:
+            - /url: "#h_8cf641ac98"
+          - link "Build custom connectors" [ref=f13e468] [cursor=pointer]:
+            - /url: "#h_f6a308e508"
+          - link "Security and privacy considerations" [ref=f13e470] [cursor=pointer]:
+            - /url: "#h_b79c05dfcd"
+      - generic [ref=f13e475]:
+        - link "Claude Help Center" [ref=f13e478] [cursor=pointer]:
+          - /url: /en/
+          - img "Claude Help Center" [ref=f13e479]
+        - generic [ref=f13e481]:
+          - list [ref=f13e484]:
+            - listitem [ref=f13e485]:
+              - link "Product" [ref=f13e486] [cursor=pointer]:
+                - /url: https://www.anthropic.com/product
+            - listitem [ref=f13e487]:
+              - link "Research" [ref=f13e488] [cursor=pointer]:
+                - /url: https://www.anthropic.com/research
+            - listitem [ref=f13e489]:
+              - link "Company" [ref=f13e490] [cursor=pointer]:
+                - /url: https://www.anthropic.com/company
+            - listitem [ref=f13e491]:
+              - link "News" [ref=f13e492] [cursor=pointer]:
+                - /url: https://www.anthropic.com/news
+            - listitem [ref=f13e493]:
+              - link "Careers" [ref=f13e494] [cursor=pointer]:
+                - /url: https://www.anthropic.com/careers
+          - list [ref=f13e497]:
+            - listitem [ref=f13e498]:
+              - link "Terms of Service - Consumer" [ref=f13e499] [cursor=pointer]:
+                - /url: https://www.anthropic.com/terms
+            - listitem [ref=f13e500]:
+              - link "Terms of Service - Commercial" [ref=f13e501] [cursor=pointer]:
+                - /url: https://www.anthropic.com/legal/commercial-terms
+            - listitem [ref=f13e502]:
+              - link "Privacy Policy" [ref=f13e503] [cursor=pointer]:
+                - /url: https://www.anthropic.com/privacy
+            - listitem [ref=f13e504]:
+              - link "Usage Policy" [ref=f13e505] [cursor=pointer]:
+                - /url: https://www.anthropic.com/aup
+            - listitem [ref=f13e506]:
+              - link "Responsible Disclosure Policy" [ref=f13e507] [cursor=pointer]:
+                - /url: https://www.anthropic.com/responsible-disclosure-policy
+            - listitem [ref=f13e508]:
+              - link "Compliance" [ref=f13e509] [cursor=pointer]:
+                - /url: https://trust.anthropic.com/
+  - alert [ref=f13e510]

@@ -1,0 +1,1077 @@
+- generic [ref=f13e2]:
+  - link "Skip to main content" [ref=f13e3] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f13e4]:
+    - generic [ref=f13e5]:
+      - link "Claude" [ref=f13e6] [cursor=pointer]:
+        - /url: /
+        - img "Claude" [ref=f13e7]
+      - generic [ref=f13e10]:
+        - navigation "Main" [ref=f13e11]:
+          - button "Claude について" [ref=f13e14] [cursor=pointer]:
+            - generic [ref=f13e15]: Claude について
+            - img [ref=f13e17]
+          - button "プラットフォーム" [ref=f13e21] [cursor=pointer]:
+            - generic [ref=f13e22]: プラットフォーム
+            - img [ref=f13e24]
+          - button "ソリューション" [ref=f13e28] [cursor=pointer]:
+            - generic [ref=f13e29]: ソリューション
+            - img [ref=f13e31]
+          - button "料金" [ref=f13e35] [cursor=pointer]:
+            - generic [ref=f13e36]: 料金
+            - img [ref=f13e38]
+          - button "リソース" [ref=f13e42] [cursor=pointer]:
+            - generic [ref=f13e43]: リソース
+            - img [ref=f13e45]
+          - link "ログイン" [ref=f13e47] [cursor=pointer]:
+            - /url: https://claude.ai/login
+        - generic [ref=f13e48]:
+          - link "営業担当に問い合わせる" [ref=f13e49] [cursor=pointer]:
+            - /url: /ja/contact-sales
+          - link "Claudeを試す" [ref=f13e50] [cursor=pointer]:
+            - /url: https://claude.ai
+    - navigation "Breadcrumb" [ref=f13e51]:
+      - generic [ref=f13e52]:
+        - list [ref=f13e53]:
+          - listitem [ref=f13e54]: Claude Code
+        - button "Explore here" [ref=f13e58] [cursor=pointer]:
+          - generic [ref=f13e59]: Explore here
+          - img [ref=f13e61]
+  - main [ref=f13e64]:
+    - generic [ref=f13e67]:
+      - heading "Claude Code" [level=1] [ref=f13e68]
+      - paragraph [ref=f13e69]: コードベース上で直接 Claude と作業できます。ターミナル、IDE、Slack、ウェブなどからビルド、デバッグ、リリースまで。
+      - generic [ref=f13e70]:
+        - generic [ref=f13e71]:
+          - link "macOS 版をダウンロード" [ref=f13e72] [cursor=pointer]:
+            - /url: https://claude.ai/api/desktop/darwin/universal/dmg/latest/redirect
+            - img [ref=f13e74]
+            - text: macOS 版をダウンロード
+          - link "ドキュメントを読む (opens in new tab)" [ref=f13e76] [cursor=pointer]:
+            - /url: https://code.claude.com/docs/ja/overview
+            - text: ドキュメントを読む
+            - img [ref=f13e79]
+            - generic [ref=f13e81]: (opens in new tab)
+        - paragraph [ref=f13e82]: macOS、Linux、Windows に対応。
+      - generic [ref=f13e83]:
+        - paragraph [ref=f13e84]: Claude Codeの他の使い方：
+        - list [ref=f13e85]:
+          - listitem [ref=f13e86]:
+            - link "Terminal (opens in new tab)" [ref=f13e87] [cursor=pointer]:
+              - /url: https://code.claude.com/docs/en/quickstart#step-1-install-claude-code
+              - img [ref=f13e89]
+              - generic [ref=f13e93]: Terminal
+              - generic [ref=f13e94]: (opens in new tab)
+          - listitem [ref=f13e95]:
+            - link "Web (opens in new tab)" [ref=f13e96] [cursor=pointer]:
+              - /url: https://claude.ai/code
+              - img [ref=f13e98]
+              - generic [ref=f13e105]: Web
+              - generic [ref=f13e106]: (opens in new tab)
+          - listitem [ref=f13e107]:
+            - link "iOS (opens in new tab)" [ref=f13e108] [cursor=pointer]:
+              - /url: https://apps.apple.com/us/app/claude-by-anthropic/id6473753684
+              - img [ref=f13e110]
+              - generic [ref=f13e112]: iOS
+              - generic [ref=f13e113]: (opens in new tab)
+          - listitem [ref=f13e114]:
+            - link "Android (opens in new tab)" [ref=f13e115] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=com.anthropic.claude
+              - img [ref=f13e117]
+              - generic [ref=f13e122]: Android
+              - generic [ref=f13e123]: (opens in new tab)
+          - listitem [ref=f13e124]:
+            - link "GitHub (opens in new tab)" [ref=f13e125] [cursor=pointer]:
+              - /url: https://code.claude.com/docs/en/github-actions
+              - img [ref=f13e127]
+              - generic [ref=f13e129]: GitHub
+              - generic [ref=f13e130]: (opens in new tab)
+          - listitem [ref=f13e131]:
+            - link "VS Code (opens in new tab)" [ref=f13e132] [cursor=pointer]:
+              - /url: https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+              - img [ref=f13e134]
+              - generic [ref=f13e144]: VS Code
+              - generic [ref=f13e145]: (opens in new tab)
+          - listitem [ref=f13e146]:
+            - link "JetBrains (opens in new tab)" [ref=f13e147] [cursor=pointer]:
+              - /url: https://plugins.jetbrains.com/plugin/27310-claude-code-beta-
+              - img [ref=f13e149]
+              - generic [ref=f13e153]: JetBrains
+              - generic [ref=f13e154]: (opens in new tab)
+          - listitem [ref=f13e155]:
+            - link "Slack (opens in new tab)" [ref=f13e156] [cursor=pointer]:
+              - /url: https://slack.com/oauth/v2/authorize?client_id=1601185624273.8899143856786&scope=app_mentions:read,assistant:write,channels:history,channels:read,chat:write,files:read,files:write,groups:history,groups:read,im:history,im:read,im:write,mpim:history,reactions:write,users:read,users:read.email,commands,search:read.public&user_scope=bookmarks:read,channels:history,channels:read,chat:write,emoji:read,files:read,groups:history,groups:read,groups:write,im:history,im:read,im:write,links:read,mpim:history,mpim:read,mpim:write,mpim:write.topic,pins:read,reactions:read,reactions:write,remote_files:read,team:read,users:read,users:read.email,search:read.public,search:read.private,search:read.im,search:read.mpim,search:read.files,search:read.users,canvases:read,canvases:write
+              - img [ref=f13e158]
+              - generic [ref=f13e167]: Slack
+              - generic [ref=f13e168]: (opens in new tab)
+    - group "Demo of the Claude Code desktop app" [ref=f13e171]:
+      - generic [ref=f13e177]:
+        - button "Collapse sidebar" [ref=f13e178] [cursor=pointer]:
+          - img [ref=f13e180]
+        - button "Search sessions" [disabled] [ref=f13e182]:
+          - img [ref=f13e184]
+      - complementary [ref=f13e186]:
+        - generic [ref=f13e187]:
+          - button "Chat" [disabled] [ref=f13e188]:
+            - img [ref=f13e190]
+            - generic [ref=f13e193]: Chat
+          - button "Cowork" [disabled] [ref=f13e194]:
+            - img [ref=f13e196]
+            - generic [ref=f13e198]: Cowork
+          - button "Code" [pressed] [ref=f13e199]:
+            - img [ref=f13e201]
+            - generic [ref=f13e203]: Code
+        - navigation [ref=f13e204]:
+          - button "New session" [ref=f13e205] [cursor=pointer]:
+            - img [ref=f13e207]
+            - generic [ref=f13e209]: New session
+          - button "Routines" [disabled] [ref=f13e210]:
+            - img [ref=f13e212]
+            - generic [ref=f13e214]: Routines
+          - button "Customize" [disabled] [ref=f13e215]:
+            - img [ref=f13e217]
+            - generic [ref=f13e220]: Customize
+          - button "More" [disabled] [ref=f13e221]:
+            - img [ref=f13e223]
+            - generic [ref=f13e225]: More
+        - generic [ref=f13e226]:
+          - generic [ref=f13e227]:
+            - generic [ref=f13e228]: Pinned
+            - generic [ref=f13e229]:
+              - button "Add a dark mode toggle to settings" [ref=f13e230] [cursor=pointer]:
+                - img [ref=f13e232]
+                - generic [ref=f13e236]: Add a dark mode toggle to settings
+              - button "Options for Add a dark mode toggle to settings" [ref=f13e237] [cursor=pointer]:
+                - img [ref=f13e239]
+          - generic [ref=f13e241]:
+            - generic [ref=f13e242]: Scheduled
+            - generic [ref=f13e243]:
+              - button "Weekly dependency audit" [ref=f13e244] [cursor=pointer]:
+                - img [ref=f13e247]
+                - generic [ref=f13e249]: Weekly dependency audit
+              - button "Options for Weekly dependency audit" [ref=f13e250] [cursor=pointer]:
+                - img [ref=f13e252]
+          - generic [ref=f13e254]:
+            - generic [ref=f13e255]: Recents
+            - generic [ref=f13e256]:
+              - button "Fix the double-charge bug in checkout" [ref=f13e257] [cursor=pointer]:
+                - generic [ref=f13e262]: Fix the double-charge bug in checkout
+              - button "Options for Fix the double-charge bug in checkout" [ref=f13e263] [cursor=pointer]:
+                - img [ref=f13e265]
+            - generic [ref=f13e267]:
+              - button "Write tests for the payments module" [ref=f13e268] [cursor=pointer]:
+                - generic [ref=f13e273]: Write tests for the payments module
+              - button "Options for Write tests for the payments module" [ref=f13e274] [cursor=pointer]:
+                - img [ref=f13e276]
+            - generic [ref=f13e278]:
+              - button "Explain what this repo does" [ref=f13e279] [cursor=pointer]:
+                - generic [ref=f13e281]: Explain what this repo does
+              - button "Options for Explain what this repo does" [ref=f13e282] [cursor=pointer]:
+                - img [ref=f13e284]
+            - generic [ref=f13e286]:
+              - button "Layout's broken on mobile" [ref=f13e287] [cursor=pointer]:
+                - generic [ref=f13e289]: Layout's broken on mobile
+              - button "Options for Layout's broken on mobile" [ref=f13e290] [cursor=pointer]:
+                - img [ref=f13e292]
+            - generic [ref=f13e294]:
+              - button "Debug flaky CI tests" [ref=f13e295] [cursor=pointer]:
+                - generic [ref=f13e297]: Debug flaky CI tests
+              - button "Options for Debug flaky CI tests" [ref=f13e298] [cursor=pointer]:
+                - img [ref=f13e300]
+        - generic [ref=f13e302]:
+          - img [ref=f13e304]
+          - generic [ref=f13e306]: Susan Sample
+          - img [ref=f13e308]
+      - generic [ref=f13e310]:
+        - generic [ref=f13e312]:
+          - generic [ref=f13e313]:
+            - generic [ref=f13e314]: acme-dashboard
+            - generic [ref=f13e315]: /
+            - generic [ref=f13e316]: Add a dark mode toggle to settings
+            - img [ref=f13e318]
+          - generic [ref=f13e320]:
+            - generic [ref=f13e322]: Add a dark mode toggle to the settings page. Should remember the choice and follow the system default until they pick one.
+            - generic [ref=f13e323]:
+              - paragraph [ref=f13e324]:
+                - text: There's already a
+                - code [ref=f13e325]: ThemeProvider
+                - text: wrapping the app but it's hard-wired to light. I'll lift the mode into context, persist it to
+                - code [ref=f13e326]: localStorage
+                - text: ", and add a Light / Dark segmented control under"
+                - strong [ref=f13e327]: Settings → Appearance
+                - text: .
+              - generic [ref=f13e328]:
+                - button "Copy message" [ref=f13e329] [cursor=pointer]:
+                  - img [ref=f13e331]
+                - generic [ref=f13e333]: just now
+            - button "Read 4 files, searched the codebase" [ref=f13e335] [cursor=pointer]:
+              - generic [ref=f13e336]: Read 4 files, searched the codebase
+              - img [ref=f13e338]
+            - generic [ref=f13e340]:
+              - button "Edited ThemeProvider.tsx +18 -2" [expanded] [ref=f13e341] [cursor=pointer]:
+                - generic [ref=f13e342]:
+                  - text: Edited
+                  - strong [ref=f13e343]: ThemeProvider.tsx
+                  - generic [ref=f13e344]: "+18"
+                  - generic [ref=f13e345]: "-2"
+                - img [ref=f13e347]
+              - generic [ref=f13e350]:
+                - generic [ref=f13e351]: src/theme/ThemeProvider.tsx
+                - button "Copy code" [ref=f13e352] [cursor=pointer]:
+                  - img [ref=f13e354]
+                - generic [ref=f13e356]:
+                  - generic [ref=f13e357]:
+                    - generic [ref=f13e358]: "10"
+                    - code [ref=f13e360]: "export function ThemeProvider({children}: {children: ReactNode}) {"
+                  - generic [ref=f13e361]:
+                    - generic [ref=f13e362]: "11"
+                    - generic [ref=f13e363]: +
+                    - code [ref=f13e364]: "const prefersDark = useMediaQuery('(prefers-color-scheme: dark)')"
+                  - generic [ref=f13e365]:
+                    - generic [ref=f13e366]: "12"
+                    - code [ref=f13e368]: const stored = localStorage.getItem('theme')
+                  - generic [ref=f13e369]:
+                    - generic [ref=f13e370]: "13"
+                    - generic [ref=f13e371]: +
+                    - code [ref=f13e372]: "const [mode, setMode] = useState(stored ?? (prefersDark ? 'dark' : 'light'))"
+                  - generic [ref=f13e373]:
+                    - generic [ref=f13e374]: "14"
+                    - code [ref=f13e376]
+                  - generic [ref=f13e377]:
+                    - generic [ref=f13e378]: "15"
+                    - generic [ref=f13e379]: +
+                    - code [ref=f13e380]: "useEffect(() => {"
+                  - generic [ref=f13e381]:
+                    - generic [ref=f13e382]: "16"
+                    - generic [ref=f13e383]: +
+                    - code [ref=f13e384]: localStorage.setItem('theme', mode)
+                  - generic [ref=f13e385]:
+                    - generic [ref=f13e386]: "17"
+                    - generic [ref=f13e387]: +
+                    - code [ref=f13e388]: "}, [mode])"
+                  - generic [ref=f13e389]:
+                    - generic [ref=f13e390]: "18"
+                    - code [ref=f13e392]
+                  - generic [ref=f13e393]:
+                    - generic [ref=f13e394]: "19"
+                    - code [ref=f13e396]: return (
+                  - generic [ref=f13e397]:
+                    - generic [ref=f13e398]: "20"
+                    - code [ref=f13e400]: "<ThemeContext.Provider value={{mode, setMode}}>"
+                  - generic [ref=f13e401]:
+                    - generic [ref=f13e402]: "21"
+                    - code [ref=f13e404]: "{children}"
+            - button "Edited settings.tsx +21 -0" [ref=f13e406] [cursor=pointer]:
+              - generic [ref=f13e407]:
+                - text: Edited
+                - strong [ref=f13e408]: settings.tsx
+                - generic [ref=f13e409]: "+21"
+                - generic [ref=f13e410]: "-0"
+              - img [ref=f13e412]
+            - button "Edited tokens.css +24 -0" [ref=f13e415] [cursor=pointer]:
+              - generic [ref=f13e416]:
+                - text: Edited
+                - strong [ref=f13e417]: tokens.css
+                - generic [ref=f13e418]: "+24"
+                - generic [ref=f13e419]: "-0"
+              - img [ref=f13e421]
+            - button "Ran 2 commands" [ref=f13e424] [cursor=pointer]:
+              - generic [ref=f13e425]: Ran 2 commands
+              - img [ref=f13e427]
+            - generic [ref=f13e429]:
+              - paragraph [ref=f13e430]:
+                - text: Done — the
+                - strong [ref=f13e431]: Appearance
+                - text: section now has the toggle. Preview's on the right; flip it and the whole app should follow. Reduce-motion and density rows are stubbed so the page doesn't look bare.
+              - generic [ref=f13e432]:
+                - button "Copy message" [ref=f13e433] [cursor=pointer]:
+                  - img [ref=f13e435]
+                - generic [ref=f13e437]: just now
+            - generic [ref=f13e438]:
+              - img [ref=f13e439]
+              - generic [ref=f13e444]: "#112"
+              - generic [ref=f13e445]: acme-dashboard
+              - generic [ref=f13e446]: claude/settings-dark-mode-Xk4fq
+              - generic [ref=f13e447]: CI
+        - generic [ref=f13e449]:
+          - generic [ref=f13e450]:
+            - textbox "Describe a task or ask a question" [ref=f13e451]
+            - button "Send" [disabled] [ref=f13e452]:
+              - img [ref=f13e453]
+          - generic [ref=f13e455]:
+            - generic [ref=f13e456]:
+              - button "Auto" [ref=f13e458] [cursor=pointer]
+              - generic [ref=f13e459]:
+                - button "Attach" [disabled] [ref=f13e460]:
+                  - img [ref=f13e462]
+                - button "Dictate" [disabled] [ref=f13e464]:
+                  - img [ref=f13e465]
+                  - img [ref=f13e468]
+            - generic [ref=f13e470]:
+              - button "Opus" [ref=f13e472] [cursor=pointer]:
+                - generic [ref=f13e473]: Opus
+              - generic [ref=f13e474]: Extra high
+      - complementary "Preview of the dashboard's Appearance settings" [ref=f13e477]:
+        - generic [ref=f13e478]:
+          - button "Pick preview source" [ref=f13e479] [cursor=pointer]:
+            - img [ref=f13e480]
+            - img [ref=f13e484]
+          - generic [ref=f13e486]: localhost:5173/settings
+          - generic [ref=f13e487]:
+            - button "Edit" [ref=f13e488] [cursor=pointer]:
+              - img [ref=f13e489]
+            - button "Interact" [ref=f13e491] [cursor=pointer]:
+              - img [ref=f13e492]
+            - button "Reload" [ref=f13e494] [cursor=pointer]:
+              - img [ref=f13e495]
+            - button "Close" [ref=f13e499] [cursor=pointer]:
+              - img [ref=f13e500]
+        - generic [ref=f13e503]:
+          - generic [ref=f13e504]:
+            - generic [ref=f13e506]:
+              - generic "Home" [ref=f13e507] [cursor=pointer]:
+                - img [ref=f13e508]
+              - generic "Account" [ref=f13e510] [cursor=pointer]:
+                - img [ref=f13e511]
+              - generic "Appearance" [ref=f13e513] [cursor=pointer]:
+                - img [ref=f13e514]
+              - generic "Notifications" [ref=f13e516] [cursor=pointer]:
+                - img [ref=f13e517]
+              - generic "Billing" [ref=f13e519] [cursor=pointer]:
+                - img [ref=f13e520]
+            - generic "Settings" [ref=f13e523] [cursor=pointer]:
+              - img [ref=f13e524]
+          - generic [ref=f13e526]:
+            - generic [ref=f13e527]: Appearance
+            - generic [ref=f13e528]:
+              - generic [ref=f13e529]:
+                - generic [ref=f13e530]: Theme
+                - generic [ref=f13e531]: Choose how the dashboard looks.
+              - radiogroup "Theme" [ref=f13e532]:
+                - radio "Light" [checked] [ref=f13e533] [cursor=pointer]
+                - radio "Dark" [ref=f13e534] [cursor=pointer]
+            - generic [ref=f13e535]:
+              - generic [ref=f13e536]:
+                - generic [ref=f13e537]: Density
+                - generic [ref=f13e538]: Compact rows for power users.
+              - radiogroup "Density" [ref=f13e539]:
+                - radio "Default" [checked] [ref=f13e540] [cursor=pointer]
+                - radio "Compact" [ref=f13e541] [cursor=pointer]
+            - generic [ref=f13e542]:
+              - generic [ref=f13e543]:
+                - generic [ref=f13e544]: Reduce motion
+                - generic [ref=f13e545]: Disable animations and transitions.
+              - switch "Reduce motion" [ref=f13e546] [cursor=pointer]
+    - list [ref=f13e551]:
+      - listitem [ref=f13e552]:
+        - img "Zapier" [ref=f13e555]
+      - listitem [ref=f13e556]:
+        - img "PagerDuty" [ref=f13e559]
+      - listitem [ref=f13e560]:
+        - img "Workato" [ref=f13e563]
+      - listitem [ref=f13e564]:
+        - img "Notion" [ref=f13e567]
+    - generic [ref=f13e570]:
+      - heading "Claude Code を使い始める" [level=2] [ref=f13e573]:
+        - generic [ref=f13e574]: Claude Code を使い始める
+      - tablist [ref=f13e576]:
+        - tab "個人" [selected] [ref=f13e577] [cursor=pointer]:
+          - img [ref=f13e579]
+          - text: 個人
+        - tab "Team & Enterprise" [ref=f13e581] [cursor=pointer]:
+          - img [ref=f13e583]
+          - text: Team & Enterprise
+      - tabpanel "個人" [ref=f13e585]:
+        - generic [ref=f13e586]:
+          - generic [ref=f13e587]:
+            - heading "Pro" [level=3] [ref=f13e589]
+            - paragraph [ref=f13e590]: Claude CodeはPro planに含まれています。小規模なコードベースでの短期コーディングに最適です。
+          - generic [ref=f13e591]:
+            - generic [ref=f13e592]:
+              - generic [ref=f13e593]: $17
+              - paragraph [ref=f13e594]: 年間サブスクリプション割引適用時の月額（$200 一括請求）。月払いの場合は $20。
+            - link "Claudeを試す (opens in new tab)" [ref=f13e595] [cursor=pointer]:
+              - /url: https://claude.ai/login?plan=pro
+              - text: Claudeを試す
+              - generic [ref=f13e596]: (opens in new tab)
+        - generic [ref=f13e597]:
+          - generic [ref=f13e598]:
+            - heading "Max 5x" [level=3] [ref=f13e600]
+            - paragraph [ref=f13e601]: Claude Code は Max plan に含まれています。大規模なコードベースでの日常的な使用に優れたコストパフォーマンスを発揮します。
+          - generic [ref=f13e602]:
+            - generic [ref=f13e603]:
+              - generic [ref=f13e604]: $100
+              - paragraph [ref=f13e605]: 月額
+            - link "Claudeを試す (opens in new tab)" [ref=f13e606] [cursor=pointer]:
+              - /url: https://claude.ai/login?plan=max
+              - text: Claudeを試す
+              - generic [ref=f13e607]: (opens in new tab)
+        - generic [ref=f13e608]:
+          - generic [ref=f13e609]:
+            - heading "Max 20x" [level=3] [ref=f13e611]
+            - paragraph [ref=f13e612]: Max plan には Claude Code の使用量がさらに多く含まれています。Claude モデルへの最大限のアクセスを求めるパワーユーザーに最適です。
+          - generic [ref=f13e613]:
+            - generic [ref=f13e614]:
+              - generic [ref=f13e615]: $200
+              - paragraph [ref=f13e616]: 月額
+            - link "Claudeを試す (opens in new tab)" [ref=f13e617] [cursor=pointer]:
+              - /url: https://claude.ai/login?plan=max
+              - text: Claudeを試す
+              - generic [ref=f13e618]: (opens in new tab)
+      - paragraph [ref=f13e620]:
+        - link "使用量制限が適用されます" [ref=f13e621] [cursor=pointer]:
+          - /url: https://support.anthropic.com/en/articles/9797557-usage-limit-best-practices
+        - text: 。表示価格には該当する税金は含まれていません。価格およびプランは Anthropic の裁量により変更される場合があります。
+    - generic [ref=f13e624]:
+      - heading "最新の機能発表" [level=2] [ref=f13e627]
+      - generic [ref=f13e628]:
+        - generic [ref=f13e629]:
+          - link "ダイナミックワークフロー： 数十から数百の並列サブエージェントを実行し、結果があなたに届く前に確認することで、最も困難なタスクに対処します。 Blog May 28, 2026" [ref=f13e631] [cursor=pointer]:
+            - /url: https://claude.com/ja/blog/introducing-dynamic-workflows-in-claude-code
+            - heading "ダイナミックワークフロー： 数十から数百の並列サブエージェントを実行し、結果があなたに届く前に確認することで、最も困難なタスクに対処します。" [level=3] [ref=f13e632]:
+              - strong [ref=f13e633]: ダイナミックワークフロー：
+              - text: 数十から数百の並列サブエージェントを実行し、結果があなたに届く前に確認することで、最も困難なタスクに対処します。
+            - generic [ref=f13e634]:
+              - img [ref=f13e636]
+              - text: Blog
+              - generic [ref=f13e638]: May 28, 2026
+          - link "エージェントビュー： すべての Claude Code セッションを一元管理。 Blog May 11, 2026" [ref=f13e640] [cursor=pointer]:
+            - /url: https://claude.com/ja/blog/agent-view-in-claude-code
+            - heading "エージェントビュー： すべての Claude Code セッションを一元管理。" [level=3] [ref=f13e641]:
+              - strong [ref=f13e642]: エージェントビュー：
+              - text: すべての Claude Code セッションを一元管理。
+            - generic [ref=f13e643]:
+              - img [ref=f13e645]
+              - text: Blog
+              - generic [ref=f13e647]: May 11, 2026
+          - link "ルーティン：一度設定すれば、スケジュール実行、API 呼び出し、またはイベントへの応答として実行できます。 Blog Apr 14, 2026" [ref=f13e649] [cursor=pointer]:
+            - /url: https://claude.com/ja/blog/introducing-routines-in-claude-code
+            - heading "ルーティン：一度設定すれば、スケジュール実行、API 呼び出し、またはイベントへの応答として実行できます。" [level=3] [ref=f13e650]:
+              - strong [ref=f13e651]: ルーティン：
+              - text: 一度設定すれば、スケジュール実行、API 呼び出し、またはイベントへの応答として実行できます。
+            - generic [ref=f13e652]:
+              - img [ref=f13e654]
+              - text: Blog
+              - generic [ref=f13e656]: Apr 14, 2026
+          - link "コンピューター操作： Claudeがアプリを起動し、ブラウザを操作し、開発ツールを実行してタスクを完了します。 Blog Mar 23, 2026" [ref=f13e658] [cursor=pointer]:
+            - /url: https://claude.com/ja/blog/dispatch-and-computer-use
+            - heading "コンピューター操作： Claudeがアプリを起動し、ブラウザを操作し、開発ツールを実行してタスクを完了します。" [level=3] [ref=f13e659]:
+              - strong [ref=f13e660]: コンピューター操作：
+              - text: Claudeがアプリを起動し、ブラウザを操作し、開発ツールを実行してタスクを完了します。
+            - generic [ref=f13e661]:
+              - img [ref=f13e663]
+              - text: Blog
+              - generic [ref=f13e665]: Mar 23, 2026
+        - link "変更履歴を見る (opens in new tab)" [ref=f13e667] [cursor=pointer]:
+          - /url: https://code.claude.com/docs/ja/changelog
+          - text: 変更履歴を見る
+          - img [ref=f13e670]
+          - generic [ref=f13e672]: (opens in new tab)
+    - generic [ref=f13e675]:
+      - heading "Claude Code で何ができますか？" [level=2] [ref=f13e678]:
+        - generic [ref=f13e679]: Claude Code で何ができますか？
+      - generic [ref=f13e682]:
+        - generic [ref=f13e683]:
+          - button "Claude Code を入手する" [ref=f13e685] [cursor=pointer]:
+            - text: Claude Code を入手する
+            - img [ref=f13e688]
+          - button "Copy command to clipboard" [ref=f13e690] [cursor=pointer]:
+            - generic [ref=f13e692]: curl -fsSL https://claude.ai/install.sh | bash
+            - img [ref=f13e694]
+        - paragraph [ref=f13e696]:
+          - text: または
+          - link "ドキュメント" [ref=f13e697] [cursor=pointer]:
+            - /url: https://code.claude.com/docs/ja/overview
+          - text: を参照する
+      - generic [ref=f13e698]:
+        - generic [ref=f13e699]:
+          - tablist [ref=f13e701]:
+            - tab "Onboarding" [selected] [ref=f13e702] [cursor=pointer]:
+              - img [ref=f13e704]
+              - text: Onboarding
+            - tab "Triage issues" [ref=f13e706] [cursor=pointer]:
+              - img [ref=f13e708]
+              - text: Triage issues
+            - tab "Refactor code" [ref=f13e710] [cursor=pointer]:
+              - img [ref=f13e712]
+              - text: Refactor code
+          - code [ref=f13e722]:
+            - generic [ref=f13e723]: "> I'm new to this codebase. Can you explain it to me?"
+            - text: "⏺ I'll analyze the Excalidraw codebase structure and provide a high-level overview. ⏺ Analyze(what: \"Excalidraw codebase structure and provide a high-level overview of what it is, its main components, and how they're organized. Focus on understanding the project's purpose, architecture, and key features.\") Excalidraw is an open-source virtual whiteboard application with a hand-drawn style. It's designed for creating diagrams, wireframes, and collaborative drawings. ## Purpose - Web-based drawing tool with infinite canvas - Hand-drawn aesthetic with support for shapes, arrows, text - End-to-end encrypted collaboration - Works offline as a PWA (Progressive Web App) ## Architecture The project is organized as a monorepo with these main components: 1. Core Package (packages/excalidraw) - React component library for embedding Excalidraw in any application - Handles drawing, rendering, and core functionality - Uses roughjs for the hand-drawn style - Includes export capabilities (PNG, SVG) 2. Web Application (excalidraw-app/) - Full-featured web app at excalidraw.com - Built on top of the core package - Adds collaboration features, local storage, sharing 3. Support Packages - common - Shared utilities and constants - element - Element manipulation and type definitions - math - Mathematical functions for drawing - utils - General utility functions 4. Examples - Integration examples (Next.js, browser script) - Shows how to embed Excalidraw in different environments 5. Documentation (dev-docs/) - API documentation - Integration guides - Component documentation ## Key Features - Real-time collaboration with end-to-end encryption - Export to various formats (PNG, SVG, JSON) - Customizable drawing tools (rectangle, circle, arrows, freehand) - Dark mode support - Localization - Library of shapes and components - Arrow bindings and labels - Image support ## Technology Stack - React for UI - TypeScript for type safety - Firebase for collaboration backend - Jotai for state management - Vite for development and building - IndexedDB/LocalStorage for offline storage The architecture allows for both using Excalidraw as a component in other applications and as a standalone web application with additional features."
+        - list [ref=f13e725]:
+          - listitem [ref=f13e726]:
+            - heading "コードのオンボーディング" [level=3] [ref=f13e727]
+            - paragraph [ref=f13e728]: Claude Code は数秒でコードベース全体をマッピングし、内容を説明します。agentic search を使用してプロジェクトの構造と依存関係を把握するため、コンテキストファイルを手動で選択する必要がありません。
+          - listitem [ref=f13e729]:
+            - heading "Issue を PR に変換する" [level=3] [ref=f13e730]
+            - paragraph [ref=f13e731]: ツールの切り替えはもう不要です。Claude Code は GitHub、GitLab、およびコマンドラインツールと統合し、Issue の読み取り、コードの記述、テストの実行、PR の提出まで、ワークフロー全体をターミナルから一括して処理します。
+          - listitem [ref=f13e732]:
+            - heading "強力な編集を実現" [level=3] [ref=f13e733]
+            - paragraph [ref=f13e734]: Claude Code はコードベースと依存関係を深く理解しているため、確実に機能する強力なマルチファイル編集が可能です。
+    - generic [ref=f13e737]:
+      - heading "カスタマーのコーディング環境に合わせて対応" [level=2] [ref=f13e740]:
+        - generic [ref=f13e741]: カスタマーのコーディング環境に合わせて対応
+      - generic [ref=f13e742]:
+        - generic [ref=f13e743]:
+          - img "Claude Code running in a terminal" [ref=f13e745]
+          - generic [ref=f13e746]:
+            - heading "ターミナルから始める" [level=3] [ref=f13e747]
+            - paragraph [ref=f13e748]: 高性能なターミナル統合機能。あらゆる CLI ツールおよび IDE と連携します。
+            - generic [ref=f13e751]:
+              - button "Copy command to clipboard" [ref=f13e753] [cursor=pointer]:
+                - generic [ref=f13e755]: curl -fsSL https://claude.ai/install.sh | bash
+                - img [ref=f13e757]
+              - paragraph [ref=f13e759]:
+                - text: または
+                - link "ドキュメント" [ref=f13e760] [cursor=pointer]:
+                  - /url: https://code.claude.com/docs/ja/overview
+                - text: を参照する
+        - generic [ref=f13e761]:
+          - img "Claude Code extension in VS Code" [ref=f13e763]
+          - generic [ref=f13e764]:
+            - heading "エディタと統合する" [level=3] [ref=f13e765]
+            - paragraph [ref=f13e766]: VS Code（+ Cursor、Devin Desktop）および JetBrains IDE 向けのネイティブ拡張機能。
+            - group [ref=f13e768]:
+              - link "VS Code (opens in new tab)" [ref=f13e769] [cursor=pointer]:
+                - /url: https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+                - text: VS Code
+                - generic [ref=f13e770]: (opens in new tab)
+              - link "JetBrains (opens in new tab)" [ref=f13e771] [cursor=pointer]:
+                - /url: https://plugins.jetbrains.com/plugin/27310-claude-code-beta-
+                - text: JetBrains
+                - generic [ref=f13e772]: (opens in new tab)
+        - generic [ref=f13e773]:
+          - img "Claude Code on the web" [ref=f13e775]
+          - generic [ref=f13e776]:
+            - heading "どこからでもアクセス" [level=3] [ref=f13e777]
+            - paragraph [ref=f13e778]: ブラウザ、モバイルアプリ、またはデスクトップの Claude からすばやくアクセス。並行作業や外出先でのコーディングに最適です。
+            - group [ref=f13e780]:
+              - link "Open in browser (opens in new tab)" [ref=f13e781] [cursor=pointer]:
+                - /url: https://claude.ai/code
+                - text: Open in browser
+                - generic [ref=f13e782]: (opens in new tab)
+              - link "Download app" [ref=f13e783] [cursor=pointer]:
+                - /url: /ja/download
+    - generic [ref=f13e787]:
+      - heading "Slack でコーディングタスクを開始する" [level=2] [ref=f13e790]
+      - group [ref=f13e791]:
+        - link "Add to Slack (opens in new tab)" [ref=f13e792] [cursor=pointer]:
+          - /url: https://slack.com/oauth/v2/authorize?client_id=1601185624273.8899143856786&scope=app_mentions:read,assistant:write,channels:history,channels:read,chat:write,files:read,files:write,groups:history,groups:read,im:history,im:read,im:write,mpim:history,reactions:write,users:read,users:read.email,commands,search:read.public&user_scope=bookmarks:read,channels:history,channels:read,chat:write,emoji:read,files:read,groups:history,groups:read,groups:write,im:history,im:read,im:write,links:read,mpim:history,mpim:read,mpim:write,mpim:write.topic,pins:read,reactions:read,reactions:write,remote_files:read,team:read,users:read,users:read.email,search:read.public,search:read.private,search:read.im,search:read.mpim,search:read.files,search:read.users,canvases:read,canvases:write
+          - text: Add to Slack
+          - generic [ref=f13e793]: (opens in new tab)
+        - link "Learn more" [ref=f13e794] [cursor=pointer]:
+          - /url: /ja/claude-for-slack
+    - generic [ref=f13e796]:
+      - heading "開発者の声" [level=2] [ref=f13e798]:
+        - generic [ref=f13e799]: 開発者の声
+      - list [ref=f13e800]:
+        - listitem [ref=f13e801]:
+          - generic [ref=f13e802]:
+            - generic [ref=f13e803]:
+              - generic:
+                - img "Ramp"
+            - generic [ref=f13e804]:
+              - blockquote [ref=f13e805]:
+                - paragraph [ref=f13e806]: “Claude Code はチームのコーディング効率を劇的に向上させました。ノートブックで EDA コードを書いて、データの取得、モデルのトレーニング、基本的な指標での評価を行い、その後 Claude に Metaflow パイプラインへ変換するよう依頼できます。このプロセスにより、1 モデルあたり 1〜2 日分の定型作業（しばしば退屈な作業）を省くことができます。”
+              - paragraph [ref=f13e807]: Anton Biryukov、スタッフソフトウェアエンジニア
+              - link "事例を読む" [ref=f13e808] [cursor=pointer]:
+                - /url: /ja/customers/ramp
+        - listitem [ref=f13e809]:
+          - generic [ref=f13e810]:
+            - generic [ref=f13e811]:
+              - generic:
+                - img "Intercom"
+            - generic [ref=f13e812]:
+              - blockquote [ref=f13e813]:
+                - paragraph [ref=f13e814]: “Claude を活用することで、カスタマーサービスを単に自動化するだけでなく、真に人間的な品質へと高めることができます。これにより、サポートチームはカスタマー体験と真に価値ある対話の実現に向けて、より戦略的な思考を注ぐことができます。”
+              - paragraph [ref=f13e815]: Fergal Reid、AI 担当バイスプレジデント
+              - link "事例を読む" [ref=f13e816] [cursor=pointer]:
+                - /url: /ja/customers/intercom
+        - listitem [ref=f13e817]:
+          - generic [ref=f13e818]:
+            - img "Notion" [ref=f13e821]
+            - generic [ref=f13e822]:
+              - blockquote [ref=f13e823]:
+                - paragraph [ref=f13e824]: “Claude Code はチームのレベルを引き上げています。私たちは何をすべきかを判断し、Claude Code がエンドツーエンドで構築・検証できるようにプロセスを整えるだけです。今や私の仕事の大部分は、できるだけ多くの Claude Code のインスタンスを稼働させ続けることです。”
+              - paragraph [ref=f13e825]: Simon Last、共同創業者
+              - link "事例を読む" [ref=f13e826] [cursor=pointer]:
+                - /url: /ja/customers/notion
+    - generic [ref=f13e829]:
+      - list [ref=f13e831]:
+        - listitem [ref=f13e832]:
+          - generic [ref=f13e833]:
+            - generic:
+              - img "GitLab"
+        - listitem [ref=f13e834]:
+          - generic [ref=f13e835]:
+            - generic:
+              - img "Dynatrace"
+        - listitem [ref=f13e836]:
+          - generic [ref=f13e837]:
+            - generic:
+              - img "Kubernetes"
+        - listitem [ref=f13e838]:
+          - generic [ref=f13e839]:
+            - generic:
+              - img "Heroku"
+        - listitem [ref=f13e840]:
+          - generic [ref=f13e841]:
+            - generic:
+              - img "Stripe"
+        - listitem [ref=f13e842]:
+          - generic [ref=f13e843]:
+            - generic:
+              - img "Elastic"
+        - listitem [ref=f13e844]:
+          - generic [ref=f13e845]:
+            - generic:
+              - img "Terraform"
+        - listitem [ref=f13e846]:
+          - generic [ref=f13e847]:
+            - generic:
+              - img "Sentry"
+        - listitem [ref=f13e848]:
+          - generic [ref=f13e849]:
+            - generic:
+              - img "AWS"
+        - listitem [ref=f13e850]:
+          - generic [ref=f13e851]:
+            - generic:
+              - img "MongoDB"
+        - listitem [ref=f13e852]:
+          - generic [ref=f13e853]:
+            - generic:
+              - img "Atlassian"
+        - listitem [ref=f13e854]:
+          - generic [ref=f13e855]:
+            - generic:
+              - img "Datadog"
+      - generic [ref=f13e856]:
+        - heading "お気に入りのコマンドラインツールと連携" [level=2] [ref=f13e857]
+        - paragraph [ref=f13e858]: ターミナルこそ、実際の作業が行われる場所です。Claude Code は、デプロイ、データベース、モニタリング、バージョン管理など、開発を支えるツールと連携します。新たなインターフェースを増やすのではなく、既存のスタックをそのまま強化します。
+    - generic [ref=f13e861]:
+      - heading "FAQ" [level=2] [ref=f13e864]:
+        - generic [ref=f13e865]: FAQ
+      - generic [ref=f13e866]:
+        - generic [ref=f13e867]:
+          - heading "Claude を使い始めるにはどうすればよいですか？" [level=3] [ref=f13e868]:
+            - button "Claude を使い始めるにはどうすればよいですか？" [ref=f13e869] [cursor=pointer]:
+              - generic [ref=f13e870]: Claude を使い始めるにはどうすればよいですか？
+          - region "Claude を使い始めるにはどうすればよいですか？":
+            - paragraph [ref=f13e875]:
+              - text: Claude Code は、Claude Pro または Max plan、Team または Enterprise plan のプレミアムシート、あるいは Claude Console アカウントでご利用いただけます。
+              - link "Claude Code をダウンロード" [ref=f13e876] [cursor=pointer]:
+                - /url: https://code.claude.com/docs/ja/overview
+              - text: して、Claude または Console の認証情報でサインインしてください。
+        - generic [ref=f13e877]:
+          - heading "Claude Code はどのようなタスクに対応できますか？" [level=3] [ref=f13e878]:
+            - button "Claude Code はどのようなタスクに対応できますか？" [ref=f13e879] [cursor=pointer]:
+              - generic [ref=f13e880]: Claude Code はどのようなタスクに対応できますか？
+          - region "Claude Code はどのようなタスクに対応できますか？":
+            - paragraph [ref=f13e885]: Claude Code は、バグ修正やテストといった日常的な開発タスクから、深いコードベースへの理解を必要とするリファクタリングや機能実装といった大規模な作業まで、幅広く対応します。
+        - generic [ref=f13e886]:
+          - heading "Claude Code は既存のツールとどのように連携しますか？" [level=3] [ref=f13e887]:
+            - button "Claude Code は既存のツールとどのように連携しますか？" [ref=f13e888] [cursor=pointer]:
+              - generic [ref=f13e889]: Claude Code は既存のツールとどのように連携しますか？
+          - region "Claude Code は既存のツールとどのように連携しますか？":
+            - paragraph [ref=f13e894]: Claude Code はターミナル上で動作し、ワークフローを変えることなく、使い慣れた IDE や開発ツールと連携します。Git などのコマンドラインツールや、GitHub などの MCP サーバーを活用して、独自の機能を拡張することも可能です。
+        - generic [ref=f13e895]:
+          - heading "Claude Code のセキュリティは大丈夫ですか？" [level=3] [ref=f13e896]:
+            - button "Claude Code のセキュリティは大丈夫ですか？" [ref=f13e897] [cursor=pointer]:
+              - generic [ref=f13e898]: Claude Code のセキュリティは大丈夫ですか？
+          - region "Claude Code のセキュリティは大丈夫ですか？":
+            - paragraph [ref=f13e903]: はい。Claude Code はカスタマーのターミナル上でローカルに動作し、バックエンドサーバーやリモートのコードインデックスを必要とせず、モデル API に直接接続します。また、ファイルの変更やコマンドの実行前に必ず許可を求めます。
+        - generic [ref=f13e904]:
+          - heading "Claude Code を実行するためのシステム要件は何ですか？" [level=3] [ref=f13e905]:
+            - button "Claude Code を実行するためのシステム要件は何ですか？" [ref=f13e906] [cursor=pointer]:
+              - generic [ref=f13e907]: Claude Code を実行するためのシステム要件は何ですか？
+          - region "Claude Code を実行するためのシステム要件は何ですか？":
+            - paragraph [ref=f13e912]:
+              - text: Claude Code は macOS、Linux、Windows で動作します。
+              - link "システム要件の全詳細をご確認ください" [ref=f13e913] [cursor=pointer]:
+                - /url: https://docs.claude.com/en/docs/claude-code/setup#system-requirements
+              - text: 。
+        - generic [ref=f13e914]:
+          - heading "Claude Code の料金はいくらですか？" [level=3] [ref=f13e915]:
+            - button "Claude Code の料金はいくらですか？" [ref=f13e916] [cursor=pointer]:
+              - generic [ref=f13e917]: Claude Code の料金はいくらですか？
+          - region "Claude Code の料金はいくらですか？":
+            - paragraph [ref=f13e922]:
+              - text: Claude Console アカウントと組み合わせて使用する場合、Claude Code は
+              - link "標準 API 料金" [ref=f13e923] [cursor=pointer]:
+                - /url: https://claude.com/ja/pricing#api
+              - text: で API トークンを消費します。
+        - generic [ref=f13e924]:
+          - heading "Claude Code は Claude デスクトップアプリと連携できますか？" [level=3] [ref=f13e925]:
+            - button "Claude Code は Claude デスクトップアプリと連携できますか？" [ref=f13e926] [cursor=pointer]:
+              - generic [ref=f13e927]: Claude Code は Claude デスクトップアプリと連携できますか？
+          - region "Claude Code は Claude デスクトップアプリと連携できますか？":
+            - paragraph [ref=f13e932]:
+              - text: はい。Max、Pro、Team、Enterprise のカスタマーは、
+              - link "Claude デスクトップアプリ" [ref=f13e933] [cursor=pointer]:
+                - /url: https://claude.com/ja/download
+              - text: で Claude Code をご利用いただけます。
+        - generic [ref=f13e934]:
+          - heading "Claude Code の fast mode とは何ですか？" [level=3] [ref=f13e935]:
+            - button "Claude Code の fast mode とは何ですか？" [ref=f13e936] [cursor=pointer]:
+              - generic [ref=f13e937]: Claude Code の fast mode とは何ですか？
+          - region "Claude Code の fast mode とは何ですか？":
+            - generic [ref=f13e941]:
+              - paragraph [ref=f13e942]: Fast mode は Opus 4.8 向けの高速構成で、モデルを 2.5 倍高速化しますが、トークンあたりのコストは高くなります。Fast mode の利用条件：
+              - list [ref=f13e943]:
+                - listitem [ref=f13e944]: Claude Code でリサーチプレビューとして提供中（100 万トークンあたり $30/$150）。
+                - listitem [ref=f13e945]: 消費量ベースのプラン。
+                - listitem [ref=f13e946]: サブスクリプションプランご利用のカスタマー向けの使用クレジットによるご利用。
+    - generic [ref=f13e950]:
+      - heading "技術的な詳細を確認する" [level=2] [ref=f13e953]:
+        - generic [ref=f13e954]: 技術的な詳細を確認する
+      - generic [ref=f13e955]:
+        - link "Claude Code ドキュメント Developer docs" [ref=f13e957] [cursor=pointer]:
+          - /url: https://code.claude.com/docs/ja/overview
+          - heading "Claude Code ドキュメント" [level=3] [ref=f13e958]
+          - generic [ref=f13e959]:
+            - img [ref=f13e961]
+            - text: Developer docs
+        - link "一般的なワークフロー Developer docs" [ref=f13e964] [cursor=pointer]:
+          - /url: https://code.claude.com/docs/ja/common-workflows
+          - heading "一般的なワークフロー" [level=3] [ref=f13e965]
+          - generic [ref=f13e966]:
+            - img [ref=f13e968]
+            - text: Developer docs
+        - link "CLAUDE.md ファイルの活用 Blog" [ref=f13e971] [cursor=pointer]:
+          - /url: https://claude.com/ja/blog/using-claude-md-files
+          - heading "CLAUDE.md ファイルの活用" [level=3] [ref=f13e972]
+          - generic [ref=f13e973]:
+            - img [ref=f13e975]
+            - text: Blog
+        - link "agentic coding 入門 Blog" [ref=f13e978] [cursor=pointer]:
+          - /url: https://claude.com/ja/blog/introduction-to-agentic-coding
+          - heading "agentic coding 入門" [level=3] [ref=f13e979]
+          - generic [ref=f13e980]:
+            - img [ref=f13e982]
+            - text: Blog
+        - link "Anthropic のチームが Claude Code を活用する方法 Blog" [ref=f13e985] [cursor=pointer]:
+          - /url: https://www.anthropic.com/news/how-anthropic-teams-use-claude-code
+          - heading "Anthropic のチームが Claude Code を活用する方法" [level=3] [ref=f13e986]
+          - generic [ref=f13e987]:
+            - img [ref=f13e989]
+            - text: Blog
+        - link "Claude でソフトウェアのバグをより迅速に修正 Blog" [ref=f13e992] [cursor=pointer]:
+          - /url: https://claude.com/ja/blog/fix-software-bugs-faster-with-claude
+          - heading "Claude でソフトウェアのバグをより迅速に修正" [level=3] [ref=f13e993]
+          - generic [ref=f13e994]:
+            - img [ref=f13e996]
+            - text: Blog
+    - generic [ref=f13e1000]:
+      - generic [ref=f13e1001]:
+        - heading "創造的な作業に集中し、必要なものは維持する。" [level=2] [ref=f13e1002]
+        - paragraph [ref=f13e1003]: 作業環境で Claude Code を活用する
+        - generic [ref=f13e1006]:
+          - generic [ref=f13e1007]:
+            - button "Claude Code を入手する" [ref=f13e1009] [cursor=pointer]:
+              - text: Claude Code を入手する
+              - img [ref=f13e1012]
+            - button "Copy command to clipboard" [ref=f13e1014] [cursor=pointer]:
+              - generic [ref=f13e1016]: curl -fsSL https://claude.ai/install.sh | bash
+              - img [ref=f13e1018]
+          - paragraph [ref=f13e1020]:
+            - text: または
+            - link "ドキュメント" [ref=f13e1021] [cursor=pointer]:
+              - /url: https://code.claude.com/docs/ja/overview
+            - text: を参照する
+      - generic [ref=f13e1022]:
+        - heading "開発者向けニュースレターを受け取る" [level=3] [ref=f13e1024]
+        - paragraph [ref=f13e1025]: 製品アップデート、使い方ガイド、コミュニティスポットライトなど。毎月カスタマーの受信箱にお届けします。
+        - generic [ref=f13e1027]:
+          - textbox "メールアドレス" [ref=f13e1028]:
+            - /placeholder: メールアドレスを入力
+          - button "購読する" [disabled] [ref=f13e1029]:
+            - img [ref=f13e1032]
+        - paragraph [ref=f13e1034]: 毎月の開発者向けニュースレターの受け取りを希望される場合は、メールアドレスをご入力ください。いつでも配信を停止できます。
+  - contentinfo [ref=f13e1035]:
+    - generic [ref=f13e1036]:
+      - generic [ref=f13e1037]:
+        - generic [ref=f13e1038]:
+          - generic [ref=f13e1039]:
+            - link "Claude" [ref=f13e1040] [cursor=pointer]:
+              - /url: /
+              - img "Claude" [ref=f13e1041]
+            - generic [ref=f13e1045]:
+              - textbox "Ask Claude" [ref=f13e1046]:
+                - /placeholder: How can I help you today?
+              - button "Submit" [ref=f13e1047] [cursor=pointer]:
+                - img [ref=f13e1050]
+          - generic [ref=f13e1052]:
+            - img "By Anthropic" [ref=f13e1053]
+            - paragraph [ref=f13e1065]: © 2026 Anthropic PBC
+        - generic [ref=f13e1067]:
+          - generic [ref=f13e1068]:
+            - generic [ref=f13e1069]:
+              - heading "製品" [level=2] [ref=f13e1070]
+              - list [ref=f13e1071]:
+                - listitem [ref=f13e1072]:
+                  - link "Claude" [ref=f13e1073] [cursor=pointer]:
+                    - /url: /ja/product/overview
+                - listitem [ref=f13e1074]:
+                  - link "Claude Code" [ref=f13e1075] [cursor=pointer]:
+                    - /url: /ja/product/claude-code
+                - listitem [ref=f13e1076]:
+                  - link "Claude Code for Enterprise" [ref=f13e1077] [cursor=pointer]:
+                    - /url: /ja/product/claude-code/enterprise
+                - listitem [ref=f13e1078]:
+                  - link "Claude Cowork" [ref=f13e1079] [cursor=pointer]:
+                    - /url: /ja/product/cowork
+                - listitem [ref=f13e1080]:
+                  - link "Claude Security" [ref=f13e1081] [cursor=pointer]:
+                    - /url: /ja/product/claude-security
+                - listitem [ref=f13e1082]:
+                  - link "Pro plan" [ref=f13e1083] [cursor=pointer]:
+                    - /url: /ja/pricing/pro
+                - listitem [ref=f13e1084]:
+                  - link "Max plan" [ref=f13e1085] [cursor=pointer]:
+                    - /url: /ja/pricing/max
+                - listitem [ref=f13e1086]:
+                  - link "Team plan" [ref=f13e1087] [cursor=pointer]:
+                    - /url: /ja/pricing/team
+                - listitem [ref=f13e1088]:
+                  - link "Enterprise plan" [ref=f13e1089] [cursor=pointer]:
+                    - /url: /ja/pricing/enterprise
+                - listitem [ref=f13e1090]:
+                  - link "アプリをダウンロード" [ref=f13e1091] [cursor=pointer]:
+                    - /url: /ja/download
+                - listitem [ref=f13e1092]:
+                  - link "料金" [ref=f13e1093] [cursor=pointer]:
+                    - /url: /ja/pricing
+                - listitem [ref=f13e1094]:
+                  - link "ログイン" [ref=f13e1095] [cursor=pointer]:
+                    - /url: https://claude.ai/login
+            - generic [ref=f13e1096]:
+              - heading "機能" [level=2] [ref=f13e1097]
+              - list [ref=f13e1098]:
+                - listitem [ref=f13e1099]:
+                  - link "Claude for Chrome" [ref=f13e1100] [cursor=pointer]:
+                    - /url: /ja/claude-for-chrome
+                - listitem [ref=f13e1101]:
+                  - link "Claude for Slack" [ref=f13e1102] [cursor=pointer]:
+                    - /url: /ja/claude-for-slack
+                - listitem [ref=f13e1103]:
+                  - link "Claude for Microsoft 365" [ref=f13e1104] [cursor=pointer]:
+                    - /url: /ja/claude-for-microsoft-365
+                - listitem [ref=f13e1105]:
+                  - link "スキル" [ref=f13e1106] [cursor=pointer]:
+                    - /url: /ja/skills
+            - generic [ref=f13e1107]:
+              - heading "モデル" [level=2] [ref=f13e1108]
+              - list [ref=f13e1109]:
+                - listitem [ref=f13e1110]:
+                  - link "Mythos Preview" [ref=f13e1111] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/glasswing
+                - listitem [ref=f13e1112]:
+                  - link "Opus" [ref=f13e1113] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/claude/opus
+                - listitem [ref=f13e1114]:
+                  - link "Sonnet" [ref=f13e1115] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/claude/sonnet
+                - listitem [ref=f13e1116]:
+                  - link "Haiku" [ref=f13e1117] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/claude/haiku
+          - generic [ref=f13e1118]:
+            - generic [ref=f13e1119]:
+              - heading "ソリューション" [level=2] [ref=f13e1120]
+              - list [ref=f13e1121]:
+                - listitem [ref=f13e1122]:
+                  - link "AIエージェント" [ref=f13e1123] [cursor=pointer]:
+                    - /url: /ja/solutions/agents
+                - listitem [ref=f13e1124]:
+                  - link "コード現代化" [ref=f13e1125] [cursor=pointer]:
+                    - /url: /ja/solutions/code-modernization
+                - listitem [ref=f13e1126]:
+                  - link "コーディング" [ref=f13e1127] [cursor=pointer]:
+                    - /url: /ja/solutions/coding
+                - listitem [ref=f13e1128]:
+                  - link "カスタマーサポート" [ref=f13e1129] [cursor=pointer]:
+                    - /url: /ja/solutions/customer-support
+                - listitem [ref=f13e1130]:
+                  - link "教育" [ref=f13e1131] [cursor=pointer]:
+                    - /url: /ja/solutions/education
+                - listitem [ref=f13e1132]:
+                  - link "金融サービス" [ref=f13e1133] [cursor=pointer]:
+                    - /url: /ja/solutions/financial-services
+                - listitem [ref=f13e1134]:
+                  - link "政府機関" [ref=f13e1135] [cursor=pointer]:
+                    - /url: /ja/solutions/government
+                - listitem [ref=f13e1136]:
+                  - link "ヘルスケア" [ref=f13e1137] [cursor=pointer]:
+                    - /url: /ja/solutions/healthcare
+                - listitem [ref=f13e1138]:
+                  - link "法務" [ref=f13e1139] [cursor=pointer]:
+                    - /url: /ja/solutions/legal
+                - listitem [ref=f13e1140]:
+                  - link "ライフサイエンス" [ref=f13e1141] [cursor=pointer]:
+                    - /url: /ja/solutions/life-sciences
+                - listitem [ref=f13e1142]:
+                  - link "非営利団体" [ref=f13e1143] [cursor=pointer]:
+                    - /url: /ja/solutions/nonprofits
+                - listitem [ref=f13e1144]:
+                  - link "セキュリティ" [ref=f13e1145] [cursor=pointer]:
+                    - /url: /ja/solutions/security
+                - listitem [ref=f13e1146]:
+                  - link "小規模ビジネス" [ref=f13e1147] [cursor=pointer]:
+                    - /url: /ja/solutions/small-business
+            - generic [ref=f13e1148]:
+              - heading "Claude Platform" [level=2] [ref=f13e1149]
+              - list [ref=f13e1150]:
+                - listitem [ref=f13e1151]:
+                  - link "概要" [ref=f13e1152] [cursor=pointer]:
+                    - /url: /ja/platform/api
+                - listitem [ref=f13e1153]:
+                  - link "開発者向けドキュメント" [ref=f13e1154] [cursor=pointer]:
+                    - /url: https://platform.claude.com/ja/docs
+                - listitem [ref=f13e1155]:
+                  - link "料金" [ref=f13e1156] [cursor=pointer]:
+                    - /url: /ja/pricing#api
+                - listitem [ref=f13e1157]:
+                  - link "マーケットプレイス" [ref=f13e1158] [cursor=pointer]:
+                    - /url: /ja/platform/marketplace
+                - listitem [ref=f13e1159]:
+                  - link "Claude on AWS" [ref=f13e1160] [cursor=pointer]:
+                    - /url: /ja/partners/amazon-bedrock
+                - listitem [ref=f13e1161]:
+                  - link "Google Cloud's Vertex AI" [ref=f13e1162] [cursor=pointer]:
+                    - /url: /ja/partners/google-cloud-vertex-ai
+                - listitem [ref=f13e1163]:
+                  - link "Microsoft Foundry" [ref=f13e1164] [cursor=pointer]:
+                    - /url: /ja/partners/microsoft-foundry
+                - listitem [ref=f13e1165]:
+                  - link "地域コンプライアンス" [ref=f13e1166] [cursor=pointer]:
+                    - /url: /ja/regional-compliance
+                - listitem [ref=f13e1167]:
+                  - link "コンソールログイン" [ref=f13e1168] [cursor=pointer]:
+                    - /url: https://platform.claude.com/ja/
+          - generic [ref=f13e1169]:
+            - generic [ref=f13e1170]:
+              - heading "リソース" [level=2] [ref=f13e1171]
+              - list [ref=f13e1172]:
+                - listitem [ref=f13e1173]:
+                  - link "ブログ" [ref=f13e1174] [cursor=pointer]:
+                    - /url: /ja/blog
+                - listitem [ref=f13e1175]:
+                  - link "Claude パートナーネットワーク" [ref=f13e1176] [cursor=pointer]:
+                    - /url: /ja/partners
+                - listitem [ref=f13e1177]:
+                  - link "コミュニティ" [ref=f13e1178] [cursor=pointer]:
+                    - /url: https://community.anthropic.com
+                - listitem [ref=f13e1179]:
+                  - link "コネクタ" [ref=f13e1180] [cursor=pointer]:
+                    - /url: /ja/connectors
+                - listitem [ref=f13e1181]:
+                  - link "コース" [ref=f13e1182] [cursor=pointer]:
+                    - /url: /ja/courses
+                - listitem [ref=f13e1183]:
+                  - link "顧客事例" [ref=f13e1184] [cursor=pointer]:
+                    - /url: /ja/customers
+                - listitem [ref=f13e1185]:
+                  - link "Anthropic のエンジニアリング" [ref=f13e1186] [cursor=pointer]:
+                    - /url: /ja/engineering
+                - listitem [ref=f13e1187]:
+                  - link "イベント" [ref=f13e1188] [cursor=pointer]:
+                    - /url: /ja/events
+                - listitem [ref=f13e1189]:
+                  - link "プラグイン" [ref=f13e1190] [cursor=pointer]:
+                    - /url: /ja/plugins
+                - listitem [ref=f13e1191]:
+                  - link "Claude で提供" [ref=f13e1192] [cursor=pointer]:
+                    - /url: /ja/powered-by-claude
+                - listitem [ref=f13e1193]:
+                  - link "サービスパートナー" [ref=f13e1194] [cursor=pointer]:
+                    - /url: /ja/service-partners
+                - listitem [ref=f13e1195]:
+                  - link "スタートアッププログラム" [ref=f13e1196] [cursor=pointer]:
+                    - /url: /ja/startups
+                - listitem [ref=f13e1197]:
+                  - link "チュートリアル" [ref=f13e1198] [cursor=pointer]:
+                    - /url: /ja/tutorials
+                - listitem [ref=f13e1199]:
+                  - link "ユースケース" [ref=f13e1200] [cursor=pointer]:
+                    - /url: /ja/use-cases
+            - generic [ref=f13e1201]:
+              - heading "企業" [level=2] [ref=f13e1202]
+              - list [ref=f13e1203]:
+                - listitem [ref=f13e1204]:
+                  - link "Anthropic" [ref=f13e1205] [cursor=pointer]:
+                    - /url: https://www.anthropic.com
+                - listitem [ref=f13e1206]:
+                  - link "採用情報" [ref=f13e1207] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/careers
+                - listitem [ref=f13e1208]:
+                  - link "Economic Futures" [ref=f13e1209] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/economic-futures
+                - listitem [ref=f13e1210]:
+                  - link "研究" [ref=f13e1211] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/research
+                - listitem [ref=f13e1212]:
+                  - link "ニュース" [ref=f13e1213] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/news
+                - listitem [ref=f13e1214]:
+                  - link "Responsible Scaling Policy" [ref=f13e1215] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/responsible-scaling-policy
+                - listitem [ref=f13e1216]:
+                  - link "セキュリティとコンプライアンス" [ref=f13e1217] [cursor=pointer]:
+                    - /url: /ja/security
+                - listitem [ref=f13e1218]:
+                  - link "透明性" [ref=f13e1219] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/transparency
+          - generic [ref=f13e1220]:
+            - generic [ref=f13e1221]:
+              - heading "ヘルプとセキュリティ" [level=2] [ref=f13e1222]
+              - list [ref=f13e1223]:
+                - listitem [ref=f13e1224]:
+                  - link "利用可能性" [ref=f13e1225] [cursor=pointer]:
+                    - /url: /ja/availability
+                - listitem [ref=f13e1226]:
+                  - link "稼働状況" [ref=f13e1227] [cursor=pointer]:
+                    - /url: https://status.anthropic.com
+                - listitem [ref=f13e1228]:
+                  - link "サポートセンター" [ref=f13e1229] [cursor=pointer]:
+                    - /url: https://support.anthropic.com
+            - generic [ref=f13e1230]:
+              - heading "利用規約とポリシー" [level=2] [ref=f13e1231]
+              - list [ref=f13e1232]:
+                - listitem [ref=f13e1233]:
+                  - link "プライバシー設定" [ref=f13e1234] [cursor=pointer]:
+                    - /url: /ja/privacy-choices
+                - listitem [ref=f13e1235]:
+                  - link "プライバシーポリシー" [ref=f13e1236] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/policies/privacy
+                - listitem [ref=f13e1237]:
+                  - link "責任ある脆弱性報告ポリシー" [ref=f13e1238] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/policies/responsible-disclosure
+                - listitem [ref=f13e1239]:
+                  - link "利用規約：商用" [ref=f13e1240] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/policies/commercial-terms
+                - listitem [ref=f13e1241]:
+                  - link "利用規約：個人" [ref=f13e1242] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/policies/consumer-terms
+                - listitem [ref=f13e1243]:
+                  - link "使用ポリシー" [ref=f13e1244] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/policies/aup
+      - generic [ref=f13e1245]:
+        - separator [ref=f13e1246]
+        - generic [ref=f13e1247]:
+          - generic [ref=f13e1248]:
+            - link "Instagram" [ref=f13e1249] [cursor=pointer]:
+              - /url: https://www.instagram.com/claudeai
+              - img [ref=f13e1250]
+            - link "LinkedIn" [ref=f13e1252] [cursor=pointer]:
+              - /url: https://www.linkedin.com/showcase/claude/
+              - img [ref=f13e1253]
+            - link "X (Twitter)" [ref=f13e1255] [cursor=pointer]:
+              - /url: https://x.com/claudeai
+              - img [ref=f13e1256]
+            - link "YouTube" [ref=f13e1258] [cursor=pointer]:
+              - /url: https://www.youtube.com/@anthropic-ai
+              - img [ref=f13e1259]
+          - 'button "Language: 日本語" [ref=f13e1263] [cursor=pointer]':
+            - img [ref=f13e1265]
+            - generic [ref=f13e1267]: 日本語
+            - img [ref=f13e1269]

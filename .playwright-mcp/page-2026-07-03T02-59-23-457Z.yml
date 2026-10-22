@@ -1,0 +1,324 @@
+- generic [active] [ref=f26e1]:
+  - banner [ref=f26e2]:
+    - generic [ref=f26e3]:
+      - link "frural トップページへ" [ref=f26e5] [cursor=pointer]:
+        - /url: /
+        - text: frural
+      - navigation "メインナビゲーション" [ref=f26e6]:
+        - list [ref=f26e7]:
+          - listitem [ref=f26e8]:
+            - link "Home" [ref=f26e9] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f26e10]:
+            - link "Services" [ref=f26e11] [cursor=pointer]:
+              - /url: /services
+          - listitem [ref=f26e12]:
+            - link "Blog" [ref=f26e13] [cursor=pointer]:
+              - /url: /blog
+          - listitem [ref=f26e14]:
+            - link "About" [ref=f26e15] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=f26e16]:
+            - link "Contact" [ref=f26e17] [cursor=pointer]:
+              - /url: /contact
+  - main [ref=f26e18]:
+    - article [ref=f26e20]:
+      - generic [ref=f26e21]:
+        - link "AI・テクノロジー" [ref=f26e22] [cursor=pointer]:
+          - /url: /blog?category=ai
+        - heading "Claude Desktopのインストールと設定ガイド｜MCPで外部ツールとつなげる方法も解説" [level=1] [ref=f26e23]
+        - generic [ref=f26e24]:
+          - time [ref=f26e25]: 2026.07.03
+          - generic [ref=f26e26]: 11 min read
+          - generic [ref=f26e27]: ryusei_ueda
+      - generic [ref=f26e28]:
+        - paragraph [ref=f26e29]:
+          - text: 「ChatGPTは使ったことあるけど、Claudeってどうなの？」という方に向けて、
+          - strong [ref=f26e30]: Anthropic社が開発したAIアシスタント「Claude」のデスクトップアプリ（Claude Desktop）のインストール方法
+          - text: と、さらに一歩進んだ使い方として
+          - strong [ref=f26e31]: MCP（Model Context Protocol）による外部ツール連携
+          - text: まで、画像付きで丁寧に解説します。
+        - paragraph [ref=f26e32]:
+          - strong [ref=f26e33]: この記事でわかること
+        - list [ref=f26e34]:
+          - listitem [ref=f26e35]: Claude Desktopとは何か、ブラウザ版との違い
+          - listitem [ref=f26e36]: macOS・Windows へのインストール手順（5分以内）
+          - listitem [ref=f26e37]: MCPとは何か、なぜ便利なのか
+          - listitem [ref=f26e38]: MCPを使ってPCのファイルやWebにアクセスさせる設定方法
+        - separator [ref=f26e39]
+        - heading "Claude Desktopとは？" [level=2] [ref=f26e40]
+        - paragraph [ref=f26e41]:
+          - text: Claude Desktopは、AIアシスタント「Claude」をPCに直接インストールして使えるアプリです。ブラウザを開かなくても、
+          - strong [ref=f26e42]: デスクトップからすぐにClaudeに話しかけられる
+          - text: のが最大の特徴です。
+        - figure [ref=f26e43]:
+          - table [ref=f26e44]:
+            - rowgroup [ref=f26e45]:
+              - row "ブラウザ版（claude.ai） Claude Desktop" [ref=f26e46]:
+                - columnheader [ref=f26e47]
+                - columnheader "ブラウザ版（claude.ai）" [ref=f26e48]
+                - columnheader "Claude Desktop" [ref=f26e49]
+            - rowgroup [ref=f26e50]:
+              - row "起動の手軽さ ブラウザを開く必要あり アプリを開くだけ" [ref=f26e51]:
+                - cell "起動の手軽さ" [ref=f26e52]
+                - cell "ブラウザを開く必要あり" [ref=f26e53]
+                - cell "アプリを開くだけ" [ref=f26e54]
+              - row "ファイル連携 手動でアップロード MCPで自動連携可能" [ref=f26e55]:
+                - cell "ファイル連携" [ref=f26e56]
+                - cell "手動でアップロード" [ref=f26e57]
+                - cell "MCPで自動連携可能" [ref=f26e58]
+              - row "外部ツール接続 限定的 MCP経由で多数対応" [ref=f26e59]:
+                - cell "外部ツール接続" [ref=f26e60]
+                - cell "限定的" [ref=f26e61]
+                - cell "MCP経由で多数対応" [ref=f26e62]
+              - row "オフライン 不可 不可（ネット必須）" [ref=f26e63]:
+                - cell "オフライン" [ref=f26e64]
+                - cell "不可" [ref=f26e65]
+                - cell "不可（ネット必須）" [ref=f26e66]
+        - paragraph [ref=f26e67]:
+          - text: 特に
+          - strong [ref=f26e68]: MCP（後述）に対応している
+          - text: 点がDesktop版の大きな強みで、PCのフォルダにあるファイルを直接読み書きしたり、GitHubやSlackと連携させたりすることができます。
+        - separator [ref=f26e69]
+        - heading "Step 1：Claude Desktopをダウンロードする" [level=2] [ref=f26e70]
+        - paragraph [ref=f26e71]: まず公式サイトからインストーラーをダウンロードします。
+        - list [ref=f26e72]:
+          - listitem [ref=f26e73]:
+            - text: ブラウザで
+            - strong [ref=f26e74]: claude.com/download
+            - text: を開く
+          - listitem [ref=f26e75]: 「Download for macOS」（Macの場合）または「Download」（Windowsの場合）をクリック
+        - figure "claude.com/download — macOS・Windows・Linux に対応" [ref=f26e76]:
+          - img "Claude Desktop ダウンロードページ" [ref=f26e77]
+          - generic [ref=f26e78]: claude.com/download — macOS・Windows・Linux に対応
+        - paragraph [ref=f26e79]: ページには macOS / Windows (x64) / Windows (arm64) / Linux の選択肢があります。よくわからなければ、お使いのOS名のボタンをクリックすれば大丈夫です。
+        - blockquote [ref=f26e80]:
+          - paragraph [ref=f26e81]:
+            - strong [ref=f26e82]: Windows の方へ：
+            - text: 最近のSurface・Copilot+ PCなどは「arm64」版を使います。通常のIntelやRyzen搭載PCは「x64」版をダウンロードしてください。
+        - separator [ref=f26e83]
+        - heading "Step 2：インストールする" [level=2] [ref=f26e84]
+        - heading "macOSの場合" [level=3] [ref=f26e85]
+        - list [ref=f26e86]:
+          - listitem [ref=f26e87]:
+            - text: ダウンロードされた
+            - code [ref=f26e88]: .dmg
+            - text: ファイルをダブルクリックして開く
+          - listitem [ref=f26e89]: 「Claude」アイコンを「Applications」フォルダへドラッグ＆ドロップ
+          - listitem [ref=f26e90]: Launchpad または Spotlight（Command + Space）から「Claude」を起動
+          - listitem [ref=f26e91]: 初回起動時に「開発元を確認できません」と出た場合 → システム設定 → プライバシーとセキュリティ → 「このまま開く」をクリック
+        - heading "Windowsの場合" [level=3] [ref=f26e92]
+        - list [ref=f26e93]:
+          - listitem [ref=f26e94]:
+            - text: ダウンロードされた
+            - code [ref=f26e95]: .exe
+            - text: ファイルをダブルクリック
+          - listitem [ref=f26e96]: 「このアプリがデバイスに変更を加えることを許可しますか？」→「はい」
+          - listitem [ref=f26e97]: インストールが自動で進み、完了するとデスクトップにショートカットが作成される
+          - listitem [ref=f26e98]: ショートカットをダブルクリックして起動
+        - separator [ref=f26e99]
+        - heading "Step 3：アカウントを作成してログインする" [level=2] [ref=f26e100]
+        - paragraph [ref=f26e101]:
+          - text: Claude Desktopの使用には
+          - strong [ref=f26e102]: Anthropicのアカウント
+          - text: が必要です（無料プランあり）。
+        - figure "Googleアカウントや Apple ID、メールアドレスでサインイン可能" [ref=f26e103]:
+          - img "Claudeのログイン画面" [ref=f26e104]
+          - generic [ref=f26e105]: Googleアカウントや Apple ID、メールアドレスでサインイン可能
+        - list [ref=f26e106]:
+          - listitem [ref=f26e107]: アプリを起動するとログイン画面が表示される
+          - listitem [ref=f26e108]: 「Googleで続ける」か「メールアドレスで登録」を選択
+          - listitem [ref=f26e109]: 初めての方は「アカウントを作成」から登録（メールアドレス＋パスワードでOK）
+          - listitem [ref=f26e110]: メール認証を完了させてログイン
+        - paragraph [ref=f26e111]: ログインできたら、あとはチャット画面にメッセージを打ち込むだけ。ブラウザ版と同じ感覚で使えます。
+        - blockquote [ref=f26e112]:
+          - paragraph [ref=f26e113]:
+            - strong [ref=f26e114]: 無料プランでも使えます。
+            - text: ただしメッセージ数に上限があります（数時間で制限がリセットされます）。頻繁に使う場合は Pro プラン（月額約3,000円）がおすすめです。
+        - separator [ref=f26e115]
+        - heading "MCP（Model Context Protocol）とは？" [level=2] [ref=f26e116]
+        - paragraph [ref=f26e117]:
+          - text: ここからが Claude Desktop の本番です。
+          - strong [ref=f26e118]: MCP（Model Context Protocol）
+          - text: を使うと、Claude に外部の情報ソースやツールへのアクセス権を与えられます。
+        - figure "modelcontextprotocol.io — MCP の公式ドキュメントサイト" [ref=f26e119]:
+          - img "Model Context Protocol 公式ドキュメント" [ref=f26e120]
+          - generic [ref=f26e121]: modelcontextprotocol.io — MCP の公式ドキュメントサイト
+        - paragraph [ref=f26e122]:
+          - text: 簡単に言うと、
+          - strong [ref=f26e123]: 「Claudeが使える道具を増やす仕組み」
+          - text: です。
+        - figure [ref=f26e124]:
+          - table [ref=f26e125]:
+            - rowgroup [ref=f26e126]:
+              - row "MCPサーバー例 Claudeができるようになること" [ref=f26e127]:
+                - columnheader "MCPサーバー例" [ref=f26e128]
+                - columnheader "Claudeができるようになること" [ref=f26e129]
+            - rowgroup [ref=f26e130]:
+              - row "ファイルシステム PC上のフォルダを読んだり、ファイルを作成・編集できる" [ref=f26e131]:
+                - cell "ファイルシステム" [ref=f26e132]
+                - cell "PC上のフォルダを読んだり、ファイルを作成・編集できる" [ref=f26e133]
+              - row "GitHub リポジトリのコード読み取り、PR作成、Issue管理" [ref=f26e134]:
+                - cell "GitHub" [ref=f26e135]
+                - cell "リポジトリのコード読み取り、PR作成、Issue管理" [ref=f26e136]
+              - row "Slack チャンネルの読み取り、メッセージ送信" [ref=f26e137]:
+                - cell "Slack" [ref=f26e138]
+                - cell "チャンネルの読み取り、メッセージ送信" [ref=f26e139]
+              - row "PostgreSQL データベースにクエリを実行できる" [ref=f26e140]:
+                - cell "PostgreSQL" [ref=f26e141]
+                - cell "データベースにクエリを実行できる" [ref=f26e142]
+              - row "Brave Search リアルタイムでWeb検索できる" [ref=f26e143]:
+                - cell "Brave Search" [ref=f26e144]
+                - cell "リアルタイムでWeb検索できる" [ref=f26e145]
+        - paragraph [ref=f26e146]: MCPを使わない場合、Claudeはあなたがチャットでコピペしてくれたテキストしか見られません。MCPを使えば、「このフォルダにあるファイルを全部読んで要約して」「GitHubのissueを確認して」といったことが自然な会話でできるようになります。
+        - separator [ref=f26e147]
+        - heading "Step 4：MCPを設定する（ファイルシステム連携を例に）" [level=2] [ref=f26e148]
+        - paragraph [ref=f26e149]:
+          - text: ここでは最もわかりやすい例として、
+          - strong [ref=f26e150]: PC上のフォルダをClaudeに読み書きさせる「ファイルシステムMCP」
+          - text: を設定してみます。
+        - heading "4-1. Node.js をインストールする（まだない場合）" [level=3] [ref=f26e151]
+        - paragraph [ref=f26e152]: MCPサーバーはNode.jsで動くものが多いです。ターミナルで確認してください。
+        - code [ref=f26e154]: node -v
+        - paragraph [ref=f26e155]:
+          - text: バージョン番号が表示されれば OK。表示されなければ
+          - strong [ref=f26e156]: nodejs.org
+          - text: から LTS版をインストールしてください。
+        - heading "4-2. 設定ファイルを作成する" [level=3] [ref=f26e157]
+        - paragraph [ref=f26e158]: Claude Desktop の設定ファイルを編集します。ファイルの場所は以下の通りです。
+        - figure [ref=f26e159]:
+          - table [ref=f26e160]:
+            - rowgroup [ref=f26e161]:
+              - row "OS 設定ファイルの場所" [ref=f26e162]:
+                - columnheader "OS" [ref=f26e163]
+                - columnheader "設定ファイルの場所" [ref=f26e164]
+            - rowgroup [ref=f26e165]:
+              - row "macOS ~/Library/Application Support/Claude/claude_desktop_config.json" [ref=f26e166]:
+                - cell "macOS" [ref=f26e167]
+                - cell "~/Library/Application Support/Claude/claude_desktop_config.json" [ref=f26e168]:
+                  - code [ref=f26e169]: ~/Library/Application Support/Claude/claude_desktop_config.json
+              - row "Windows %APPDATA%\\Claude\\claude_desktop_config.json" [ref=f26e170]:
+                - cell "Windows" [ref=f26e171]
+                - cell "%APPDATA%\\Claude\\claude_desktop_config.json" [ref=f26e172]:
+                  - code [ref=f26e173]: "%APPDATA%\\Claude\\claude_desktop_config.json"
+        - paragraph [ref=f26e174]: ターミナル（macOS）またはコマンドプロンプト（Windows）で以下を実行して設定ファイルを開きます。
+        - paragraph [ref=f26e175]:
+          - strong [ref=f26e176]: macOSの場合：
+        - code [ref=f26e178]: open ~/Library/Application\ Support/Claude/claude_desktop_config.json
+        - paragraph [ref=f26e179]:
+          - strong [ref=f26e180]: Windowsの場合：
+        - code [ref=f26e182]: notepad %APPDATA%\Claude\claude_desktop_config.json
+        - paragraph [ref=f26e183]: ファイルが存在しない場合は新規作成してください。以下の内容を書き込みます。
+        - code [ref=f26e185]: "{ \"mcpServers\": { \"filesystem\": { \"command\": \"npx\", \"args\": [ \"-y\", \"@modelcontextprotocol/server-filesystem\", \"/Users/あなたのユーザー名/Desktop\", \"/Users/あなたのユーザー名/Documents\" ] } } }"
+        - blockquote [ref=f26e186]:
+          - paragraph [ref=f26e187]:
+            - code [ref=f26e188]: /Users/あなたのユーザー名/Desktop
+            - text: の部分は、Claudeにアクセスさせたいフォルダのパスに変更してください。複数追加できます。Windowsの場合は
+            - code [ref=f26e189]: C:\\Users\\ユーザー名\\Desktop
+            - text: のように書きます。
+        - heading "4-3. Claude Desktop を再起動する" [level=3] [ref=f26e190]
+        - paragraph [ref=f26e191]:
+          - text: 設定ファイルを保存したら、
+          - strong [ref=f26e192]: Claude Desktop を完全に終了して再起動
+          - text: してください。
+        - list [ref=f26e193]:
+          - listitem [ref=f26e194]: macOS：メニューバーの Claude アイコン → 「Quit Claude」
+          - listitem [ref=f26e195]: Windows：タスクトレイのアイコンを右クリック → 「終了」
+        - paragraph [ref=f26e196]:
+          - text: 再起動後、チャット入力欄の右側に
+          - strong [ref=f26e197]: ハンマーアイコン（🔨）
+          - text: が表示されれば MCP の接続成功です。
+        - heading "4-4. 実際に使ってみる" [level=3] [ref=f26e198]
+        - paragraph [ref=f26e199]: チャットに以下のように入力してみましょう。
+        - code [ref=f26e201]: デスクトップにある README.txt の内容を読んで要約してください。
+        - paragraph [ref=f26e202]: Claude が実際にそのファイルを読み、内容を返してくれるはずです。これまで手動でコピペしていた作業が不要になります。
+        - separator [ref=f26e203]
+        - heading "コネクター（公式MCP連携）も使える" [level=2] [ref=f26e204]
+        - paragraph [ref=f26e205]: Anthropic公式の「Connectors」ページでは、設定なしで使えるMCP連携サービスが増えています。
+        - figure "claude.com/connectors — GitHub・Google Drive などのコネクターが公式提供されている" [ref=f26e206]:
+          - img "Claude Connectorsページ" [ref=f26e207]
+          - generic [ref=f26e208]: claude.com/connectors — GitHub・Google Drive などのコネクターが公式提供されている
+        - paragraph [ref=f26e209]: Claude Desktop の設定画面（左下のアイコン → 「Settings」→「Integrations」）から、対象サービスのアカウントを連携するだけで使えます。こちらはJSONの手書き設定が不要なので、初心者にも簡単です。
+        - separator [ref=f26e210]
+        - heading "よくある質問" [level=2] [ref=f26e211]
+        - heading "Q. 無料で使えますか？" [level=3] [ref=f26e212]
+        - paragraph [ref=f26e213]: はい。Claude Desktop 自体は無料でダウンロードできます。Anthropic の無料アカウントでも使えますが、1日あたりのメッセージ数に上限があります。
+        - heading "Q. ChatGPTと何が違うの？" [level=3] [ref=f26e214]
+        - paragraph [ref=f26e215]: Claude は Anthropic が開発した AI で、長い文章の理解や、安全性・誠実さを重視した設計が特徴です。特に長文の読み取り・コード生成・要約は高い評価を受けています。どちらが良いかは用途次第なので、両方試してみることをおすすめします。
+        - heading "Q. MCPの設定が難しそうで不安" [level=3] [ref=f26e216]
+        - paragraph [ref=f26e217]: ファイルシステムMCPは設定ファイルにJSONを数行書くだけです。この記事のコードをそのままコピペすれば10分以内で完了します。うまくいかなければ Claude 自身に「MCPの設定に困っています」と相談すると、的確なアドバイスをくれます。
+        - heading "Q. セキュリティは大丈夫？" [level=3] [ref=f26e218]
+        - paragraph [ref=f26e219]: Claude が読み書きできるフォルダは、設定ファイルで指定したものだけです。重要なシステムフォルダは対象に含めないようにしましょう。また、MCPサーバーは自分のPCで動作するため、ファイルの内容がインターネットに流出することはありません（ただし Claude との会話内容は Anthropic のサーバーを通ります）。
+        - separator [ref=f26e220]
+        - heading "まとめ" [level=2] [ref=f26e221]
+        - list [ref=f26e222]:
+          - listitem [ref=f26e223]:
+            - strong [ref=f26e224]: claude.com/download
+            - text: からインストーラーをダウンロードしてインストール
+          - listitem [ref=f26e225]: Anthropic アカウントでログイン（無料プランあり）
+          - listitem [ref=f26e226]: まずはブラウザ版と同じ感覚で使い始める
+          - listitem [ref=f26e227]:
+            - text: 慣れてきたら
+            - code [ref=f26e228]: claude_desktop_config.json
+            - text: を編集して MCP でファイル連携
+          - listitem [ref=f26e229]: 公式コネクターを使えば GitHub・Google Drive なども簡単に連携できる
+        - paragraph [ref=f26e230]: 最初は普通のチャットAIとして使い、徐々にMCPで拡張していくのがおすすめです。Claude に「もっと使いやすくするにはどうすればいい？」と聞きながら設定を進めていくと、自然と使いこなせるようになりますよ。
+      - link "記事一覧へ戻る" [ref=f26e232] [cursor=pointer]:
+        - /url: /blog
+        - text: 記事一覧へ戻る
+        - generic [ref=f26e233]: →
+  - contentinfo [ref=f26e234]:
+    - generic [ref=f26e235]:
+      - generic [ref=f26e236]:
+        - generic [ref=f26e237]:
+          - generic [ref=f26e238]: frural
+          - paragraph [ref=f26e239]: AIを、“導入して終わり”にしない。
+          - generic "SNSリンク" [ref=f26e240]:
+            - link "X" [ref=f26e241] [cursor=pointer]:
+              - /url: https://x.com/zzkptrjmj36b7ic?s=21&t=NlgDGJBOKuLvThKdTaLynw
+            - link "Instagram" [ref=f26e242] [cursor=pointer]:
+              - /url: https://www.instagram.com/frural.jp/
+              - text: IG
+            - link "Facebook" [ref=f26e243] [cursor=pointer]:
+              - /url: https://www.facebook.com/share/1C6DKy65FH/?mibextid=wwXIfr
+              - text: FB
+            - link "YouTube" [ref=f26e244] [cursor=pointer]:
+              - /url: https://www.youtube.com/@ryuseiUeda-0106
+              - text: YT
+            - link "Zenn" [ref=f26e245] [cursor=pointer]:
+              - /url: https://zenn.dev/ryuseiueda
+          - generic [ref=f26e246]:
+            - generic [ref=f26e247]:
+              - link "Instagram QRコード" [ref=f26e248] [cursor=pointer]:
+                - /url: https://www.instagram.com/frural.jp/
+                - img "Instagram QRコード" [ref=f26e249]
+              - generic [ref=f26e250]: Instagram
+            - generic [ref=f26e251]:
+              - img "note QRコード" [ref=f26e252]
+              - generic [ref=f26e253]: note
+        - navigation "フッターナビゲーション" [ref=f26e254]:
+          - list [ref=f26e255]:
+            - listitem [ref=f26e256]:
+              - link "Home" [ref=f26e257] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f26e258]:
+              - link "Services" [ref=f26e259] [cursor=pointer]:
+                - /url: /services
+            - listitem [ref=f26e260]:
+              - link "Blog" [ref=f26e261] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=f26e262]:
+              - link "About" [ref=f26e263] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f26e264]:
+              - link "Contact" [ref=f26e265] [cursor=pointer]:
+                - /url: /contact
+      - generic [ref=f26e267]: © 2026 frural. All rights reserved.
+  - button "Open Next.js Dev Tools" [ref=f26e273] [cursor=pointer]:
+    - img [ref=f26e274]
+  - alert [ref=f26e277]
+  - button "サイトマップを開く" [ref=f26e278] [cursor=pointer]:
+    - img
+    - generic [ref=f26e279]:
+      - img [ref=f26e280]
+      - img [ref=f26e285]

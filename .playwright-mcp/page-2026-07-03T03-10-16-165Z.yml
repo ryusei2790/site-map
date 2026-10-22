@@ -1,0 +1,1632 @@
+- generic [active] [ref=f6e1]:
+  - blockquote [ref=f6e2]:
+    - heading [level=2] [ref=f6e3]: Documentation Index
+    - paragraph [ref=f6e4]:
+      - text: "Fetch the complete documentation index at:"
+      - link [ref=f6e5] [cursor=pointer]:
+        - /url: /docs/llms.txt
+        - text: /docs/llms.txt
+    - paragraph [ref=f6e6]: Use this file to discover all available pages before exploring further.
+  - generic [ref=f6e7]:
+    - link "Skip to main content" [ref=f6e8] [cursor=pointer]:
+      - /url: "#content-area"
+    - generic [ref=f6e9]:
+      - generic [ref=f6e10]:
+        - banner [ref=f6e11]:
+          - generic [ref=f6e14]:
+            - generic [ref=f6e17]:
+              - generic [ref=f6e18]:
+                - link "Claude Code Docs home page light logo" [ref=f6e19] [cursor=pointer]:
+                  - /url: /docs/en/overview
+                  - generic [ref=f6e20]: Claude Code Docs home page
+                  - img "light logo" [ref=f6e21]
+                - button "English" [ref=f6e23] [cursor=pointer]:
+                  - generic [ref=f6e24]: English
+                  - img [ref=f6e25]
+              - generic [ref=f6e27]:
+                - button "Open search" [ref=f6e28] [cursor=pointer]:
+                  - generic [ref=f6e29]:
+                    - img [ref=f6e30]
+                    - generic [ref=f6e33]: Search...
+                  - generic [ref=f6e34]: ⌘K
+                - button "Toggle assistant panel" [ref=f6e35] [cursor=pointer]:
+                  - img [ref=f6e36]
+                  - generic [ref=f6e39]: Ask Assistant
+              - generic [ref=f6e40]:
+                - navigation "Main" [ref=f6e41]:
+                  - list [ref=f6e42]:
+                    - listitem [ref=f6e43]:
+                      - link "Claude Developer Platform" [ref=f6e44] [cursor=pointer]:
+                        - /url: https://platform.claude.com/
+                        - generic [ref=f6e45]: Claude Developer Platform
+                    - listitem [ref=f6e46]:
+                      - link "Claude Code on the Web" [ref=f6e47] [cursor=pointer]:
+                        - /url: https://claude.ai/code
+                        - generic [ref=f6e49]:
+                          - generic [ref=f6e50]: Claude Code on the Web
+                          - img [ref=f6e51]
+                - button "Toggle dark mode" [ref=f6e54] [cursor=pointer]:
+                  - img [ref=f6e55]
+            - generic [ref=f6e63]:
+              - link "Getting started" [ref=f6e64] [cursor=pointer]:
+                - /url: /docs/en/overview
+                - text: Getting started
+              - link "Build with Claude Code" [ref=f6e66] [cursor=pointer]:
+                - /url: /docs/en/agents
+                - text: Build with Claude Code
+              - link "Administration" [ref=f6e68] [cursor=pointer]:
+                - /url: /docs/en/admin-setup
+                - text: Administration
+              - link "Configuration" [ref=f6e70] [cursor=pointer]:
+                - /url: /docs/en/settings
+                - text: Configuration
+              - link "Reference" [ref=f6e72] [cursor=pointer]:
+                - /url: /docs/en/cli-reference
+                - text: Reference
+              - link "Agent SDK" [ref=f6e74] [cursor=pointer]:
+                - /url: /docs/en/agent-sdk/overview
+                - text: Agent SDK
+              - link "What's New" [ref=f6e76] [cursor=pointer]:
+                - /url: /docs/en/whats-new
+                - text: What's New
+              - link "Resources" [ref=f6e78] [cursor=pointer]:
+                - /url: /docs/en/legal-and-compliance
+                - text: Resources
+        - generic [ref=f6e80]:
+          - navigation "Pages" [ref=f6e81]:
+            - generic [ref=f6e84]:
+              - generic [ref=f6e85]:
+                - heading "Setup and access" [level=3] [ref=f6e87]
+                - list [ref=f6e88]:
+                  - listitem [ref=f6e89]:
+                    - link "Administration overview" [ref=f6e90] [cursor=pointer]:
+                      - /url: /docs/en/admin-setup
+                      - generic [ref=f6e93]: Administration overview
+                  - listitem [ref=f6e94]:
+                    - link "Advanced setup" [ref=f6e95] [cursor=pointer]:
+                      - /url: /docs/en/setup
+                      - generic [ref=f6e98]: Advanced setup
+                  - listitem [ref=f6e99]:
+                    - link "Authentication" [ref=f6e100] [cursor=pointer]:
+                      - /url: /docs/en/authentication
+                      - generic [ref=f6e103]: Authentication
+                  - listitem [ref=f6e104]:
+                    - link "Server-managed settings" [ref=f6e105] [cursor=pointer]:
+                      - /url: /docs/en/server-managed-settings
+                      - generic [ref=f6e108]: Server-managed settings
+                  - listitem [ref=f6e109]:
+                    - link "Managed MCP configuration" [ref=f6e110] [cursor=pointer]:
+                      - /url: /docs/en/managed-mcp
+                      - generic [ref=f6e113]: Managed MCP configuration
+                  - listitem [ref=f6e114]:
+                    - link "Auto mode" [ref=f6e115] [cursor=pointer]:
+                      - /url: /docs/en/auto-mode-config
+                      - generic [ref=f6e118]: Auto mode
+              - generic [ref=f6e119]:
+                - heading "Deployment" [level=3] [ref=f6e121]
+                - list [ref=f6e122]:
+                  - listitem [ref=f6e123]:
+                    - link "Overview" [ref=f6e124] [cursor=pointer]:
+                      - /url: /docs/en/third-party-integrations
+                      - generic [ref=f6e127]: Overview
+                  - listitem [ref=f6e128]:
+                    - link "Feature availability" [ref=f6e129] [cursor=pointer]:
+                      - /url: /docs/en/feature-availability
+                      - generic [ref=f6e132]: Feature availability
+                  - listitem [ref=f6e133]:
+                    - link "Amazon Bedrock" [ref=f6e134] [cursor=pointer]:
+                      - /url: /docs/en/amazon-bedrock
+                      - generic [ref=f6e137]: Amazon Bedrock
+                  - listitem [ref=f6e138]:
+                    - link "Claude Platform on AWS" [ref=f6e139] [cursor=pointer]:
+                      - /url: /docs/en/claude-platform-on-aws
+                      - generic [ref=f6e142]: Claude Platform on AWS
+                  - listitem [ref=f6e143]:
+                    - link "Google Vertex AI" [ref=f6e144] [cursor=pointer]:
+                      - /url: /docs/en/google-vertex-ai
+                      - generic [ref=f6e147]: Google Vertex AI
+                  - listitem [ref=f6e148]:
+                    - link "Microsoft Foundry" [ref=f6e149] [cursor=pointer]:
+                      - /url: /docs/en/microsoft-foundry
+                      - generic [ref=f6e152]: Microsoft Foundry
+                  - listitem [ref=f6e153]:
+                    - link "Network configuration" [ref=f6e154] [cursor=pointer]:
+                      - /url: /docs/en/network-config
+                      - generic [ref=f6e157]: Network configuration
+                  - listitem [ref=f6e158]:
+                    - link "Development containers" [ref=f6e159] [cursor=pointer]:
+                      - /url: /docs/en/devcontainer
+                      - generic [ref=f6e162]: Development containers
+              - generic [ref=f6e163]:
+                - heading "Gateways" [level=3] [ref=f6e165]
+                - list [ref=f6e166]:
+                  - listitem [ref=f6e167]:
+                    - link "Overview" [ref=f6e168] [cursor=pointer]:
+                      - /url: /docs/en/gateways
+                      - generic [ref=f6e171]: Overview
+                  - listitem [ref=f6e172]:
+                    - button "Claude apps gateway" [ref=f6e173] [cursor=pointer]:
+                      - generic [ref=f6e174]: Claude apps gateway
+                      - img [ref=f6e176]
+                  - listitem [ref=f6e178]:
+                    - button "Other gateways" [ref=f6e179] [cursor=pointer]:
+                      - generic [ref=f6e180]: Other gateways
+                      - img [ref=f6e182]
+              - generic [ref=f6e184]:
+                - heading "Usage and costs" [level=3] [ref=f6e186]
+                - list [ref=f6e187]:
+                  - listitem [ref=f6e188]:
+                    - link "Monitoring" [ref=f6e189] [cursor=pointer]:
+                      - /url: /docs/en/monitoring-usage
+                      - generic [ref=f6e192]: Monitoring
+                  - listitem [ref=f6e193]:
+                    - link "Costs" [ref=f6e194] [cursor=pointer]:
+                      - /url: /docs/en/costs
+                      - generic [ref=f6e197]: Costs
+                  - listitem [ref=f6e198]:
+                    - link "Track team usage with analytics" [ref=f6e199] [cursor=pointer]:
+                      - /url: /docs/en/analytics
+                      - generic [ref=f6e202]: Track team usage with analytics
+              - generic [ref=f6e203]:
+                - heading "Plugin distribution" [level=3] [ref=f6e205]
+                - list [ref=f6e206]:
+                  - listitem [ref=f6e207]:
+                    - link "Create and distribute a plugin marketplace" [ref=f6e208] [cursor=pointer]:
+                      - /url: /docs/en/plugin-marketplaces
+                      - generic [ref=f6e211]: Create and distribute a plugin marketplace
+                  - listitem [ref=f6e212]:
+                    - link "Plugin dependency versions" [ref=f6e213] [cursor=pointer]:
+                      - /url: /docs/en/plugin-dependencies
+                      - generic [ref=f6e216]: Plugin dependency versions
+                  - listitem [ref=f6e217]:
+                    - link "Recommend your plugin from your CLI" [ref=f6e218] [cursor=pointer]:
+                      - /url: /docs/en/plugin-hints
+                      - generic [ref=f6e221]: Recommend your plugin from your CLI
+                  - listitem [ref=f6e222]:
+                    - link "Recommend plugins for your org" [ref=f6e223] [cursor=pointer]:
+                      - /url: /docs/en/plugin-relevance
+                      - generic [ref=f6e226]: Recommend plugins for your org
+              - generic [ref=f6e227]:
+                - heading "Security and data" [level=3] [ref=f6e229]
+                - list [ref=f6e230]:
+                  - listitem [ref=f6e231]:
+                    - link "Security" [ref=f6e232] [cursor=pointer]:
+                      - /url: /docs/en/security
+                      - generic [ref=f6e235]: Security
+                  - listitem [ref=f6e236]:
+                    - link "Data usage" [ref=f6e237] [cursor=pointer]:
+                      - /url: /docs/en/data-usage
+                      - generic [ref=f6e240]: Data usage
+                  - listitem [ref=f6e241]:
+                    - link "Zero data retention" [ref=f6e242] [cursor=pointer]:
+                      - /url: /docs/en/zero-data-retention
+                      - generic [ref=f6e245]: Zero data retention
+              - generic [ref=f6e246]:
+                - heading "Adoption" [level=3] [ref=f6e248]
+                - list [ref=f6e249]:
+                  - listitem [ref=f6e250]:
+                    - link "Communications kit" [ref=f6e251] [cursor=pointer]:
+                      - /url: /docs/en/communications-kit
+                      - generic [ref=f6e254]: Communications kit
+                  - listitem [ref=f6e255]:
+                    - link "Champion kit" [ref=f6e256] [cursor=pointer]:
+                      - /url: /docs/en/champion-kit
+                      - generic [ref=f6e259]: Champion kit
+          - main [ref=f6e260]:
+            - generic [ref=f6e261]:
+              - navigation "On this page" [ref=f6e265]:
+                - heading "On this page" [level=2] [ref=f6e266]:
+                  - button "On this page" [ref=f6e267] [cursor=pointer]:
+                    - img [ref=f6e268]
+                    - generic [ref=f6e269]: On this page
+                - list [ref=f6e271]:
+                  - listitem [ref=f6e272]:
+                    - link "System requirements" [ref=f6e273] [cursor=pointer]:
+                      - /url: "#system-requirements"
+                    - list [ref=f6e274]:
+                      - listitem [ref=f6e275]:
+                        - link "Additional dependencies" [ref=f6e276] [cursor=pointer]:
+                          - /url: "#additional-dependencies"
+                  - listitem [ref=f6e277]:
+                    - link "Install Claude Code" [ref=f6e278] [cursor=pointer]:
+                      - /url: "#install-claude-code"
+                    - list [ref=f6e279]:
+                      - listitem [ref=f6e280]:
+                        - link "Set up on Windows" [ref=f6e281] [cursor=pointer]:
+                          - /url: "#set-up-on-windows"
+                      - listitem [ref=f6e282]:
+                        - link "Alpine Linux and musl-based distributions" [ref=f6e283] [cursor=pointer]:
+                          - /url: "#alpine-linux-and-musl-based-distributions"
+                  - listitem [ref=f6e284]:
+                    - link "Verify your installation" [ref=f6e285] [cursor=pointer]:
+                      - /url: "#verify-your-installation"
+                  - listitem [ref=f6e286]:
+                    - link "Authenticate" [ref=f6e287] [cursor=pointer]:
+                      - /url: "#authenticate"
+                  - listitem [ref=f6e288]:
+                    - link "Update Claude Code" [ref=f6e289] [cursor=pointer]:
+                      - /url: "#update-claude-code"
+                    - list [ref=f6e290]:
+                      - listitem [ref=f6e291]:
+                        - link "Auto-updates" [ref=f6e292] [cursor=pointer]:
+                          - /url: "#auto-updates"
+                      - listitem [ref=f6e293]:
+                        - link "Configure release channel" [ref=f6e294] [cursor=pointer]:
+                          - /url: "#configure-release-channel"
+                      - listitem [ref=f6e295]:
+                        - link "Pin a minimum version" [ref=f6e296] [cursor=pointer]:
+                          - /url: "#pin-a-minimum-version"
+                      - listitem [ref=f6e297]:
+                        - link "Disable auto-updates" [ref=f6e298] [cursor=pointer]:
+                          - /url: "#disable-auto-updates"
+                      - listitem [ref=f6e299]:
+                        - link "Update manually" [ref=f6e300] [cursor=pointer]:
+                          - /url: "#update-manually"
+                  - listitem [ref=f6e301]:
+                    - link "Advanced installation options" [ref=f6e302] [cursor=pointer]:
+                      - /url: "#advanced-installation-options"
+                    - list [ref=f6e303]:
+                      - listitem [ref=f6e304]:
+                        - link "Install a specific version" [ref=f6e305] [cursor=pointer]:
+                          - /url: "#install-a-specific-version"
+                      - listitem [ref=f6e306]:
+                        - link "Install with Linux package managers" [ref=f6e307] [cursor=pointer]:
+                          - /url: "#install-with-linux-package-managers"
+                      - listitem [ref=f6e308]:
+                        - link "Install with npm" [ref=f6e309] [cursor=pointer]:
+                          - /url: "#install-with-npm"
+                      - listitem [ref=f6e310]:
+                        - link "Binary integrity and code signing" [ref=f6e311] [cursor=pointer]:
+                          - /url: "#binary-integrity-and-code-signing"
+                      - listitem [ref=f6e312]:
+                        - link "Verify the manifest signature" [ref=f6e313] [cursor=pointer]:
+                          - /url: "#verify-the-manifest-signature"
+                      - listitem [ref=f6e314]:
+                        - link "Platform code signatures" [ref=f6e315] [cursor=pointer]:
+                          - /url: "#platform-code-signatures"
+                  - listitem [ref=f6e316]:
+                    - link "Uninstall Claude Code" [ref=f6e317] [cursor=pointer]:
+                      - /url: "#uninstall-claude-code"
+                    - list [ref=f6e318]:
+                      - listitem [ref=f6e319]:
+                        - link "Native installation" [ref=f6e320] [cursor=pointer]:
+                          - /url: "#native-installation"
+                      - listitem [ref=f6e321]:
+                        - link "Homebrew installation" [ref=f6e322] [cursor=pointer]:
+                          - /url: "#homebrew-installation"
+                      - listitem [ref=f6e323]:
+                        - link "WinGet installation" [ref=f6e324] [cursor=pointer]:
+                          - /url: "#winget-installation"
+                      - listitem [ref=f6e325]:
+                        - link "apt / dnf / apk" [ref=f6e326] [cursor=pointer]:
+                          - /url: "#apt-%2F-dnf-%2F-apk"
+                      - listitem [ref=f6e327]:
+                        - link "npm" [ref=f6e328] [cursor=pointer]:
+                          - /url: "#npm"
+                      - listitem [ref=f6e329]:
+                        - link "Remove configuration files" [ref=f6e330] [cursor=pointer]:
+                          - /url: "#remove-configuration-files"
+              - generic [ref=f6e331]:
+                - generic [ref=f6e332]:
+                  - generic [ref=f6e333]:
+                    - generic [ref=f6e334]: Setup and access
+                    - generic [ref=f6e335]:
+                      - heading "Advanced setup" [level=1] [ref=f6e336]
+                      - generic [ref=f6e337]:
+                        - button "Copy page" [ref=f6e338] [cursor=pointer]:
+                          - generic [ref=f6e339]:
+                            - img [ref=f6e340]
+                            - generic [ref=f6e343]: Copy page
+                        - button "More actions" [ref=f6e344] [cursor=pointer]:
+                          - img [ref=f6e345]
+                  - paragraph [ref=f6e348]: System requirements, platform-specific installation, version management, and uninstallation for Claude Code.
+                - generic [ref=f6e349]:
+                  - generic [ref=f6e350]:
+                    - text: This page covers system requirements, platform-specific installation details, updates, and uninstallation. For a guided walkthrough of your first session, see the
+                    - link "quickstart" [ref=f6e351] [cursor=pointer]:
+                      - /url: /docs/en/quickstart
+                    - text: . If you’ve never used a terminal before, see the
+                    - link "terminal guide" [ref=f6e352] [cursor=pointer]:
+                      - /url: /docs/en/terminal-guide
+                    - text: .
+                  - heading "Navigate to header System requirements" [level=2] [ref=f6e353]:
+                    - link "Navigate to header" [ref=f6e354] [cursor=pointer]:
+                      - /url: "#system-requirements"
+                      - img [ref=f6e356]
+                    - generic [ref=f6e358] [cursor=pointer]: System requirements
+                  - generic [ref=f6e359]: "Claude Code runs on the following platforms and configurations:"
+                  - list [ref=f6e360]:
+                    - listitem [ref=f6e361]:
+                      - strong [ref=f6e362]: Operating system
+                      - text: ":"
+                      - list [ref=f6e363]:
+                        - listitem [ref=f6e364]: macOS 13.0+
+                        - listitem [ref=f6e365]: Windows 10 1809+ or Windows Server 2019+
+                        - listitem [ref=f6e366]: Ubuntu 20.04+
+                        - listitem [ref=f6e367]: Debian 10+
+                        - listitem [ref=f6e368]: Alpine Linux 3.19+
+                    - listitem [ref=f6e369]:
+                      - strong [ref=f6e370]: Hardware
+                      - text: ": 4 GB+ RAM, x64 or ARM64 processor"
+                    - listitem [ref=f6e371]:
+                      - strong [ref=f6e372]: Network
+                      - text: ": internet connection required. See"
+                      - link "network configuration" [ref=f6e373] [cursor=pointer]:
+                        - /url: /docs/en/network-config#network-access-requirements
+                      - text: .
+                    - listitem [ref=f6e374]:
+                      - strong [ref=f6e375]: Shell
+                      - text: ": Bash, Zsh, PowerShell, or CMD."
+                    - listitem [ref=f6e376]:
+                      - strong [ref=f6e377]: Location
+                      - text: ":"
+                      - link "Anthropic supported countries" [ref=f6e378] [cursor=pointer]:
+                        - /url: https://www.anthropic.com/supported-countries
+                  - heading "Navigate to header Additional dependencies" [level=3] [ref=f6e379]:
+                    - link "Navigate to header" [ref=f6e380] [cursor=pointer]:
+                      - /url: "#additional-dependencies"
+                      - img [ref=f6e382]
+                    - generic [ref=f6e384] [cursor=pointer]: Additional dependencies
+                  - list [ref=f6e385]:
+                    - listitem [ref=f6e386]:
+                      - strong [ref=f6e387]: ripgrep
+                      - text: ": usually included with Claude Code. If search fails, see"
+                      - link "search troubleshooting" [ref=f6e388] [cursor=pointer]:
+                        - /url: /docs/en/troubleshooting#search-and-discovery-issues
+                      - text: .
+                  - heading "Navigate to header Install Claude Code" [level=2] [ref=f6e389]:
+                    - link "Navigate to header" [ref=f6e390] [cursor=pointer]:
+                      - /url: "#install-claude-code"
+                      - img [ref=f6e392]
+                    - generic [ref=f6e394] [cursor=pointer]: Install Claude Code
+                  - generic [ref=f6e395]:
+                    - img "Tip" [ref=f6e397]
+                    - generic [ref=f6e399]:
+                      - generic [ref=f6e400]:
+                        - text: Prefer a graphical interface? The
+                        - link "Desktop app" [ref=f6e401] [cursor=pointer]:
+                          - /url: /docs/en/desktop-quickstart
+                        - text: lets you use Claude Code without the terminal. Download it for
+                        - link "macOS" [ref=f6e402] [cursor=pointer]:
+                          - /url: https://claude.ai/api/desktop/darwin/universal/dmg/latest/redirect?utm_source=claude_code&utm_medium=docs
+                        - text: ","
+                        - link "Windows" [ref=f6e403] [cursor=pointer]:
+                          - /url: https://claude.com/download?utm_source=claude_code&utm_medium=docs
+                        - text: ", or"
+                        - link "Linux" [ref=f6e404] [cursor=pointer]:
+                          - /url: https://claude.com/download?utm_source=claude_code&utm_medium=docs
+                        - text: .
+                      - generic [ref=f6e405]:
+                        - text: New to the terminal? See the
+                        - link "terminal guide" [ref=f6e406] [cursor=pointer]:
+                          - /url: /docs/en/terminal-guide
+                        - text: for step-by-step instructions.
+                  - generic [ref=f6e407]: "To install Claude Code, use one of the following methods:"
+                  - generic [ref=f6e408]:
+                    - tablist [ref=f6e409]:
+                      - tab "Native Install (Recommended)" [selected] [ref=f6e410] [cursor=pointer]:
+                        - generic [ref=f6e411]: Native Install (Recommended)
+                      - tab "Homebrew" [ref=f6e412] [cursor=pointer]:
+                        - generic [ref=f6e413]: Homebrew
+                      - tab "WinGet" [ref=f6e414] [cursor=pointer]:
+                        - generic [ref=f6e415]: WinGet
+                    - tabpanel [ref=f6e417]:
+                      - strong [ref=f6e419]: "macOS, Linux, WSL:"
+                      - generic [ref=f6e420]:
+                        - generic [ref=f6e421]:
+                          - button "Report incorrect code" [ref=f6e423] [cursor=pointer]:
+                            - img [ref=f6e424]
+                          - button "Copy the contents from the code block" [ref=f6e427] [cursor=pointer]:
+                            - img [ref=f6e428]
+                          - button "Ask Assistant" [ref=f6e432] [cursor=pointer]:
+                            - img [ref=f6e433]
+                        - code [ref=f6e439]:
+                          - generic [ref=f6e440]: curl -fsSL https://claude.ai/install.sh | bash
+                      - strong [ref=f6e442]: "Windows PowerShell:"
+                      - generic [ref=f6e443]:
+                        - generic [ref=f6e444]:
+                          - button "Report incorrect code" [ref=f6e446] [cursor=pointer]:
+                            - img [ref=f6e447]
+                          - button "Copy the contents from the code block" [ref=f6e450] [cursor=pointer]:
+                            - img [ref=f6e451]
+                          - button "Ask Assistant" [ref=f6e455] [cursor=pointer]:
+                            - img [ref=f6e456]
+                        - code [ref=f6e462]:
+                          - generic [ref=f6e463]: irm https://claude.ai/install.ps1 | iex
+                      - strong [ref=f6e465]: "Windows CMD:"
+                      - generic [ref=f6e466]:
+                        - generic [ref=f6e467]:
+                          - button "Report incorrect code" [ref=f6e469] [cursor=pointer]:
+                            - img [ref=f6e470]
+                          - button "Copy the contents from the code block" [ref=f6e473] [cursor=pointer]:
+                            - img [ref=f6e474]
+                          - button "Ask Assistant" [ref=f6e478] [cursor=pointer]:
+                            - img [ref=f6e479]
+                        - code [ref=f6e485]:
+                          - generic [ref=f6e486]: curl -fsSL https://claude.ai/install.cmd -o install.cmd && install.cmd && del install.cmd
+                      - generic [ref=f6e487]:
+                        - text: If you see
+                        - code [ref=f6e488]: The token '&&' is not a valid statement separator
+                        - text: ", you’re in PowerShell, not CMD. If you see"
+                        - code [ref=f6e489]: "'irm' is not recognized as an internal or external command"
+                        - text: ", you’re in CMD, not PowerShell. Your prompt shows"
+                        - code [ref=f6e490]: PS C:\
+                        - text: when you’re in PowerShell and
+                        - code [ref=f6e491]: C:\
+                        - text: without the
+                        - code [ref=f6e492]: PS
+                        - text: when you’re in CMD.
+                      - generic [ref=f6e493]:
+                        - text: If the install command fails with
+                        - code [ref=f6e494]: syntax error near unexpected token '<'
+                        - text: ", a"
+                        - code [ref=f6e495]: "403"
+                        - text: ", or another curl error, see"
+                        - link "Troubleshoot installation" [ref=f6e496] [cursor=pointer]:
+                          - /url: /docs/en/troubleshoot-install#find-your-error
+                        - text: to match the error to a fix and for alternative install methods.
+                      - generic [ref=f6e497]:
+                        - link "Git for Windows" [ref=f6e498] [cursor=pointer]:
+                          - /url: https://git-scm.com/downloads/win
+                        - text: is recommended on native Windows so Claude Code can use the Bash tool. If Git for Windows is not installed, Claude Code uses PowerShell as the shell tool instead. WSL setups do not need Git for Windows.
+                      - generic [ref=f6e499]:
+                        - img "Info" [ref=f6e501]
+                        - generic [ref=f6e504]: Native installations automatically update in the background to keep you on the latest version.
+                  - generic [ref=f6e505]:
+                    - text: You can also install with
+                    - link "apt, dnf, or apk" [ref=f6e506] [cursor=pointer]:
+                      - /url: /docs/en/setup#install-with-linux-package-managers
+                    - text: on Debian, Fedora, RHEL, and Alpine.
+                  - generic [ref=f6e507]: "After installation completes, open a terminal in the project you want to work in and start Claude Code:"
+                  - generic [ref=f6e508]:
+                    - generic [ref=f6e509]:
+                      - button "Report incorrect code" [ref=f6e511] [cursor=pointer]:
+                        - img [ref=f6e512]
+                      - button "Copy the contents from the code block" [ref=f6e515] [cursor=pointer]:
+                        - img [ref=f6e516]
+                      - button "Ask Assistant" [ref=f6e520] [cursor=pointer]:
+                        - img [ref=f6e521]
+                    - code [ref=f6e527]:
+                      - generic [ref=f6e528]: claude
+                  - generic [ref=f6e529]:
+                    - text: If you encounter any issues during installation, see
+                    - link "Troubleshoot installation and login" [ref=f6e530] [cursor=pointer]:
+                      - /url: /docs/en/troubleshoot-install
+                    - text: .
+                  - heading "Navigate to header Set up on Windows" [level=3] [ref=f6e531]:
+                    - link "Navigate to header" [ref=f6e532] [cursor=pointer]:
+                      - /url: "#set-up-on-windows"
+                      - img [ref=f6e534]
+                    - generic [ref=f6e536] [cursor=pointer]: Set up on Windows
+                  - generic [ref=f6e537]: "You can run Claude Code natively on Windows or inside WSL. Pick based on where your projects are located and which features you need:"
+                  - table [ref=f6e540]:
+                    - rowgroup [ref=f6e541]:
+                      - row "Option Requires Sandboxing When to use" [ref=f6e542]:
+                        - columnheader "Option" [ref=f6e543]
+                        - columnheader "Requires" [ref=f6e544]
+                        - columnheader "Sandboxing" [ref=f6e545]:
+                          - link "Sandboxing" [ref=f6e546] [cursor=pointer]:
+                            - /url: /docs/en/sandboxing
+                        - columnheader "When to use" [ref=f6e547]
+                    - rowgroup [ref=f6e548]:
+                      - row "Native Windows None; Git for Windows is optional Not supported Windows-native projects and tools" [ref=f6e549]:
+                        - cell "Native Windows" [ref=f6e550]
+                        - cell "None; Git for Windows is optional" [ref=f6e551]:
+                          - text: None;
+                          - link "Git for Windows" [ref=f6e552] [cursor=pointer]:
+                            - /url: https://git-scm.com/downloads/win
+                          - text: is optional
+                        - cell "Not supported" [ref=f6e553]
+                        - cell "Windows-native projects and tools" [ref=f6e554]
+                      - row "WSL 2 WSL 2 enabled Supported Linux toolchains or sandboxed command execution" [ref=f6e555]:
+                        - cell "WSL 2" [ref=f6e556]
+                        - cell "WSL 2 enabled" [ref=f6e557]
+                        - cell "Supported" [ref=f6e558]
+                        - cell "Linux toolchains or sandboxed command execution" [ref=f6e559]
+                      - row "WSL 1 WSL 1 enabled Not supported If WSL 2 is unavailable" [ref=f6e560]:
+                        - cell "WSL 1" [ref=f6e561]
+                        - cell "WSL 1 enabled" [ref=f6e562]
+                        - cell "Not supported" [ref=f6e563]
+                        - cell "If WSL 2 is unavailable" [ref=f6e564]
+                  - strong [ref=f6e566]: "Option 1: Native Windows"
+                  - generic [ref=f6e567]:
+                    - text: Run the install command from PowerShell or CMD. You do not need to run as Administrator. Installing
+                    - link "Git for Windows" [ref=f6e568] [cursor=pointer]:
+                      - /url: https://git-scm.com/downloads/win
+                    - text: is optional. It enables the
+                    - link "Bash tool" [ref=f6e569] [cursor=pointer]:
+                      - /url: /docs/en/tools-reference#bash-tool-behavior
+                    - text: by providing Git Bash.
+                  - generic [ref=f6e570]:
+                    - text: Whether you install from PowerShell or CMD only affects which install command you run. Your prompt shows
+                    - code [ref=f6e571]: PS C:\Users\YourName>
+                    - text: in PowerShell and
+                    - code [ref=f6e572]: C:\Users\YourName>
+                    - text: without the
+                    - code [ref=f6e573]: PS
+                    - text: in CMD. If you’re new to the terminal, the
+                    - link "terminal guide" [ref=f6e574] [cursor=pointer]:
+                      - /url: /docs/en/terminal-guide#windows
+                    - text: walks through each step.
+                  - generic [ref=f6e575]:
+                    - text: After installation, launch
+                    - code [ref=f6e576]: claude
+                    - text: from any terminal.
+                  - list [ref=f6e577]:
+                    - listitem [ref=f6e578]:
+                      - generic [ref=f6e579]:
+                        - strong [ref=f6e580]: Without Git for Windows
+                        - text: ", Claude Code runs shell commands via the"
+                        - link "PowerShell tool" [ref=f6e581] [cursor=pointer]:
+                          - /url: /docs/en/tools-reference#powershell-tool
+                        - text: .
+                    - listitem [ref=f6e582]:
+                      - generic [ref=f6e583]:
+                        - strong [ref=f6e584]: With Git for Windows
+                        - text: ", Claude Code uses Git Bash for the"
+                        - link "Bash tool" [ref=f6e585] [cursor=pointer]:
+                          - /url: /docs/en/tools-reference#bash-tool-behavior
+                        - text: . If Claude Code can’t find Git Bash, set the path in your
+                        - link "settings.json file" [ref=f6e586] [cursor=pointer]:
+                          - /url: /docs/en/settings
+                        - text: ":"
+                      - generic [ref=f6e587]:
+                        - generic [ref=f6e588]:
+                          - button "Report incorrect code" [ref=f6e590] [cursor=pointer]:
+                            - img [ref=f6e591]
+                          - button "Copy the contents from the code block" [ref=f6e594] [cursor=pointer]:
+                            - img [ref=f6e595]
+                          - button "Ask Assistant" [ref=f6e599] [cursor=pointer]:
+                            - img [ref=f6e600]
+                        - code [ref=f6e606]:
+                          - generic [ref=f6e607]: "{"
+                          - generic [ref=f6e608]: "\"env\": {"
+                          - generic [ref=f6e609]: "\"CLAUDE_CODE_GIT_BASH_PATH\": \"C:\\\\Program Files\\\\Git\\\\bin\\\\bash.exe\""
+                          - generic [ref=f6e610]: "}"
+                          - generic [ref=f6e611]: "}"
+                  - generic [ref=f6e612]:
+                    - text: When Git for Windows is installed, the PowerShell tool is rolling out progressively as an additional option alongside Bash. Set
+                    - code [ref=f6e613]: CLAUDE_CODE_USE_POWERSHELL_TOOL=1
+                    - text: to opt in or
+                    - code [ref=f6e614]: "0"
+                    - text: to opt out. See
+                    - link "PowerShell tool" [ref=f6e615] [cursor=pointer]:
+                      - /url: /docs/en/tools-reference#powershell-tool
+                    - text: for setup and limitations.
+                  - strong [ref=f6e617]: "Option 2: WSL"
+                  - generic [ref=f6e618]:
+                    - text: Open your WSL distribution and run the Linux installer from the
+                    - link "install instructions" [ref=f6e619] [cursor=pointer]:
+                      - /url: "#install-claude-code"
+                    - text: above. You install and launch
+                    - code [ref=f6e620]: claude
+                    - text: inside the WSL terminal, not from PowerShell or CMD.
+                  - heading "Navigate to header Alpine Linux and musl-based distributions" [level=3] [ref=f6e621]:
+                    - link "Navigate to header" [ref=f6e622] [cursor=pointer]:
+                      - /url: "#alpine-linux-and-musl-based-distributions"
+                      - img [ref=f6e624]
+                    - generic [ref=f6e626] [cursor=pointer]: Alpine Linux and musl-based distributions
+                  - generic [ref=f6e627]:
+                    - text: The native installer on Alpine and other musl/uClibc-based distributions requires
+                    - code [ref=f6e628]: libgcc
+                    - text: ","
+                    - code [ref=f6e629]: libstdc++
+                    - text: ", and"
+                    - code [ref=f6e630]: ripgrep
+                    - text: . Install these using your distribution’s package manager, then set
+                    - code [ref=f6e631]: USE_BUILTIN_RIPGREP=0
+                    - text: .
+                  - generic [ref=f6e632]: "This example installs the required packages on Alpine:"
+                  - generic [ref=f6e633]:
+                    - generic [ref=f6e634]:
+                      - button "Report incorrect code" [ref=f6e636] [cursor=pointer]:
+                        - img [ref=f6e637]
+                      - button "Copy the contents from the code block" [ref=f6e640] [cursor=pointer]:
+                        - img [ref=f6e641]
+                      - button "Ask Assistant" [ref=f6e645] [cursor=pointer]:
+                        - img [ref=f6e646]
+                    - code [ref=f6e652]:
+                      - generic [ref=f6e653]: apk add libgcc libstdc++ ripgrep
+                  - generic [ref=f6e654]:
+                    - text: Then set
+                    - code [ref=f6e655]: USE_BUILTIN_RIPGREP
+                    - text: to
+                    - code [ref=f6e656]: "0"
+                    - text: in your
+                    - link "settings.json" [ref=f6e657] [cursor=pointer]:
+                      - /url: /docs/en/settings#available-settings
+                      - code [ref=f6e658]: settings.json
+                    - text: "file:"
+                  - generic [ref=f6e659]:
+                    - generic [ref=f6e660]:
+                      - button "Report incorrect code" [ref=f6e662] [cursor=pointer]:
+                        - img [ref=f6e663]
+                      - button "Copy the contents from the code block" [ref=f6e666] [cursor=pointer]:
+                        - img [ref=f6e667]
+                      - button "Ask Assistant" [ref=f6e671] [cursor=pointer]:
+                        - img [ref=f6e672]
+                    - code [ref=f6e678]:
+                      - generic [ref=f6e679]: "{"
+                      - generic [ref=f6e680]: "\"env\": {"
+                      - generic [ref=f6e681]: "\"USE_BUILTIN_RIPGREP\": \"0\""
+                      - generic [ref=f6e682]: "}"
+                      - generic [ref=f6e683]: "}"
+                  - heading "Navigate to header Verify your installation" [level=2] [ref=f6e684]:
+                    - link "Navigate to header" [ref=f6e685] [cursor=pointer]:
+                      - /url: "#verify-your-installation"
+                      - img [ref=f6e687]
+                    - generic [ref=f6e689] [cursor=pointer]: Verify your installation
+                  - generic [ref=f6e690]: "After installing, confirm Claude Code is working:"
+                  - generic [ref=f6e691]:
+                    - generic [ref=f6e692]:
+                      - button "Report incorrect code" [ref=f6e694] [cursor=pointer]:
+                        - img [ref=f6e695]
+                      - button "Copy the contents from the code block" [ref=f6e698] [cursor=pointer]:
+                        - img [ref=f6e699]
+                      - button "Ask Assistant" [ref=f6e703] [cursor=pointer]:
+                        - img [ref=f6e704]
+                    - code [ref=f6e710]:
+                      - generic [ref=f6e711]: claude --version
+                  - generic [ref=f6e712]:
+                    - text: If this fails with
+                    - code [ref=f6e713]: command not found
+                    - text: or another error, see
+                    - link "Troubleshoot installation and login" [ref=f6e714] [cursor=pointer]:
+                      - /url: /docs/en/troubleshoot-install
+                    - text: .
+                  - generic [ref=f6e715]:
+                    - text: For a more detailed check of your installation and configuration, run
+                    - link "claude doctor" [ref=f6e716] [cursor=pointer]:
+                      - /url: /docs/en/troubleshooting#get-more-help
+                      - code [ref=f6e717]: claude doctor
+                    - text: ":"
+                  - generic [ref=f6e718]:
+                    - generic [ref=f6e719]:
+                      - button "Report incorrect code" [ref=f6e721] [cursor=pointer]:
+                        - img [ref=f6e722]
+                      - button "Copy the contents from the code block" [ref=f6e725] [cursor=pointer]:
+                        - img [ref=f6e726]
+                      - button "Ask Assistant" [ref=f6e730] [cursor=pointer]:
+                        - img [ref=f6e731]
+                    - code [ref=f6e737]:
+                      - generic [ref=f6e738]: claude doctor
+                  - heading "Navigate to header Authenticate" [level=2] [ref=f6e739]:
+                    - link "Navigate to header" [ref=f6e740] [cursor=pointer]:
+                      - /url: "#authenticate"
+                      - img [ref=f6e742]
+                    - generic [ref=f6e744] [cursor=pointer]: Authenticate
+                  - generic [ref=f6e745]:
+                    - text: Claude Code requires a Pro, Max, Team, Enterprise, or Console account. The free Claude.ai plan does not include Claude Code access. You can also use Claude Code with a third-party API provider like
+                    - link "Amazon Bedrock" [ref=f6e746] [cursor=pointer]:
+                      - /url: /docs/en/amazon-bedrock
+                    - text: ","
+                    - link "Google Vertex AI" [ref=f6e747] [cursor=pointer]:
+                      - /url: /docs/en/google-vertex-ai
+                    - text: ", or"
+                    - link "Microsoft Foundry" [ref=f6e748] [cursor=pointer]:
+                      - /url: /docs/en/microsoft-foundry
+                    - text: .
+                  - generic [ref=f6e749]:
+                    - text: After installing, log in by running
+                    - code [ref=f6e750]: claude
+                    - text: and following the browser prompts. See
+                    - link "Authentication" [ref=f6e751] [cursor=pointer]:
+                      - /url: /docs/en/authentication
+                    - text: for all account types and team setup options.
+                  - heading "Navigate to header Update Claude Code" [level=2] [ref=f6e752]:
+                    - link "Navigate to header" [ref=f6e753] [cursor=pointer]:
+                      - /url: "#update-claude-code"
+                      - img [ref=f6e755]
+                    - generic [ref=f6e757] [cursor=pointer]: Update Claude Code
+                  - generic [ref=f6e758]:
+                    - text: Native installations automatically update in the background. You can
+                    - link "configure the release channel" [ref=f6e759] [cursor=pointer]:
+                      - /url: "#configure-release-channel"
+                    - text: to control whether you receive updates immediately or on a delayed stable schedule, or
+                    - link "disable auto-updates" [ref=f6e760] [cursor=pointer]:
+                      - /url: "#disable-auto-updates"
+                    - text: entirely. Homebrew, WinGet, and
+                    - link "Linux package manager" [ref=f6e761] [cursor=pointer]:
+                      - /url: "#install-with-linux-package-managers"
+                    - text: installations require manual updates by default.
+                  - heading "Navigate to header Auto-updates" [level=3] [ref=f6e762]:
+                    - link "Navigate to header" [ref=f6e763] [cursor=pointer]:
+                      - /url: "#auto-updates"
+                      - img [ref=f6e765]
+                    - generic [ref=f6e767] [cursor=pointer]: Auto-updates
+                  - generic [ref=f6e768]: Claude Code checks for updates on startup and periodically while running. Updates download and install in the background, then take effect the next time you start Claude Code.
+                  - generic [ref=f6e769]:
+                    - text: Run
+                    - code [ref=f6e770]: claude doctor
+                    - text: to see the result of the most recent update attempt.
+                  - generic [ref=f6e771]:
+                    - text: If an npm global install can’t auto-update because the npm global directory isn’t writable, Claude Code shows a one-time notice at startup, and
+                    - code [ref=f6e772]: claude doctor
+                    - text: lists the available fixes. See
+                    - link "permission errors during installation" [ref=f6e773] [cursor=pointer]:
+                      - /url: /docs/en/troubleshoot-install#permission-errors-during-installation
+                    - text: for details.
+                  - generic [ref=f6e774]:
+                    - img "Note" [ref=f6e776]
+                    - generic [ref=f6e778]:
+                      - generic [ref=f6e779]:
+                        - text: Homebrew, WinGet, apt, dnf, and apk installations do not auto-update by default; see below to opt in for Homebrew and WinGet. To upgrade Homebrew manually, run
+                        - code [ref=f6e780]: brew upgrade claude-code
+                        - text: or
+                        - code [ref=f6e781]: brew upgrade claude-code@latest
+                        - text: ", depending on which cask you installed. For WinGet, run"
+                        - code [ref=f6e782]: winget upgrade Anthropic.ClaudeCode
+                        - text: . For Linux package managers, see the upgrade commands in
+                        - link "Install with Linux package managers" [ref=f6e783] [cursor=pointer]:
+                          - /url: "#install-with-linux-package-managers"
+                        - text: .
+                      - generic [ref=f6e784]:
+                        - text: To have Claude Code run the upgrade command for you on Homebrew or WinGet, set
+                        - link "CLAUDE_CODE_PACKAGE_MANAGER_AUTO_UPDATE" [ref=f6e785] [cursor=pointer]:
+                          - /url: /docs/en/env-vars
+                          - code [ref=f6e786]: CLAUDE_CODE_PACKAGE_MANAGER_AUTO_UPDATE
+                        - text: to
+                        - code [ref=f6e787]: "1"
+                        - text: . Claude Code then runs the upgrade in the background when a new version is available and shows a restart prompt on success. The upgrade targets only the Claude Code package and does not affect other software you have installed.
+                      - generic [ref=f6e788]: On WinGet the upgrade may fail while Claude Code is running because Windows locks the executable. In that case Claude Code shows the manual command instead. apt, dnf, and apk continue to require a manual upgrade because those commands need elevated privileges.
+                      - generic [ref=f6e789]:
+                        - strong [ref=f6e790]: "Known issue:"
+                        - text: Claude Code may notify you of updates before the new version is available in these package managers. If an upgrade fails, wait and try again later.
+                      - generic [ref=f6e791]:
+                        - text: Homebrew keeps old versions on disk after upgrades. Run
+                        - code [ref=f6e792]: brew cleanup
+                        - text: periodically to reclaim disk space.
+                  - heading "Navigate to header Configure release channel" [level=3] [ref=f6e793]:
+                    - link "Navigate to header" [ref=f6e794] [cursor=pointer]:
+                      - /url: "#configure-release-channel"
+                      - img [ref=f6e796]
+                    - generic [ref=f6e798] [cursor=pointer]: Configure release channel
+                  - generic [ref=f6e799]:
+                    - text: Control which release channel Claude Code follows for auto-updates and
+                    - code [ref=f6e800]: claude update
+                    - text: with the
+                    - code [ref=f6e801]: autoUpdatesChannel
+                    - text: "setting:"
+                  - list [ref=f6e802]:
+                    - listitem [ref=f6e803]:
+                      - code [ref=f6e804]: "\"latest\""
+                      - text: ", the default: receive new features as soon as they’re released"
+                    - listitem [ref=f6e805]:
+                      - code [ref=f6e806]: "\"stable\""
+                      - text: ": use a version that is typically about one week old, skipping releases with major regressions"
+                  - generic [ref=f6e807]:
+                    - text: Configure this via
+                    - code [ref=f6e808]: /config
+                    - text: →
+                    - strong [ref=f6e809]: Auto-update channel
+                    - text: ", or add it to your"
+                    - link "settings.json file" [ref=f6e810] [cursor=pointer]:
+                      - /url: /docs/en/settings
+                    - text: ":"
+                  - generic [ref=f6e811]:
+                    - generic [ref=f6e812]:
+                      - button "Report incorrect code" [ref=f6e814] [cursor=pointer]:
+                        - img [ref=f6e815]
+                      - button "Copy the contents from the code block" [ref=f6e818] [cursor=pointer]:
+                        - img [ref=f6e819]
+                      - button "Ask Assistant" [ref=f6e823] [cursor=pointer]:
+                        - img [ref=f6e824]
+                    - code [ref=f6e830]:
+                      - generic [ref=f6e831]: "{"
+                      - generic [ref=f6e832]: "\"autoUpdatesChannel\": \"stable\""
+                      - generic [ref=f6e833]: "}"
+                  - generic [ref=f6e834]:
+                    - text: For enterprise deployments, you can enforce a consistent release channel across your organization using
+                    - link "managed settings" [ref=f6e835] [cursor=pointer]:
+                      - /url: /docs/en/permissions#managed-settings
+                    - text: .
+                  - generic [ref=f6e836]:
+                    - text: "Homebrew installations choose a channel by cask name instead of this setting:"
+                    - code [ref=f6e837]: claude-code
+                    - text: tracks stable and
+                    - code [ref=f6e838]: claude-code@latest
+                    - text: tracks latest.
+                  - heading "Navigate to header Pin a minimum version" [level=3] [ref=f6e839]:
+                    - link "Navigate to header" [ref=f6e840] [cursor=pointer]:
+                      - /url: "#pin-a-minimum-version"
+                      - img [ref=f6e842]
+                    - generic [ref=f6e844] [cursor=pointer]: Pin a minimum version
+                  - generic [ref=f6e845]:
+                    - text: The
+                    - code [ref=f6e846]: minimumVersion
+                    - text: setting establishes a floor. Background auto-updates and
+                    - code [ref=f6e847]: claude update
+                    - text: refuse to install any version below this value, so moving to the
+                    - code [ref=f6e848]: "\"stable\""
+                    - text: channel does not downgrade you if you are already on a newer
+                    - code [ref=f6e849]: "\"latest\""
+                    - text: build.
+                  - generic [ref=f6e850]:
+                    - text: Switching from
+                    - code [ref=f6e851]: "\"latest\""
+                    - text: to
+                    - code [ref=f6e852]: "\"stable\""
+                    - text: via
+                    - code [ref=f6e853]: /config
+                    - text: prompts you to either stay on the current version or allow the downgrade. Choosing to stay sets
+                    - code [ref=f6e854]: minimumVersion
+                    - text: to that version. Switching back to
+                    - code [ref=f6e855]: "\"latest\""
+                    - text: clears it.
+                  - generic [ref=f6e856]:
+                    - text: Add it to your
+                    - link "settings.json file" [ref=f6e857] [cursor=pointer]:
+                      - /url: /docs/en/settings
+                    - text: "to pin a floor explicitly:"
+                  - generic [ref=f6e858]:
+                    - generic [ref=f6e859]:
+                      - button "Report incorrect code" [ref=f6e861] [cursor=pointer]:
+                        - img [ref=f6e862]
+                      - button "Copy the contents from the code block" [ref=f6e865] [cursor=pointer]:
+                        - img [ref=f6e866]
+                      - button "Ask Assistant" [ref=f6e870] [cursor=pointer]:
+                        - img [ref=f6e871]
+                    - code [ref=f6e877]:
+                      - generic [ref=f6e878]: "{"
+                      - generic [ref=f6e879]: "\"autoUpdatesChannel\": \"stable\","
+                      - generic [ref=f6e880]: "\"minimumVersion\": \"2.1.100\""
+                      - generic [ref=f6e881]: "}"
+                  - generic [ref=f6e882]:
+                    - text: In
+                    - link "managed settings" [ref=f6e883] [cursor=pointer]:
+                      - /url: /docs/en/permissions#managed-settings
+                    - text: ", this enforces an organization-wide minimum that user and project settings cannot override."
+                  - generic [ref=f6e884]:
+                    - text: The
+                    - code [ref=f6e885]: minimumVersion
+                    - text: pin only constrains updates. To make Claude Code refuse to start outside a version range, use the managed settings
+                    - code [ref=f6e886]: requiredMinimumVersion
+                    - text: and
+                    - code [ref=f6e887]: requiredMaximumVersion
+                    - text: instead. Updates also respect the
+                    - code [ref=f6e888]: requiredMaximumVersion
+                    - text: ceiling. See
+                    - link "available settings" [ref=f6e889] [cursor=pointer]:
+                      - /url: /docs/en/settings#available-settings
+                    - text: .
+                  - heading "Navigate to header Disable auto-updates" [level=3] [ref=f6e890]:
+                    - link "Navigate to header" [ref=f6e891] [cursor=pointer]:
+                      - /url: "#disable-auto-updates"
+                      - img [ref=f6e893]
+                    - generic [ref=f6e895] [cursor=pointer]: Disable auto-updates
+                  - generic [ref=f6e896]:
+                    - text: Set
+                    - code [ref=f6e897]: DISABLE_AUTOUPDATER
+                    - text: to
+                    - code [ref=f6e898]: "\"1\""
+                    - text: in the
+                    - code [ref=f6e899]: env
+                    - text: key of your
+                    - link "settings.json" [ref=f6e900] [cursor=pointer]:
+                      - /url: /docs/en/settings#available-settings
+                      - code [ref=f6e901]: settings.json
+                    - text: "file:"
+                  - generic [ref=f6e902]:
+                    - generic [ref=f6e903]:
+                      - button "Report incorrect code" [ref=f6e905] [cursor=pointer]:
+                        - img [ref=f6e906]
+                      - button "Copy the contents from the code block" [ref=f6e909] [cursor=pointer]:
+                        - img [ref=f6e910]
+                      - button "Ask Assistant" [ref=f6e914] [cursor=pointer]:
+                        - img [ref=f6e915]
+                    - code [ref=f6e921]:
+                      - generic [ref=f6e922]: "{"
+                      - generic [ref=f6e923]: "\"env\": {"
+                      - generic [ref=f6e924]: "\"DISABLE_AUTOUPDATER\": \"1\""
+                      - generic [ref=f6e925]: "}"
+                      - generic [ref=f6e926]: "}"
+                  - generic [ref=f6e927]:
+                    - code [ref=f6e928]: DISABLE_AUTOUPDATER
+                    - text: only stops the background check;
+                    - code [ref=f6e929]: claude update
+                    - text: and
+                    - code [ref=f6e930]: claude install
+                    - text: still work. To block all update paths, including manual updates, set
+                    - link "DISABLE_UPDATES" [ref=f6e931] [cursor=pointer]:
+                      - /url: /docs/en/env-vars
+                      - code [ref=f6e932]: DISABLE_UPDATES
+                    - text: instead. Use this when you distribute Claude Code through your own channels and need users to stay on the version you provide.
+                  - heading "Navigate to header Update manually" [level=3] [ref=f6e933]:
+                    - link "Navigate to header" [ref=f6e934] [cursor=pointer]:
+                      - /url: "#update-manually"
+                      - img [ref=f6e936]
+                    - generic [ref=f6e938] [cursor=pointer]: Update manually
+                  - generic [ref=f6e939]: "To apply an update immediately without waiting for the next background check, run:"
+                  - generic [ref=f6e940]:
+                    - generic [ref=f6e941]:
+                      - button "Report incorrect code" [ref=f6e943] [cursor=pointer]:
+                        - img [ref=f6e944]
+                      - button "Copy the contents from the code block" [ref=f6e947] [cursor=pointer]:
+                        - img [ref=f6e948]
+                      - button "Ask Assistant" [ref=f6e952] [cursor=pointer]:
+                        - img [ref=f6e953]
+                    - code [ref=f6e959]:
+                      - generic [ref=f6e960]: claude update
+                  - heading "Navigate to header Advanced installation options" [level=2] [ref=f6e961]:
+                    - link "Navigate to header" [ref=f6e962] [cursor=pointer]:
+                      - /url: "#advanced-installation-options"
+                      - img [ref=f6e964]
+                    - generic [ref=f6e966] [cursor=pointer]: Advanced installation options
+                  - generic [ref=f6e967]: These options are for version pinning, Linux package managers, npm, and verifying binary integrity.
+                  - heading "Navigate to header Install a specific version" [level=3] [ref=f6e968]:
+                    - link "Navigate to header" [ref=f6e969] [cursor=pointer]:
+                      - /url: "#install-a-specific-version"
+                      - img [ref=f6e971]
+                    - generic [ref=f6e973] [cursor=pointer]: Install a specific version
+                  - generic [ref=f6e974]:
+                    - text: The native installer accepts either a specific version number or a release channel (
+                    - code [ref=f6e975]: latest
+                    - text: or
+                    - code [ref=f6e976]: stable
+                    - text: ). The channel you choose at install time becomes your default for auto-updates. See
+                    - link "configure release channel" [ref=f6e977] [cursor=pointer]:
+                      - /url: "#configure-release-channel"
+                    - text: for more information.
+                  - generic [ref=f6e978]: "To install the latest version (default):"
+                  - generic [ref=f6e979]:
+                    - tablist [ref=f6e980]:
+                      - tab "macOS, Linux, WSL" [selected] [ref=f6e981] [cursor=pointer]:
+                        - generic [ref=f6e982]: macOS, Linux, WSL
+                      - tab "Windows PowerShell" [ref=f6e983] [cursor=pointer]:
+                        - generic [ref=f6e984]: Windows PowerShell
+                      - tab "Windows CMD" [ref=f6e985] [cursor=pointer]:
+                        - generic [ref=f6e986]: Windows CMD
+                    - tabpanel "macOS, Linux, WSL Windows PowerShell Windows CMD Report incorrect code Copy the contents from the code block Ask Assistant curl -fsSL https://claude.ai/install.sh | bash" [ref=f6e988]:
+                      - generic [ref=f6e989]:
+                        - generic [ref=f6e990]:
+                          - button "Report incorrect code" [ref=f6e992] [cursor=pointer]:
+                            - img [ref=f6e993]
+                          - button "Copy the contents from the code block" [ref=f6e996] [cursor=pointer]:
+                            - img [ref=f6e997]
+                          - button "Ask Assistant" [ref=f6e1001] [cursor=pointer]:
+                            - img [ref=f6e1002]
+                        - code [ref=f6e1008]:
+                          - generic [ref=f6e1009]: curl -fsSL https://claude.ai/install.sh | bash
+                  - generic [ref=f6e1010]: "To install the stable version:"
+                  - generic [ref=f6e1011]:
+                    - tablist [ref=f6e1012]:
+                      - tab "macOS, Linux, WSL" [selected] [ref=f6e1013] [cursor=pointer]:
+                        - generic [ref=f6e1014]: macOS, Linux, WSL
+                      - tab "Windows PowerShell" [ref=f6e1015] [cursor=pointer]:
+                        - generic [ref=f6e1016]: Windows PowerShell
+                      - tab "Windows CMD" [ref=f6e1017] [cursor=pointer]:
+                        - generic [ref=f6e1018]: Windows CMD
+                    - tabpanel "macOS, Linux, WSL Windows PowerShell Windows CMD Report incorrect code Copy the contents from the code block Ask Assistant curl -fsSL https://claude.ai/install.sh | bash -s stable" [ref=f6e1020]:
+                      - generic [ref=f6e1021]:
+                        - generic [ref=f6e1022]:
+                          - button "Report incorrect code" [ref=f6e1024] [cursor=pointer]:
+                            - img [ref=f6e1025]
+                          - button "Copy the contents from the code block" [ref=f6e1028] [cursor=pointer]:
+                            - img [ref=f6e1029]
+                          - button "Ask Assistant" [ref=f6e1033] [cursor=pointer]:
+                            - img [ref=f6e1034]
+                        - code [ref=f6e1040]:
+                          - generic [ref=f6e1041]: curl -fsSL https://claude.ai/install.sh | bash -s stable
+                  - generic [ref=f6e1042]: "To install a specific version number:"
+                  - generic [ref=f6e1043]:
+                    - tablist [ref=f6e1044]:
+                      - tab "macOS, Linux, WSL" [selected] [ref=f6e1045] [cursor=pointer]:
+                        - generic [ref=f6e1046]: macOS, Linux, WSL
+                      - tab "Windows PowerShell" [ref=f6e1047] [cursor=pointer]:
+                        - generic [ref=f6e1048]: Windows PowerShell
+                      - tab "Windows CMD" [ref=f6e1049] [cursor=pointer]:
+                        - generic [ref=f6e1050]: Windows CMD
+                    - tabpanel "macOS, Linux, WSL Windows PowerShell Windows CMD Report incorrect code Copy the contents from the code block Ask Assistant curl -fsSL https://claude.ai/install.sh | bash -s 2.1.89" [ref=f6e1052]:
+                      - generic [ref=f6e1053]:
+                        - generic [ref=f6e1054]:
+                          - button "Report incorrect code" [ref=f6e1056] [cursor=pointer]:
+                            - img [ref=f6e1057]
+                          - button "Copy the contents from the code block" [ref=f6e1060] [cursor=pointer]:
+                            - img [ref=f6e1061]
+                          - button "Ask Assistant" [ref=f6e1065] [cursor=pointer]:
+                            - img [ref=f6e1066]
+                        - code [ref=f6e1072]:
+                          - generic [ref=f6e1073]: curl -fsSL https://claude.ai/install.sh | bash -s 2.1.89
+                  - heading "Navigate to header Install with Linux package managers" [level=3] [ref=f6e1074]:
+                    - link "Navigate to header" [ref=f6e1075] [cursor=pointer]:
+                      - /url: "#install-with-linux-package-managers"
+                      - img [ref=f6e1077]
+                    - generic [ref=f6e1079] [cursor=pointer]: Install with Linux package managers
+                  - generic [ref=f6e1080]:
+                    - text: "Claude Code publishes signed apt, dnf, and apk repositories. Each repository offers two channels:"
+                    - code [ref=f6e1081]: stable
+                    - text: serves a version that is typically about one week old, skipping releases with major regressions, and
+                    - code [ref=f6e1082]: latest
+                    - text: serves every release as soon as it ships. The commands below configure the
+                    - code [ref=f6e1083]: stable
+                    - text: channel, which fits most users; each tab also shows the
+                    - code [ref=f6e1084]: latest
+                    - text: repository URL. Package manager installations do not auto-update through Claude Code; updates arrive through your normal system upgrade workflow.
+                  - generic [ref=f6e1085]:
+                    - text: All repositories are signed with the
+                    - link "Claude Code release signing key" [ref=f6e1086] [cursor=pointer]:
+                      - /url: "#binary-integrity-and-code-signing"
+                    - text: . Before trusting the key, verify it as described in each tab.
+                  - generic [ref=f6e1087]:
+                    - tablist [ref=f6e1088]:
+                      - tab "apt" [selected] [ref=f6e1089] [cursor=pointer]:
+                        - generic [ref=f6e1090]: apt
+                      - tab "dnf" [ref=f6e1091] [cursor=pointer]:
+                        - generic [ref=f6e1092]: dnf
+                      - tab "apk" [ref=f6e1093] [cursor=pointer]:
+                        - generic [ref=f6e1094]: apk
+                    - tabpanel [ref=f6e1096]:
+                      - generic [ref=f6e1097]:
+                        - text: For Debian and Ubuntu. The following commands configure the
+                        - code [ref=f6e1098]: stable
+                        - text: "channel:"
+                      - generic [ref=f6e1099]:
+                        - generic [ref=f6e1100]:
+                          - button "Report incorrect code" [ref=f6e1102] [cursor=pointer]:
+                            - img [ref=f6e1103]
+                          - button "Copy the contents from the code block" [ref=f6e1106] [cursor=pointer]:
+                            - img [ref=f6e1107]
+                          - button "Ask Assistant" [ref=f6e1111] [cursor=pointer]:
+                            - img [ref=f6e1112]
+                        - code [ref=f6e1118]:
+                          - generic [ref=f6e1119]: sudo install -d -m 0755 /etc/apt/keyrings
+                          - generic [ref=f6e1120]: sudo curl -fsSL https://downloads.claude.ai/keys/claude-code.asc \
+                          - generic [ref=f6e1121]: "-o /etc/apt/keyrings/claude-code.asc"
+                          - generic [ref=f6e1122]: echo "deb [signed-by=/etc/apt/keyrings/claude-code.asc] https://downloads.claude.ai/claude-code/apt/stable stable main" \
+                          - generic [ref=f6e1123]: "| sudo tee /etc/apt/sources.list.d/claude-code.list"
+                          - generic [ref=f6e1124]: sudo apt update
+                          - generic [ref=f6e1125]: sudo apt install claude-code
+                      - generic [ref=f6e1126]:
+                        - text: To use the
+                        - code [ref=f6e1127]: latest
+                        - text: channel instead, both the URL path and the suite name change. Use this
+                        - code [ref=f6e1128]: deb
+                        - text: "line:"
+                      - generic [ref=f6e1129]:
+                        - generic [ref=f6e1130]:
+                          - button "Report incorrect code" [ref=f6e1132] [cursor=pointer]:
+                            - img [ref=f6e1133]
+                          - button "Copy the contents from the code block" [ref=f6e1136] [cursor=pointer]:
+                            - img [ref=f6e1137]
+                          - button "Ask Assistant" [ref=f6e1141] [cursor=pointer]:
+                            - img [ref=f6e1142]
+                        - code [ref=f6e1148]:
+                          - generic [ref=f6e1149]: echo "deb [signed-by=/etc/apt/keyrings/claude-code.asc] https://downloads.claude.ai/claude-code/apt/latest latest main" \
+                          - generic [ref=f6e1150]: "| sudo tee /etc/apt/sources.list.d/claude-code.list"
+                      - generic [ref=f6e1151]:
+                        - text: "Verify the GPG key fingerprint before trusting it:"
+                        - code [ref=f6e1152]: gpg --show-keys /etc/apt/keyrings/claude-code.asc
+                        - text: should report
+                        - code [ref=f6e1153]: 31DD DE24 DDFA B679 F42D 7BD2 BAA9 29FF 1A7E CACE
+                        - text: .
+                      - generic [ref=f6e1154]:
+                        - text: To upgrade later, run
+                        - code [ref=f6e1155]: sudo apt update && sudo apt upgrade claude-code
+                        - text: .
+                  - heading "Navigate to header Install with npm" [level=3] [ref=f6e1156]:
+                    - link "Navigate to header" [ref=f6e1157] [cursor=pointer]:
+                      - /url: "#install-with-npm"
+                      - img [ref=f6e1159]
+                    - generic [ref=f6e1161] [cursor=pointer]: Install with npm
+                  - generic [ref=f6e1162]:
+                    - text: You can also install Claude Code as a global npm package. As of v2.1.198, the npm package requires
+                    - link "Node.js 22 or later" [ref=f6e1163] [cursor=pointer]:
+                      - /url: https://nodejs.org/en/download
+                    - text: . On an older Node.js version, npm prints an
+                    - code [ref=f6e1164]: EBADENGINE
+                    - text: warning during install rather than failing; the install completes and
+                    - code [ref=f6e1165]: claude
+                    - text: still runs, since the package downloads a native binary that doesn’t use your Node.js at runtime.
+                  - generic [ref=f6e1166]:
+                    - generic [ref=f6e1167]:
+                      - button "Report incorrect code" [ref=f6e1169] [cursor=pointer]:
+                        - img [ref=f6e1170]
+                      - button "Copy the contents from the code block" [ref=f6e1173] [cursor=pointer]:
+                        - img [ref=f6e1174]
+                      - button "Ask Assistant" [ref=f6e1178] [cursor=pointer]:
+                        - img [ref=f6e1179]
+                    - code [ref=f6e1185]:
+                      - generic [ref=f6e1186]: npm install -g @anthropic-ai/claude-code
+                  - generic [ref=f6e1187]:
+                    - text: The npm package installs the same native binary as the standalone installer. npm pulls the binary in through a per-platform optional dependency such as
+                    - code [ref=f6e1188]: "@anthropic-ai/claude-code-darwin-arm64"
+                    - text: ", and a postinstall step links it into place. The installed"
+                    - code [ref=f6e1189]: claude
+                    - text: binary does not itself invoke Node.
+                  - generic [ref=f6e1190]:
+                    - text: Supported npm install platforms are
+                    - code [ref=f6e1191]: darwin-arm64
+                    - text: ","
+                    - code [ref=f6e1192]: darwin-x64
+                    - text: ","
+                    - code [ref=f6e1193]: linux-x64
+                    - text: ","
+                    - code [ref=f6e1194]: linux-arm64
+                    - text: ","
+                    - code [ref=f6e1195]: linux-x64-musl
+                    - text: ","
+                    - code [ref=f6e1196]: linux-arm64-musl
+                    - text: ","
+                    - code [ref=f6e1197]: win32-x64
+                    - text: ", and"
+                    - code [ref=f6e1198]: win32-arm64
+                    - text: . Your package manager must allow optional dependencies. See
+                    - link "troubleshooting" [ref=f6e1199] [cursor=pointer]:
+                      - /url: /docs/en/troubleshoot-install#native-binary-not-found-after-npm-install
+                    - text: if the binary is missing after install.
+                  - generic [ref=f6e1200]:
+                    - text: To upgrade an npm installation, run
+                    - code [ref=f6e1201]: npm install -g @anthropic-ai/claude-code@latest
+                    - text: . Avoid
+                    - code [ref=f6e1202]: npm update -g
+                    - text: ", which respects the semver range from the original install and may not move you to the newest release."
+                  - generic [ref=f6e1203]:
+                    - img "Warning" [ref=f6e1205]
+                    - generic [ref=f6e1208]:
+                      - text: Do NOT use
+                      - code [ref=f6e1209]: sudo npm install -g
+                      - text: as this can lead to permission issues and security risks. If you encounter permission errors, see
+                      - link "troubleshooting permission errors" [ref=f6e1210] [cursor=pointer]:
+                        - /url: /docs/en/troubleshoot-install#permission-errors-during-installation
+                      - text: .
+                  - heading "Navigate to header Binary integrity and code signing" [level=3] [ref=f6e1211]:
+                    - link "Navigate to header" [ref=f6e1212] [cursor=pointer]:
+                      - /url: "#binary-integrity-and-code-signing"
+                      - img [ref=f6e1214]
+                    - generic [ref=f6e1216] [cursor=pointer]: Binary integrity and code signing
+                  - generic [ref=f6e1217]:
+                    - text: Each release publishes a
+                    - code [ref=f6e1218]: manifest.json
+                    - text: containing SHA256 checksums for every platform binary. The manifest is signed with an Anthropic GPG key, so verifying the signature on the manifest transitively verifies every binary it lists.
+                  - heading "Navigate to header Verify the manifest signature" [level=4] [ref=f6e1219]:
+                    - link "Navigate to header" [ref=f6e1220] [cursor=pointer]:
+                      - /url: "#verify-the-manifest-signature"
+                      - img [ref=f6e1222]
+                    - generic [ref=f6e1224] [cursor=pointer]: Verify the manifest signature
+                  - generic [ref=f6e1225]:
+                    - text: Steps 1-3 require a POSIX shell with
+                    - code [ref=f6e1226]: gpg
+                    - text: and
+                    - code [ref=f6e1227]: curl
+                    - text: . On Windows, run them in Git Bash or WSL. Step 4 includes a PowerShell option.
+                  - list [ref=f6e1228]:
+                    - listitem [ref=f6e1229]:
+                      - generic [ref=f6e1232]:
+                        - generic [ref=f6e1233]: "1"
+                        - link "Navigate to header" [ref=f6e1235] [cursor=pointer]:
+                          - /url: "#"
+                          - img [ref=f6e1237]
+                      - generic [ref=f6e1239]:
+                        - paragraph [ref=f6e1240]: Download and import the public key
+                        - generic [ref=f6e1241]:
+                          - generic [ref=f6e1242]: The release signing key is published at a fixed URL.
+                          - generic [ref=f6e1243]:
+                            - generic [ref=f6e1244]:
+                              - button "Report incorrect code" [ref=f6e1246] [cursor=pointer]:
+                                - img [ref=f6e1247]
+                              - button "Copy the contents from the code block" [ref=f6e1250] [cursor=pointer]:
+                                - img [ref=f6e1251]
+                              - button "Ask Assistant" [ref=f6e1255] [cursor=pointer]:
+                                - img [ref=f6e1256]
+                            - code [ref=f6e1262]:
+                              - generic [ref=f6e1263]: curl -fsSL https://downloads.claude.ai/keys/claude-code.asc | gpg --import
+                          - generic [ref=f6e1264]: Display the fingerprint of the imported key.
+                          - generic [ref=f6e1265]:
+                            - generic [ref=f6e1266]:
+                              - button "Report incorrect code" [ref=f6e1268] [cursor=pointer]:
+                                - img [ref=f6e1269]
+                              - button "Copy the contents from the code block" [ref=f6e1272] [cursor=pointer]:
+                                - img [ref=f6e1273]
+                              - button "Ask Assistant" [ref=f6e1277] [cursor=pointer]:
+                                - img [ref=f6e1278]
+                            - code [ref=f6e1284]:
+                              - generic [ref=f6e1285]: gpg --fingerprint security@anthropic.com
+                          - generic [ref=f6e1286]: "Confirm the output includes this fingerprint:"
+                          - generic [ref=f6e1287]:
+                            - generic [ref=f6e1288]:
+                              - button "Report incorrect code" [ref=f6e1290] [cursor=pointer]:
+                                - img [ref=f6e1291]
+                              - button "Copy the contents from the code block" [ref=f6e1294] [cursor=pointer]:
+                                - img [ref=f6e1295]
+                              - button "Ask Assistant" [ref=f6e1299] [cursor=pointer]:
+                                - img [ref=f6e1300]
+                            - code [ref=f6e1306]:
+                              - generic [ref=f6e1307]: 31DD DE24 DDFA B679 F42D 7BD2 BAA9 29FF 1A7E CACE
+                    - listitem [ref=f6e1308]:
+                      - generic [ref=f6e1311]:
+                        - generic [ref=f6e1312]: "2"
+                        - link "Navigate to header" [ref=f6e1314] [cursor=pointer]:
+                          - /url: "#"
+                          - img [ref=f6e1316]
+                      - generic [ref=f6e1318]:
+                        - paragraph [ref=f6e1319]: Download the manifest and signature
+                        - generic [ref=f6e1320]:
+                          - generic [ref=f6e1321]:
+                            - text: Set
+                            - code [ref=f6e1322]: VERSION
+                            - text: to the release you want to verify.
+                          - generic [ref=f6e1323]:
+                            - generic [ref=f6e1324]:
+                              - button "Report incorrect code" [ref=f6e1326] [cursor=pointer]:
+                                - img [ref=f6e1327]
+                              - button "Copy the contents from the code block" [ref=f6e1330] [cursor=pointer]:
+                                - img [ref=f6e1331]
+                              - button "Ask Assistant" [ref=f6e1335] [cursor=pointer]:
+                                - img [ref=f6e1336]
+                            - code [ref=f6e1342]:
+                              - generic [ref=f6e1343]: REPO=https://downloads.claude.ai/claude-code-releases
+                              - generic [ref=f6e1344]: VERSION=2.1.89
+                              - generic [ref=f6e1345]: curl -fsSLO "$REPO/$VERSION/manifest.json"
+                              - generic [ref=f6e1346]: curl -fsSLO "$REPO/$VERSION/manifest.json.sig"
+                    - listitem [ref=f6e1347]:
+                      - generic [ref=f6e1350]:
+                        - generic [ref=f6e1351]: "3"
+                        - link "Navigate to header" [ref=f6e1353] [cursor=pointer]:
+                          - /url: "#"
+                          - img [ref=f6e1355]
+                      - generic [ref=f6e1357]:
+                        - paragraph [ref=f6e1358]: Verify the signature
+                        - generic [ref=f6e1359]:
+                          - generic [ref=f6e1360]: Verify the detached signature against the manifest.
+                          - generic [ref=f6e1361]:
+                            - generic [ref=f6e1362]:
+                              - button "Report incorrect code" [ref=f6e1364] [cursor=pointer]:
+                                - img [ref=f6e1365]
+                              - button "Copy the contents from the code block" [ref=f6e1368] [cursor=pointer]:
+                                - img [ref=f6e1369]
+                              - button "Ask Assistant" [ref=f6e1373] [cursor=pointer]:
+                                - img [ref=f6e1374]
+                            - code [ref=f6e1380]:
+                              - generic [ref=f6e1381]: gpg --verify manifest.json.sig manifest.json
+                          - generic [ref=f6e1382]:
+                            - text: A valid result reports
+                            - code [ref=f6e1383]: Good signature from "Anthropic Claude Code Release Signing <security@anthropic.com>"
+                            - text: .
+                          - generic [ref=f6e1384]:
+                            - code [ref=f6e1385]: gpg
+                            - text: also prints
+                            - code [ref=f6e1386]: "WARNING: This key is not certified with a trusted signature!"
+                            - text: for any freshly imported key. This is expected. The
+                            - code [ref=f6e1387]: Good signature
+                            - text: line confirms the cryptographic check passed. The fingerprint comparison in Step 1 confirms the key itself is authentic.
+                    - listitem [ref=f6e1388]:
+                      - generic [ref=f6e1391]:
+                        - generic [ref=f6e1392]: "4"
+                        - link "Navigate to header" [ref=f6e1394] [cursor=pointer]:
+                          - /url: "#"
+                          - img [ref=f6e1396]
+                      - generic [ref=f6e1398]:
+                        - paragraph [ref=f6e1399]: Check the binary against the manifest
+                        - generic [ref=f6e1400]:
+                          - generic [ref=f6e1401]:
+                            - text: Compare the SHA256 checksum of your downloaded binary with the value listed under
+                            - code [ref=f6e1402]: platforms.<platform>.checksum
+                            - text: in
+                            - code [ref=f6e1403]: manifest.json
+                            - text: .
+                          - generic [ref=f6e1404]:
+                            - tablist [ref=f6e1405]:
+                              - tab "Linux" [selected] [ref=f6e1406] [cursor=pointer]:
+                                - generic [ref=f6e1407]: Linux
+                              - tab "macOS" [ref=f6e1408] [cursor=pointer]:
+                                - generic [ref=f6e1409]: macOS
+                              - tab "Windows PowerShell" [ref=f6e1410] [cursor=pointer]:
+                                - generic [ref=f6e1411]: Windows PowerShell
+                            - tabpanel "Linux macOS Windows PowerShell Report incorrect code Copy the contents from the code block Ask Assistant sha256sum claude" [ref=f6e1413]:
+                              - generic [ref=f6e1414]:
+                                - generic [ref=f6e1415]:
+                                  - button "Report incorrect code" [ref=f6e1417] [cursor=pointer]:
+                                    - img [ref=f6e1418]
+                                  - button "Copy the contents from the code block" [ref=f6e1421] [cursor=pointer]:
+                                    - img [ref=f6e1422]
+                                  - button "Ask Assistant" [ref=f6e1426] [cursor=pointer]:
+                                    - img [ref=f6e1427]
+                                - code [ref=f6e1433]:
+                                  - generic [ref=f6e1434]: sha256sum claude
+                  - generic [ref=f6e1435]:
+                    - img "Note" [ref=f6e1437]
+                    - generic [ref=f6e1440]:
+                      - text: Manifest signatures are available for releases from
+                      - code [ref=f6e1441]: 2.1.89
+                      - text: onward. Earlier releases publish checksums in
+                      - code [ref=f6e1442]: manifest.json
+                      - text: without a detached signature.
+                  - heading "Navigate to header Platform code signatures" [level=4] [ref=f6e1443]:
+                    - link "Navigate to header" [ref=f6e1444] [cursor=pointer]:
+                      - /url: "#platform-code-signatures"
+                      - img [ref=f6e1446]
+                    - generic [ref=f6e1448] [cursor=pointer]: Platform code signatures
+                  - generic [ref=f6e1449]: In addition to the signed manifest, individual binaries carry platform-native code signatures where supported.
+                  - list [ref=f6e1450]:
+                    - listitem [ref=f6e1451]:
+                      - strong [ref=f6e1452]: macOS
+                      - text: ": signed by “Anthropic PBC” and notarized by Apple. Verify with"
+                      - code [ref=f6e1453]: codesign --verify --verbose ./claude
+                      - text: .
+                    - listitem [ref=f6e1454]:
+                      - strong [ref=f6e1455]: Windows
+                      - text: ": signed by “Anthropic, PBC”. Verify with"
+                      - code [ref=f6e1456]: Get-AuthenticodeSignature .\claude.exe
+                      - text: .
+                    - listitem [ref=f6e1457]:
+                      - strong [ref=f6e1458]: Linux
+                      - text: ": binaries are not individually code-signed. If you download directly from the"
+                      - code [ref=f6e1459]: claude-code-releases
+                      - text: bucket or use the native installer, verify integrity with the manifest signature above. If you install with
+                      - link "apt, dnf, or apk" [ref=f6e1460] [cursor=pointer]:
+                        - /url: "#install-with-linux-package-managers"
+                      - text: ", your package manager verifies signatures automatically using the repository signing key."
+                  - heading "Navigate to header Uninstall Claude Code" [level=2] [ref=f6e1461]:
+                    - link "Navigate to header" [ref=f6e1462] [cursor=pointer]:
+                      - /url: "#uninstall-claude-code"
+                      - img [ref=f6e1464]
+                    - generic [ref=f6e1466] [cursor=pointer]: Uninstall Claude Code
+                  - generic [ref=f6e1467]:
+                    - text: To remove Claude Code, follow the instructions for your installation method. If
+                    - code [ref=f6e1468]: claude
+                    - text: still runs afterward, you likely have a second installation or a leftover shell alias from an older installer. See
+                    - link "Check for conflicting installations" [ref=f6e1469] [cursor=pointer]:
+                      - /url: /docs/en/troubleshoot-install#check-for-conflicting-installations
+                    - text: to find and remove it.
+                  - heading "Navigate to header Native installation" [level=3] [ref=f6e1470]:
+                    - link "Navigate to header" [ref=f6e1471] [cursor=pointer]:
+                      - /url: "#native-installation"
+                      - img [ref=f6e1473]
+                    - generic [ref=f6e1475] [cursor=pointer]: Native installation
+                  - generic [ref=f6e1476]: "Remove the Claude Code binary and version files:"
+                  - generic [ref=f6e1477]:
+                    - tablist [ref=f6e1478]:
+                      - tab "macOS, Linux, WSL" [selected] [ref=f6e1479] [cursor=pointer]:
+                        - generic [ref=f6e1480]: macOS, Linux, WSL
+                      - tab "Windows PowerShell" [ref=f6e1481] [cursor=pointer]:
+                        - generic [ref=f6e1482]: Windows PowerShell
+                    - tabpanel "macOS, Linux, WSL Windows PowerShell Report incorrect code Copy the contents from the code block Ask Assistant rm -f ~/.local/bin/claude rm -rf ~/.local/share/claude" [ref=f6e1484]:
+                      - generic [ref=f6e1485]:
+                        - generic [ref=f6e1486]:
+                          - button "Report incorrect code" [ref=f6e1488] [cursor=pointer]:
+                            - img [ref=f6e1489]
+                          - button "Copy the contents from the code block" [ref=f6e1492] [cursor=pointer]:
+                            - img [ref=f6e1493]
+                          - button "Ask Assistant" [ref=f6e1497] [cursor=pointer]:
+                            - img [ref=f6e1498]
+                        - code [ref=f6e1504]:
+                          - generic [ref=f6e1505]: rm -f ~/.local/bin/claude
+                          - generic [ref=f6e1506]: rm -rf ~/.local/share/claude
+                  - heading "Navigate to header Homebrew installation" [level=3] [ref=f6e1507]:
+                    - link "Navigate to header" [ref=f6e1508] [cursor=pointer]:
+                      - /url: "#homebrew-installation"
+                      - img [ref=f6e1510]
+                    - generic [ref=f6e1512] [cursor=pointer]: Homebrew installation
+                  - generic [ref=f6e1513]: "Remove the Homebrew cask you installed. If you installed the stable cask:"
+                  - generic [ref=f6e1514]:
+                    - generic [ref=f6e1515]:
+                      - button "Report incorrect code" [ref=f6e1517] [cursor=pointer]:
+                        - img [ref=f6e1518]
+                      - button "Copy the contents from the code block" [ref=f6e1521] [cursor=pointer]:
+                        - img [ref=f6e1522]
+                      - button "Ask Assistant" [ref=f6e1526] [cursor=pointer]:
+                        - img [ref=f6e1527]
+                    - code [ref=f6e1533]:
+                      - generic [ref=f6e1534]: brew uninstall --cask claude-code
+                  - generic [ref=f6e1535]: "If you installed the latest cask:"
+                  - generic [ref=f6e1536]:
+                    - generic [ref=f6e1537]:
+                      - button "Report incorrect code" [ref=f6e1539] [cursor=pointer]:
+                        - img [ref=f6e1540]
+                      - button "Copy the contents from the code block" [ref=f6e1543] [cursor=pointer]:
+                        - img [ref=f6e1544]
+                      - button "Ask Assistant" [ref=f6e1548] [cursor=pointer]:
+                        - img [ref=f6e1549]
+                    - code [ref=f6e1555]:
+                      - generic [ref=f6e1556]: brew uninstall --cask claude-code@latest
+                  - heading "Navigate to header WinGet installation" [level=3] [ref=f6e1557]:
+                    - link "Navigate to header" [ref=f6e1558] [cursor=pointer]:
+                      - /url: "#winget-installation"
+                      - img [ref=f6e1560]
+                    - generic [ref=f6e1562] [cursor=pointer]: WinGet installation
+                  - generic [ref=f6e1563]: "Remove the WinGet package:"
+                  - generic [ref=f6e1564]:
+                    - generic [ref=f6e1565]:
+                      - button "Report incorrect code" [ref=f6e1567] [cursor=pointer]:
+                        - img [ref=f6e1568]
+                      - button "Copy the contents from the code block" [ref=f6e1571] [cursor=pointer]:
+                        - img [ref=f6e1572]
+                      - button "Ask Assistant" [ref=f6e1576] [cursor=pointer]:
+                        - img [ref=f6e1577]
+                    - code [ref=f6e1583]:
+                      - generic [ref=f6e1584]: winget uninstall Anthropic.ClaudeCode
+                  - heading "Navigate to header apt / dnf / apk" [level=3] [ref=f6e1585]:
+                    - link "Navigate to header" [ref=f6e1586] [cursor=pointer]:
+                      - /url: "#apt-/-dnf-/-apk"
+                      - img [ref=f6e1588]
+                    - generic [ref=f6e1590] [cursor=pointer]: apt / dnf / apk
+                  - generic [ref=f6e1591]: "Remove the package and the repository configuration:"
+                  - generic [ref=f6e1592]:
+                    - tablist [ref=f6e1593]:
+                      - tab "apt" [selected] [ref=f6e1594] [cursor=pointer]:
+                        - generic [ref=f6e1595]: apt
+                      - tab "dnf" [ref=f6e1596] [cursor=pointer]:
+                        - generic [ref=f6e1597]: dnf
+                      - tab "apk" [ref=f6e1598] [cursor=pointer]:
+                        - generic [ref=f6e1599]: apk
+                    - tabpanel "apt dnf apk Report incorrect code Copy the contents from the code block Ask Assistant sudo apt remove claude-code sudo rm /etc/apt/sources.list.d/claude-code.list /etc/apt/keyrings/claude-code.asc" [ref=f6e1601]:
+                      - generic [ref=f6e1602]:
+                        - generic [ref=f6e1603]:
+                          - button "Report incorrect code" [ref=f6e1605] [cursor=pointer]:
+                            - img [ref=f6e1606]
+                          - button "Copy the contents from the code block" [ref=f6e1609] [cursor=pointer]:
+                            - img [ref=f6e1610]
+                          - button "Ask Assistant" [ref=f6e1614] [cursor=pointer]:
+                            - img [ref=f6e1615]
+                        - code [ref=f6e1621]:
+                          - generic [ref=f6e1622]: sudo apt remove claude-code
+                          - generic [ref=f6e1623]: sudo rm /etc/apt/sources.list.d/claude-code.list /etc/apt/keyrings/claude-code.asc
+                  - heading "Navigate to header npm" [level=3] [ref=f6e1624]:
+                    - link "Navigate to header" [ref=f6e1625] [cursor=pointer]:
+                      - /url: "#npm"
+                      - img [ref=f6e1627]
+                    - generic [ref=f6e1629] [cursor=pointer]: npm
+                  - generic [ref=f6e1630]: "Remove the global npm package:"
+                  - generic [ref=f6e1631]:
+                    - generic [ref=f6e1632]:
+                      - button "Report incorrect code" [ref=f6e1634] [cursor=pointer]:
+                        - img [ref=f6e1635]
+                      - button "Copy the contents from the code block" [ref=f6e1638] [cursor=pointer]:
+                        - img [ref=f6e1639]
+                      - button "Ask Assistant" [ref=f6e1643] [cursor=pointer]:
+                        - img [ref=f6e1644]
+                    - code [ref=f6e1650]:
+                      - generic [ref=f6e1651]: npm uninstall -g @anthropic-ai/claude-code
+                  - heading "Navigate to header Remove configuration files" [level=3] [ref=f6e1652]:
+                    - link "Navigate to header" [ref=f6e1653] [cursor=pointer]:
+                      - /url: "#remove-configuration-files"
+                      - img [ref=f6e1655]
+                    - generic [ref=f6e1657] [cursor=pointer]: Remove configuration files
+                  - generic [ref=f6e1658]:
+                    - img "Warning" [ref=f6e1660]
+                    - generic [ref=f6e1663]: Removing configuration files will delete all your settings, allowed tools, MCP server configurations, and session history.
+                  - generic [ref=f6e1664]:
+                    - text: The VS Code extension, the JetBrains plugin, and the Desktop app also write to
+                    - code [ref=f6e1665]: ~/.claude/
+                    - text: . If any of them is still installed, the directory is recreated the next time it runs. To remove Claude Code completely, uninstall the
+                    - link "VS Code extension" [ref=f6e1666] [cursor=pointer]:
+                      - /url: /docs/en/vs-code#uninstall-the-extension
+                    - text: ", the JetBrains plugin, and the Desktop app before deleting these files."
+                  - generic [ref=f6e1667]: "To remove Claude Code settings and cached data:"
+                  - generic [ref=f6e1668]:
+                    - tablist [ref=f6e1669]:
+                      - tab "macOS, Linux, WSL" [selected] [ref=f6e1670] [cursor=pointer]:
+                        - generic [ref=f6e1671]: macOS, Linux, WSL
+                      - tab "Windows PowerShell" [ref=f6e1672] [cursor=pointer]:
+                        - generic [ref=f6e1673]: Windows PowerShell
+                    - 'tabpanel "macOS, Linux, WSL Windows PowerShell Report incorrect code Copy the contents from the code block Ask Assistant # Remove user settings and state rm -rf ~/.claude rm ~/.claude.json # Remove project-specific settings (run from your project directory) rm -rf .claude rm -f .mcp.json" [ref=f6e1675]':
+                      - generic [ref=f6e1676]:
+                        - generic [ref=f6e1677]:
+                          - button "Report incorrect code" [ref=f6e1679] [cursor=pointer]:
+                            - img [ref=f6e1680]
+                          - button "Copy the contents from the code block" [ref=f6e1683] [cursor=pointer]:
+                            - img [ref=f6e1684]
+                          - button "Ask Assistant" [ref=f6e1688] [cursor=pointer]:
+                            - img [ref=f6e1689]
+                        - code [ref=f6e1695]:
+                          - generic [ref=f6e1696]: "# Remove user settings and state"
+                          - generic [ref=f6e1697]: rm -rf ~/.claude
+                          - generic [ref=f6e1698]: rm ~/.claude.json
+                          - generic [ref=f6e1699]: "# Remove project-specific settings (run from your project directory)"
+                          - generic [ref=f6e1700]: rm -rf .claude
+                          - generic [ref=f6e1701]: rm -f .mcp.json
+                - generic [ref=f6e1703]:
+                  - paragraph [ref=f6e1704]: Was this page helpful?
+                  - generic [ref=f6e1706]:
+                    - button "Yes" [ref=f6e1707] [cursor=pointer]:
+                      - img [ref=f6e1708]
+                      - generic [ref=f6e1710]: "Yes"
+                    - button "No" [ref=f6e1711] [cursor=pointer]:
+                      - img [ref=f6e1712]
+                      - generic [ref=f6e1714]: "No"
+                - generic [ref=f6e1715]:
+                  - link "Administration overview" [ref=f6e1716] [cursor=pointer]:
+                    - /url: /docs/en/admin-setup
+                    - img [ref=f6e1717]
+                    - generic [ref=f6e1719]: Administration overview
+                  - link "Authentication" [ref=f6e1720] [cursor=pointer]:
+                    - /url: /docs/en/authentication
+                    - generic [ref=f6e1721]: Authentication
+                    - img [ref=f6e1722]
+                - generic [ref=f6e1725]:
+                  - textbox "Ask a question..." [ref=f6e1726]
+                  - generic: ⌘I
+                  - button "Send message" [disabled] [ref=f6e1727]:
+                    - img [ref=f6e1728]
+        - contentinfo [ref=f6e1730]:
+          - generic [ref=f6e1732]:
+            - generic [ref=f6e1733]:
+              - link "Claude Code Docs home page light logo" [ref=f6e1734] [cursor=pointer]:
+                - /url: /docs/en/overview
+                - generic [ref=f6e1735]: Claude Code Docs home page
+                - img "light logo" [ref=f6e1736]
+              - generic [ref=f6e1737]:
+                - link "x" [ref=f6e1738] [cursor=pointer]:
+                  - /url: https://x.com/AnthropicAI
+                  - generic [ref=f6e1739]: x
+                  - img [ref=f6e1740]
+                - link "linkedin" [ref=f6e1741] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/anthropicresearch
+                  - generic [ref=f6e1742]: linkedin
+                  - img [ref=f6e1743]
+            - generic [ref=f6e1744]:
+              - generic [ref=f6e1746]:
+                - paragraph [ref=f6e1747]: Company
+                - link "Anthropic" [ref=f6e1748] [cursor=pointer]:
+                  - /url: https://www.anthropic.com/company
+                - link "Careers" [ref=f6e1749] [cursor=pointer]:
+                  - /url: https://www.anthropic.com/careers
+                - link "Economic Futures" [ref=f6e1750] [cursor=pointer]:
+                  - /url: https://www.anthropic.com/economic-futures
+                - link "Research" [ref=f6e1751] [cursor=pointer]:
+                  - /url: https://www.anthropic.com/research
+                - link "News" [ref=f6e1752] [cursor=pointer]:
+                  - /url: https://www.anthropic.com/news
+                - link "Trust center" [ref=f6e1753] [cursor=pointer]:
+                  - /url: https://trust.anthropic.com/
+                - link "Transparency" [ref=f6e1754] [cursor=pointer]:
+                  - /url: https://www.anthropic.com/transparency
+              - generic [ref=f6e1756]:
+                - paragraph [ref=f6e1757]: Help and security
+                - link "Availability" [ref=f6e1758] [cursor=pointer]:
+                  - /url: https://www.anthropic.com/supported-countries
+                - link "Status" [ref=f6e1759] [cursor=pointer]:
+                  - /url: https://status.anthropic.com/
+                - link "Support center" [ref=f6e1760] [cursor=pointer]:
+                  - /url: https://support.claude.com/
+              - generic [ref=f6e1762]:
+                - paragraph [ref=f6e1763]: Learn
+                - link "Courses" [ref=f6e1764] [cursor=pointer]:
+                  - /url: https://www.anthropic.com/learn
+                - link "MCP connectors" [ref=f6e1765] [cursor=pointer]:
+                  - /url: https://claude.com/partners/mcp
+                - link "Customer stories" [ref=f6e1766] [cursor=pointer]:
+                  - /url: https://www.claude.com/customers
+                - link "Engineering blog" [ref=f6e1767] [cursor=pointer]:
+                  - /url: https://www.anthropic.com/engineering
+                - link "Events" [ref=f6e1768] [cursor=pointer]:
+                  - /url: https://www.anthropic.com/events
+                - link "Powered by Claude" [ref=f6e1769] [cursor=pointer]:
+                  - /url: https://claude.com/partners/powered-by-claude
+                - link "Service partners" [ref=f6e1770] [cursor=pointer]:
+                  - /url: https://claude.com/partners/services
+                - link "Startups program" [ref=f6e1771] [cursor=pointer]:
+                  - /url: https://claude.com/programs/startups
+              - generic [ref=f6e1773]:
+                - paragraph [ref=f6e1774]: Terms and policies
+                - link "Privacy choices" [ref=f6e1775] [cursor=pointer]:
+                  - /url: https://www.anthropic.com/legal/privacy
+                - link "Privacy policy" [ref=f6e1776] [cursor=pointer]:
+                  - /url: https://www.anthropic.com/legal/privacy
+                - link "Disclosure policy" [ref=f6e1777] [cursor=pointer]:
+                  - /url: https://www.anthropic.com/responsible-disclosure-policy
+                - link "Usage policy" [ref=f6e1778] [cursor=pointer]:
+                  - /url: https://www.anthropic.com/legal/aup
+                - link "Commercial terms" [ref=f6e1779] [cursor=pointer]:
+                  - /url: https://www.anthropic.com/legal/commercial-terms
+                - link "Consumer terms" [ref=f6e1780] [cursor=pointer]:
+                  - /url: https://www.anthropic.com/legal/consumer-terms
+      - generic:
+        - generic [ref=f6e1782]:
+          - generic [ref=f6e1783]:
+            - img [ref=f6e1784]
+            - generic [ref=f6e1787]: Assistant
+          - generic [ref=f6e1788]:
+            - button [ref=f6e1789] [cursor=pointer]:
+              - img [ref=f6e1790]
+            - button [ref=f6e1795] [cursor=pointer]:
+              - img [ref=f6e1796]
+        - generic [ref=f6e1800]: Responses are generated using AI and may contain mistakes.
+        - generic [ref=f6e1802]:
+          - textbox [ref=f6e1803]:
+            - /placeholder: Ask a question...
+          - generic [ref=f6e1804]:
+            - button [ref=f6e1805] [cursor=pointer]:
+              - img [ref=f6e1806]
+            - button [disabled] [ref=f6e1808]:
+              - img [ref=f6e1809]

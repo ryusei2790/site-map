@@ -1,0 +1,5 @@
+- generic [ref=f19e3]:
+  - generic [ref=f19e5]:
+    - status
+  - region "通知 (F8)":
+    - list

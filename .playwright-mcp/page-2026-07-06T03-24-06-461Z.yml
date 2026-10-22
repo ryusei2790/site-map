@@ -1,0 +1,294 @@
+- generic [active] [ref=f8e1]:
+  - banner [ref=f8e2]:
+    - generic [ref=f8e3]:
+      - link "frural トップページへ" [ref=f8e5] [cursor=pointer]:
+        - /url: /
+        - text: frural
+      - navigation "メインナビゲーション" [ref=f8e6]:
+        - list [ref=f8e7]:
+          - listitem [ref=f8e8]:
+            - link "Home" [ref=f8e9] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f8e10]:
+            - link "Services" [ref=f8e11] [cursor=pointer]:
+              - /url: /services
+          - listitem [ref=f8e12]:
+            - link "Blog" [ref=f8e13] [cursor=pointer]:
+              - /url: /blog
+          - listitem [ref=f8e14]:
+            - link "About" [ref=f8e15] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=f8e16]:
+            - link "Contact" [ref=f8e17] [cursor=pointer]:
+              - /url: /contact
+  - main [ref=f8e18]:
+    - article [ref=f8e20]:
+      - generic [ref=f8e21]:
+        - link "AI・テクノロジー" [ref=f8e22] [cursor=pointer]:
+          - /url: /blog?category=ai
+        - heading "Claude Codeのインストールと使い方入門｜ターミナルで動くAIコーディングアシスタント" [level=1] [ref=f8e23]
+        - generic [ref=f8e24]:
+          - time [ref=f8e25]: 2026.07.06
+          - generic [ref=f8e26]: 8 min read
+          - generic [ref=f8e27]: ryusei_ueda
+      - generic [ref=f8e28]:
+        - paragraph [ref=f8e29]: 「AIにコードを書いてもらいたいけど、ChatGPTにコピペするのが面倒…」と感じたことはありませんか？
+        - paragraph [ref=f8e30]:
+          - strong [ref=f8e31]: Claude Code
+          - text: は、ターミナル（コマンドライン）上で動くAIコーディングエージェントです。プロジェクトのファイルを直接読み取り、コードの生成・編集・デバッグ・テスト実行まで、
+          - strong [ref=f8e32]: ひとつの会話の中でまるごと任せられる
+          - text: のが最大の特徴です。
+        - paragraph [ref=f8e33]:
+          - strong [ref=f8e34]: この記事でわかること
+        - list [ref=f8e35]:
+          - listitem [ref=f8e36]: Claude Code とは何か、どんなことができるか
+          - listitem [ref=f8e37]: macOS・Windows・Linux へのインストール手順
+          - listitem [ref=f8e38]: 最初の起動と基本的な使い方
+          - listitem [ref=f8e39]: 実際の開発でよく使うコマンドとコツ
+        - separator [ref=f8e40]
+        - heading "Claude Code とは？" [level=2] [ref=f8e41]
+        - figure "claude.com/product/claude-code — ターミナルとIDEの両方で動くAIコーディングエージェント" [ref=f8e42]:
+          - img "Claude Code 製品ページ" [ref=f8e43]
+          - generic [ref=f8e44]: claude.com/product/claude-code — ターミナルとIDEの両方で動くAIコーディングエージェント
+        - paragraph [ref=f8e45]:
+          - text: Claude Code は、Anthropic が開発したコーディング特化の AI エージェントです。ブラウザではなく
+          - strong [ref=f8e46]: ターミナル（黒い画面）から使う
+          - text: 点が普通のチャット AI との大きな違いです。
+        - figure [ref=f8e47]:
+          - table [ref=f8e48]:
+            - rowgroup [ref=f8e49]:
+              - row "ChatGPT / Claude.ai（ブラウザ） Claude Code（ターミナル）" [ref=f8e50]:
+                - columnheader [ref=f8e51]
+                - columnheader "ChatGPT / Claude.ai（ブラウザ）" [ref=f8e52]
+                - columnheader "Claude Code（ターミナル）" [ref=f8e53]
+            - rowgroup [ref=f8e54]:
+              - row "ファイルの読み取り 手動でコピペが必要 プロジェクト全体を自動で読む" [ref=f8e55]:
+                - cell "ファイルの読み取り" [ref=f8e56]
+                - cell "手動でコピペが必要" [ref=f8e57]
+                - cell "プロジェクト全体を自動で読む" [ref=f8e58]
+              - row "コードの編集 出力を自分で貼り付ける ファイルを直接書き換える" [ref=f8e59]:
+                - cell "コードの編集" [ref=f8e60]
+                - cell "出力を自分で貼り付ける" [ref=f8e61]
+                - cell "ファイルを直接書き換える" [ref=f8e62]
+              - row "コマンド実行 不可 テスト・ビルドをその場で実行" [ref=f8e63]:
+                - cell "コマンド実行" [ref=f8e64]
+                - cell "不可" [ref=f8e65]
+                - cell "テスト・ビルドをその場で実行" [ref=f8e66]
+              - row "Git 操作 不可 コミット・PR 作成まで対応" [ref=f8e67]:
+                - cell "Git 操作" [ref=f8e68]
+                - cell "不可" [ref=f8e69]
+                - cell "コミット・PR 作成まで対応" [ref=f8e70]
+              - row "対象ユーザー 誰でも 開発者・エンジニア向け" [ref=f8e71]:
+                - cell "対象ユーザー" [ref=f8e72]
+                - cell "誰でも" [ref=f8e73]
+                - cell "開発者・エンジニア向け" [ref=f8e74]
+        - paragraph [ref=f8e75]: 「このバグを直して」「テストを書いて」「リファクタリングして」と指示するだけで、Claude Code が実際のファイルを開いて修正し、動作確認まで行ってくれます。
+        - separator [ref=f8e76]
+        - heading "Step 1：事前準備" [level=2] [ref=f8e77]
+        - heading "必要なもの" [level=3] [ref=f8e78]
+        - list [ref=f8e79]:
+          - listitem [ref=f8e80]:
+            - strong [ref=f8e81]: Node.js 18 以上
+            - text: （npm が使えれば OK）
+          - listitem [ref=f8e82]:
+            - strong [ref=f8e83]: Anthropic アカウント
+            - text: （claude.ai で無料作成可）
+          - listitem [ref=f8e84]: ターミナルアプリ（macOS はデフォルトで付属、Windows は PowerShell または WSL）
+        - heading "Node.js の確認" [level=3] [ref=f8e85]
+        - paragraph [ref=f8e86]: ターミナルで以下を実行して、バージョンが表示されれば OK です。
+        - code [ref=f8e88]: node -v
+        - paragraph [ref=f8e89]:
+          - code [ref=f8e90]: v18.0.0
+          - text: 以上であれば問題ありません。表示されない場合は
+          - strong [ref=f8e91]: nodejs.org
+          - text: から LTS 版をインストールしてください。
+        - blockquote [ref=f8e92]:
+          - paragraph [ref=f8e93]:
+            - text: Mac ユーザーは Homebrew がある場合
+            - code [ref=f8e94]: brew install node
+            - text: でも入ります。Homebrew の使い方は
+            - link "こちらの記事" [ref=f8e95] [cursor=pointer]:
+              - /url: /blog/homebrew-for-mac-beginners
+            - text: を参照してください。
+        - separator [ref=f8e96]
+        - heading "Step 2：Claude Code をインストールする" [level=2] [ref=f8e97]
+        - paragraph [ref=f8e98]: インストールはたった1行です。ターミナルに以下を貼り付けて Enter を押してください。
+        - code [ref=f8e100]: npm install -g @anthropic-ai/claude-code
+        - paragraph [ref=f8e101]: インストールが完了したら、動作確認します。
+        - code [ref=f8e103]: claude --version
+        - paragraph [ref=f8e104]: バージョン番号が表示されれば成功です。
+        - blockquote [ref=f8e105]:
+          - paragraph [ref=f8e106]:
+            - strong [ref=f8e107]: Windows（PowerShell）でエラーが出る場合：
+            - code [ref=f8e108]: Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+            - text: を実行してから再試行してください。
+        - separator [ref=f8e109]
+        - heading "Step 3：認証（ログイン）する" [level=2] [ref=f8e110]
+        - paragraph [ref=f8e111]: インストール後、最初に認証を行います。
+        - code [ref=f8e113]: claude
+        - paragraph [ref=f8e114]: コマンドを実行すると、ブラウザが自動で開き Anthropic のログイン画面が表示されます。
+        - list [ref=f8e115]:
+          - listitem [ref=f8e116]: ブラウザで claude.ai にログイン（または新規登録）
+          - listitem [ref=f8e117]: 「Claude Code にアクセスを許可しますか？」という確認が出たら「許可」をクリック
+          - listitem [ref=f8e118]: ターミナルに「Logged in as ◯◯」と表示されれば認証完了
+        - blockquote [ref=f8e119]:
+          - paragraph [ref=f8e120]: 認証情報はローカルに保存されるので、2回目以降は自動でログイン状態になります。
+        - separator [ref=f8e121]
+        - heading "Step 4：はじめて使ってみる" [level=2] [ref=f8e122]
+        - figure "code.claude.com/docs — 公式クイックスタートガイド" [ref=f8e123]:
+          - img "Claude Code クイックスタートドキュメント" [ref=f8e124]
+          - generic [ref=f8e125]: code.claude.com/docs — 公式クイックスタートガイド
+        - paragraph [ref=f8e126]:
+          - text: 試しに作業したいプロジェクトのフォルダに移動してから
+          - code [ref=f8e127]: claude
+          - text: を起動してみましょう。
+        - code [ref=f8e129]: cd ~/Desktop/my-project claude
+        - paragraph [ref=f8e130]: 対話型の画面が起動したら、日本語でそのまま指示できます。
+        - code [ref=f8e132]: "> このプロジェクトの概要を教えて > app.ts の中のバグを探して修正して > README.md を日本語で書いて"
+        - paragraph [ref=f8e133]: Claude Code はプロジェクト内のファイルを自動で読み取り、コードを理解した上で回答・修正してくれます。
+        - separator [ref=f8e134]
+        - heading "よく使うコマンド・操作" [level=2] [ref=f8e135]
+        - figure [ref=f8e136]:
+          - table [ref=f8e137]:
+            - rowgroup [ref=f8e138]:
+              - row "操作 方法" [ref=f8e139]:
+                - columnheader "操作" [ref=f8e140]
+                - columnheader "方法" [ref=f8e141]
+            - rowgroup [ref=f8e142]:
+              - row "起動する claude" [ref=f8e143]:
+                - cell "起動する" [ref=f8e144]
+                - cell "claude" [ref=f8e145]:
+                  - code [ref=f8e146]: claude
+              - row "特定ファイルについて聞く claude \"src/index.ts を説明して\"" [ref=f8e147]:
+                - cell "特定ファイルについて聞く" [ref=f8e148]
+                - cell "claude \"src/index.ts を説明して\"" [ref=f8e149]:
+                  - code [ref=f8e150]: claude "src/index.ts を説明して"
+              - row "会話を終了する /exit または Ctrl + C" [ref=f8e151]:
+                - cell "会話を終了する" [ref=f8e152]
+                - cell "/exit または Ctrl + C" [ref=f8e153]:
+                  - code [ref=f8e154]: /exit
+                  - text: または Ctrl + C
+              - row "会話履歴をクリア /clear" [ref=f8e155]:
+                - cell "会話履歴をクリア" [ref=f8e156]
+                - cell "/clear" [ref=f8e157]:
+                  - code [ref=f8e158]: /clear
+              - row "使えるコマンド一覧 /help" [ref=f8e159]:
+                - cell "使えるコマンド一覧" [ref=f8e160]
+                - cell "/help" [ref=f8e161]:
+                  - code [ref=f8e162]: /help
+              - row "ファイルの変更を承認 提案が出たら y + Enter" [ref=f8e163]:
+                - cell "ファイルの変更を承認" [ref=f8e164]
+                - cell "提案が出たら y + Enter" [ref=f8e165]:
+                  - text: 提案が出たら
+                  - code [ref=f8e166]: "y"
+                  - text: + Enter
+        - heading "便利な使い方の例" [level=3] [ref=f8e167]
+        - paragraph [ref=f8e168]:
+          - strong [ref=f8e169]: バグ修正を依頼する
+        - code [ref=f8e171]: "> TypeError が出ています。直してください （エラーメッセージをそのままペースト）"
+        - paragraph [ref=f8e172]:
+          - strong [ref=f8e173]: テストを書かせる
+        - code [ref=f8e175]: "> utils.ts の関数に対するユニットテストを Jest で書いて"
+        - paragraph [ref=f8e176]:
+          - strong [ref=f8e177]: コミットメッセージを生成する
+        - code [ref=f8e179]: "> 今の変更に対して適切な git コミットメッセージを作って"
+        - separator [ref=f8e180]
+        - heading "公式ドキュメントも活用しよう" [level=2] [ref=f8e181]
+        - figure "code.claude.com/docs — 詳細な使い方や高度な設定が揃っている" [ref=f8e182]:
+          - img "Claude Code 公式ドキュメント" [ref=f8e183]
+          - generic [ref=f8e184]: code.claude.com/docs — 詳細な使い方や高度な設定が揃っている
+        - paragraph [ref=f8e185]:
+          - text: Claude Code の公式ドキュメント（
+          - strong [ref=f8e186]: code.claude.com/docs
+          - text: ）には、より高度な設定や Tips が充実しています。インストールに慣れたら参照してみてください。
+        - separator [ref=f8e187]
+        - heading "よくある質問" [level=2] [ref=f8e188]
+        - heading "Q. 無料で使えますか？" [level=3] [ref=f8e189]
+        - paragraph [ref=f8e190]: Anthropic の無料アカウントでも利用できますが、1日あたりの使用量に上限があります。本格的に開発で使いたい場合は Pro プランまたは API キーの使用がおすすめです。
+        - heading "Q. GitHub Copilot とどう違いますか？" [level=3] [ref=f8e191]
+        - paragraph [ref=f8e192]: GitHub Copilot は主にコードの補完（書いている途中に次の行を予測する）に特化しています。Claude Code はファイル全体を読んで「バグを修正して」「機能を追加して」といった大きな指示を実行できる点が違います。補完と指示の両方をうまく使い分けると開発効率が上がります。
+        - heading "Q. VS Code などのエディタでも使えますか？" [level=3] [ref=f8e193]
+        - paragraph [ref=f8e194]:
+          - text: はい。VS Code の統合ターミナルで
+          - code [ref=f8e195]: claude
+          - text: を起動すれば、エディタ画面を見ながら指示を出せます。また、Claude Code 専用の VS Code 拡張機能も提供されています（
+          - strong [ref=f8e196]: code.claude.com/docs
+          - text: で確認できます）。
+        - heading "Q. 日本語で指示しても大丈夫ですか？" [level=3] [ref=f8e197]
+        - paragraph [ref=f8e198]: 問題ありません。Claude は日本語の理解・生成能力が高く、日本語で指示しても英語のコードを正確に扱ってくれます。
+        - separator [ref=f8e199]
+        - heading "まとめ" [level=2] [ref=f8e200]
+        - list [ref=f8e201]:
+          - listitem [ref=f8e202]: Node.js 18 以上がインストールされているか確認する
+          - listitem [ref=f8e203]:
+            - code [ref=f8e204]: npm install -g @anthropic-ai/claude-code
+            - text: でインストール
+          - listitem [ref=f8e205]:
+            - code [ref=f8e206]: claude
+            - text: コマンドで起動してブラウザ認証を済ませる
+          - listitem [ref=f8e207]:
+            - text: プロジェクトフォルダで
+            - code [ref=f8e208]: claude
+            - text: を起動して日本語で指示する
+          - listitem [ref=f8e209]:
+            - text: 慣れてきたら
+            - code [ref=f8e210]: /help
+            - text: でコマンドを確認しながら活用の幅を広げる
+        - paragraph [ref=f8e211]: Claude Code を使い始めると、「ファイルを開いてコピペしてチャットに貼り付けて…」という手間がなくなり、開発のテンポが大きく変わります。まずはお試しで自分のプロジェクトに使ってみてください。
+      - link "記事一覧へ戻る" [ref=f8e213] [cursor=pointer]:
+        - /url: /blog
+        - text: 記事一覧へ戻る
+        - generic [ref=f8e214]: →
+  - contentinfo [ref=f8e215]:
+    - generic [ref=f8e216]:
+      - generic [ref=f8e217]:
+        - generic [ref=f8e218]:
+          - generic [ref=f8e219]: frural
+          - paragraph [ref=f8e220]: AIを、“導入して終わり”にしない。
+          - generic "SNSリンク" [ref=f8e221]:
+            - link "X" [ref=f8e222] [cursor=pointer]:
+              - /url: https://x.com/zzkptrjmj36b7ic?s=21&t=NlgDGJBOKuLvThKdTaLynw
+            - link "Instagram" [ref=f8e223] [cursor=pointer]:
+              - /url: https://www.instagram.com/frural.jp/
+              - text: IG
+            - link "Facebook" [ref=f8e224] [cursor=pointer]:
+              - /url: https://www.facebook.com/share/1C6DKy65FH/?mibextid=wwXIfr
+              - text: FB
+            - link "YouTube" [ref=f8e225] [cursor=pointer]:
+              - /url: https://www.youtube.com/@ryuseiUeda-0106
+              - text: YT
+            - link "Zenn" [ref=f8e226] [cursor=pointer]:
+              - /url: https://zenn.dev/ryuseiueda
+          - generic [ref=f8e227]:
+            - generic [ref=f8e228]:
+              - link "Instagram QRコード" [ref=f8e229] [cursor=pointer]:
+                - /url: https://www.instagram.com/frural.jp/
+                - img "Instagram QRコード" [ref=f8e230]
+              - generic [ref=f8e231]: Instagram
+            - generic [ref=f8e232]:
+              - img "note QRコード" [ref=f8e233]
+              - generic [ref=f8e234]: note
+        - navigation "フッターナビゲーション" [ref=f8e235]:
+          - list [ref=f8e236]:
+            - listitem [ref=f8e237]:
+              - link "Home" [ref=f8e238] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f8e239]:
+              - link "Services" [ref=f8e240] [cursor=pointer]:
+                - /url: /services
+            - listitem [ref=f8e241]:
+              - link "Blog" [ref=f8e242] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=f8e243]:
+              - link "About" [ref=f8e244] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f8e245]:
+              - link "Contact" [ref=f8e246] [cursor=pointer]:
+                - /url: /contact
+      - generic [ref=f8e248]: © 2026 frural. All rights reserved.
+  - alert [ref=f8e249]
+  - button "サイトマップを開く" [ref=f8e250] [cursor=pointer]:
+    - img
+    - generic [ref=f8e251]:
+      - img [ref=f8e252]
+      - img [ref=f8e257]
