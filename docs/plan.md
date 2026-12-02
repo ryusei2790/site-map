@@ -9,6 +9,7 @@
 
 ## タスク
 
+- [x] デモサイト（Vercel demo-next）を停止・Website 欄を空に（2026-12-02。上げ直しは docs/log.md 2026-12-02）
 - [x] frural.jp へ導入 + v0.3.1 / v0.4.0 リリース（2026-07-03）
 - [ ] vue アダプタに defaultExpanded / showScrollProgress / hideOnMobile を移植
 
