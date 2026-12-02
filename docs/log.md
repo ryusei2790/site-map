@@ -28,3 +28,11 @@
   - v0.4.0（PR #7）: UI オプション追加 — defaultExpanded（全階層展開）/ showScrollProgress（アイコンリング + ヘッダー % バッジ、rAF スロットリング）/ hideOnMobile（768px 以下非表示、数値指定可）
   - **注意**: 空ツリーは LocalStorage に TTL 30分でキャッシュされる。検証時は `site-map:` キーの削除が必要
   - vue アダプタは新 UI オプション未対応（今後の課題）
+
+## 2026-12-02
+
+- **デモサイト（Vercel の demo-next）を停止**（持ち主の指示「消して。リポジトリはgithubにあるから何かあったら上げ直せばいいもんね？」）
+  - 個人アカウント（チーム ryusei-uedas-projects）の Vercel プロジェクト demo-next（Root Directory `apps/demo-next`、2026-06-16 作成）を削除。直近のデプロイ2回は Error のまま放置されていた。https://demo-next-blush.vercel.app は 404 に
+  - リポの Website 欄（https://demo-next-blush.vercel.app）を空にした。README にはデモの URL は無かった（`## デモ` は図だけ）ので変更なし
+  - Vercel に環境変数は無かった。コードは `apps/demo-next` にそのまま残している
+  - 上げ直すとき: Vercel で New Project → このリポを選ぶ → Root Directory を `apps/demo-next`（Framework: Next.js）→ Deploy。環境変数は不要。URL は前と同じ `demo-next-blush` にはならないかもしれないので、Website 欄は新しい URL で入れ直す
